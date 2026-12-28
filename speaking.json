@@ -1,0 +1,709 @@
+[
+ {
+  "id": "s-p-b",
+  "kind": "sound",
+  "level": "A1",
+  "order": 1,
+  "title": "The sounds /p/ and /b/",
+  "titleAr": "الصوتان /p/ و /b/",
+  "explainAr": "الصوت /p/ غير موجود في العربية الفصحى، لذلك يستبدله كثير من المتعلمين بالصوت /b/، فتبدو park مثل bark. عند نطق /p/ نغلق الشفتين ثم نطلق نفساً قوياً دون اهتزاز الأحبال الصوتية. وعند نطق /b/ تهتز الأحبال الصوتية.",
+  "tipsAr": [
+   "ضع ورقة صغيرة أمام فمك: يجب أن تتحرك بوضوح مع /p/ وبدرجة أقل مع /b/.",
+   "ضع إصبعك على حلقك: ستشعر بالاهتزاز مع /b/ فقط.",
+   "ابدأ بالكلمات التي تبدأ بـ p ثم انتقل إلى التي تحتوي /p/ في وسطها."
+  ],
+  "words": [
+   {
+    "w": "pen",
+    "ipa": "/pen/"
+   },
+   {
+    "w": "park",
+    "ipa": "/pɑːrk/"
+   },
+   {
+    "w": "paper",
+    "ipa": "/ˈpeɪpər/"
+   },
+   {
+    "w": "people",
+    "ipa": "/ˈpiːpl/"
+   },
+   {
+    "w": "happy",
+    "ipa": "/ˈhæpi/"
+   }
+  ],
+  "mistakes": [
+   {
+    "say": "bark",
+    "meant": "park",
+    "noteAr": "كلمة bark تعني نباح الكلب."
+   },
+   {
+    "say": "big",
+    "meant": "pig",
+    "noteAr": "كلمة pig تعني خنزيراً."
+   },
+   {
+    "say": "bear",
+    "meant": "pear",
+    "noteAr": "كلمة pear تعني كمثرى."
+   }
+  ]
+ },
+ {
+  "id": "s-v-f",
+  "kind": "sound",
+  "level": "A1",
+  "order": 2,
+  "title": "The sounds /v/ and /f/",
+  "titleAr": "الصوتان /v/ و /f/",
+  "explainAr": "الصوت /v/ غير موجود في العربية الفصحى، فيُنطق غالباً /f/. لنطق /v/ ضع الأسنان العليا على الشفة السفلى كما في /f/، لكن مع اهتزاز الأحبال الصوتية.",
+  "tipsAr": [
+   "ضع إصبعك على حلقك: يجب أن تشعر بالاهتزاز مع /v/ ولا تشعر به مع /f/.",
+   "أطل الصوت قليلاً: vvvery.",
+   "قارن بين الأزواج: fan وvan، fine وvine."
+  ],
+  "words": [
+   {
+    "w": "very",
+    "ipa": "/ˈveri/"
+   },
+   {
+    "w": "video",
+    "ipa": "/ˈvɪdioʊ/"
+   },
+   {
+    "w": "visit",
+    "ipa": "/ˈvɪzɪt/"
+   },
+   {
+    "w": "voice",
+    "ipa": "/vɔɪs/"
+   },
+   {
+    "w": "love",
+    "ipa": "/lʌv/"
+   }
+  ],
+  "mistakes": [
+   {
+    "say": "ferry",
+    "meant": "very",
+    "noteAr": "كلمة ferry تعني عبّارة."
+   },
+   {
+    "say": "fine",
+    "meant": "vine",
+    "noteAr": "كلمة vine تعني شجرة العنب."
+   },
+   {
+    "say": "fan",
+    "meant": "van",
+    "noteAr": "كلمة van تعني شاحنة صغيرة."
+   }
+  ]
+ },
+ {
+  "id": "s-i-long",
+  "kind": "sound",
+  "level": "A1",
+  "order": 3,
+  "title": "Short and long i: /ɪ/ and /iː/",
+  "titleAr": "الصوتان القصير والطويل /ɪ/ و /iː/",
+  "explainAr": "في الإنجليزية يغيّر طول الصوت وشكله معنى الكلمة. الصوت /ɪ/ قصير ومسترخٍ كما في ship وsit، أما /iː/ فأطول وأكثر شداً مع ابتسامة خفيفة كما في sheep وseat.",
+  "tipsAr": [
+   "مع /iː/ ابتسم قليلاً وشدّ الشفتين.",
+   "مع /ɪ/ أرخِ الفم ولا تمدّ الصوت.",
+   "تدرّب على الأزواج: ship وsheep، sit وseat."
+  ],
+  "words": [
+   {
+    "w": "ship",
+    "ipa": "/ʃɪp/"
+   },
+   {
+    "w": "sheep",
+    "ipa": "/ʃiːp/"
+   },
+   {
+    "w": "sit",
+    "ipa": "/sɪt/"
+   },
+   {
+    "w": "seat",
+    "ipa": "/siːt/"
+   },
+   {
+    "w": "bit",
+    "ipa": "/bɪt/"
+   },
+   {
+    "w": "beat",
+    "ipa": "/biːt/"
+   }
+  ],
+  "mistakes": [
+   {
+    "say": "seat down",
+    "meant": "sit down",
+    "noteAr": "الفعل هو sit، وseat اسم بمعنى مقعد."
+   }
+  ]
+ },
+ {
+  "id": "s-th",
+  "kind": "sound",
+  "level": "A2",
+  "order": 1,
+  "title": "The th sounds /θ/ and /ð/",
+  "titleAr": "صوتا th: /θ/ و /ð/",
+  "explainAr": "الصوتان /θ/ في think و/ð/ في this موجودان في العربية الفصحى (ث وذ)، لكن بعض اللهجات تنطقهما س أو ت وز أو د، فيُقال tink أو sink بدل think. ضع طرف اللسان بين الأسنان وأخرج الهواء؛ /θ/ بلا اهتزاز، و/ð/ مع اهتزاز.",
+  "tipsAr": [
+   "ضع طرف اللسان بين الأسنان الأمامية وانفخ بلطف.",
+   "لا تُدخل اللسان في الفم عند النطق، فيتحول الصوت إلى s أو t.",
+   "ضع إصبعك على حلقك: ستشعر بالاهتزاز مع /ð/ فقط."
+  ],
+  "words": [
+   {
+    "w": "think",
+    "ipa": "/θɪŋk/"
+   },
+   {
+    "w": "three",
+    "ipa": "/θriː/"
+   },
+   {
+    "w": "thank",
+    "ipa": "/θæŋk/"
+   },
+   {
+    "w": "this",
+    "ipa": "/ðɪs/"
+   },
+   {
+    "w": "brother",
+    "ipa": "/ˈbrʌðər/"
+   }
+  ],
+  "mistakes": [
+   {
+    "say": "sink",
+    "meant": "think",
+    "noteAr": "كلمة sink تعني حوضاً."
+   },
+   {
+    "say": "tree",
+    "meant": "three",
+    "noteAr": "كلمة tree تعني شجرة."
+   },
+   {
+    "say": "dis",
+    "meant": "this",
+    "noteAr": "الكلمة الصحيحة this بصوت /ð/."
+   }
+  ]
+ },
+ {
+  "id": "s-clusters",
+  "kind": "sound",
+  "level": "A2",
+  "order": 2,
+  "title": "Consonant clusters",
+  "titleAr": "تجمّعات الحروف الساكنة",
+  "explainAr": "تبدأ كلمات إنجليزية كثيرة بحرفين أو ثلاثة ساكنة متتالية مثل str وspr وsk. والعربية لا تبدأ الكلمة بحرفين ساكنين، فيضيف المتعلمون حركة قبلها فتصبح school مثل «إسكول». تدرّب على وصل الأصوات دون إضافة حركة.",
+  "tipsAr": [
+   "ابدأ بإطالة الصوت الأول: sssschool.",
+   "انطق الحروف الساكنة معاً بسرعة ثم أضف الحركة.",
+   "سجّل نفسك وقارن بالنطق الأصلي."
+  ],
+  "words": [
+   {
+    "w": "street",
+    "ipa": "/striːt/"
+   },
+   {
+    "w": "spring",
+    "ipa": "/sprɪŋ/"
+   },
+   {
+    "w": "school",
+    "ipa": "/skuːl/"
+   },
+   {
+    "w": "strong",
+    "ipa": "/strɔːŋ/"
+   },
+   {
+    "w": "split",
+    "ipa": "/splɪt/"
+   }
+  ],
+  "mistakes": [
+   {
+    "say": "eschool",
+    "meant": "school",
+    "noteAr": "لا نضيف حركة قبل sch في بداية الكلمة."
+   },
+   {
+    "say": "istreet",
+    "meant": "street",
+    "noteAr": "ابدأ مباشرة بالصوت /s/ ثم /t/ ثم /r/."
+   }
+  ]
+ },
+ {
+  "id": "s-r",
+  "kind": "sound",
+  "level": "A2",
+  "order": 3,
+  "title": "The English /r/",
+  "titleAr": "الراء الإنجليزية /r/",
+  "explainAr": "الراء الإنجليزية /r/ لا تُدحرج كالراء العربية. يلتفّ طرف اللسان إلى الخلف دون أن يلمس سقف الفم، وتستدير الشفتان قليلاً. لا يرفرف اللسان.",
+  "tipsAr": [
+   "ارفع طرف اللسان وأرجعه قليلاً دون أن يلمس سقف الفم.",
+   "استدر بالشفتين كأنك تنطق w ثم انطق r.",
+   "ابدأ بالكلمات القصيرة: red وright."
+  ],
+  "words": [
+   {
+    "w": "red",
+    "ipa": "/red/"
+   },
+   {
+    "w": "right",
+    "ipa": "/raɪt/"
+   },
+   {
+    "w": "river",
+    "ipa": "/ˈrɪvər/"
+   },
+   {
+    "w": "rice",
+    "ipa": "/raɪs/"
+   },
+   {
+    "w": "around",
+    "ipa": "/əˈraʊnd/"
+   }
+  ],
+  "mistakes": []
+ },
+ {
+  "id": "s-silent",
+  "kind": "sound",
+  "level": "A2",
+  "order": 4,
+  "title": "Silent letters",
+  "titleAr": "الحروف الصامتة",
+  "explainAr": "بعض الحروف تُكتب ولا تُنطق. مثلاً k في knife، وw في write، وb في climb، وs في island، وd في Wednesday. تعلّم هذه الكلمات مع نطقها وليس من كتابتها فقط.",
+  "tipsAr": [
+   "لا تنطق الحرف الأول k في knife وknow.",
+   "لا تنطق w في write وwrong.",
+   "تعلّم الكلمة بصورتها الصوتية IPA."
+  ],
+  "words": [
+   {
+    "w": "knife",
+    "ipa": "/naɪf/"
+   },
+   {
+    "w": "write",
+    "ipa": "/raɪt/"
+   },
+   {
+    "w": "climb",
+    "ipa": "/klaɪm/"
+   },
+   {
+    "w": "island",
+    "ipa": "/ˈaɪlənd/"
+   },
+   {
+    "w": "Wednesday",
+    "ipa": "/ˈwenzdeɪ/"
+   }
+  ],
+  "mistakes": [
+   {
+    "say": "k-nife",
+    "meant": "knife",
+    "noteAr": "لا ننطق k في بداية knife."
+   }
+  ]
+ },
+ {
+  "id": "p-p-b",
+  "kind": "pairs",
+  "level": "A1",
+  "order": 1,
+  "title": "Minimal pairs: /p/ and /b/",
+  "titleAr": "أزواج صغرى: /p/ و /b/",
+  "explainAr": "كلمتان تختلفان في صوت واحد فقط. استمع جيداً إلى الفرق بين /p/ و/b/.",
+  "pairs": [
+   {
+    "a": {
+     "w": "pat",
+     "ipa": "/pæt/"
+    },
+    "b": {
+     "w": "bat",
+     "ipa": "/bæt/"
+    }
+   },
+   {
+    "a": {
+     "w": "pit",
+     "ipa": "/pɪt/"
+    },
+    "b": {
+     "w": "bit",
+     "ipa": "/bɪt/"
+    }
+   },
+   {
+    "a": {
+     "w": "park",
+     "ipa": "/pɑːrk/"
+    },
+    "b": {
+     "w": "bark",
+     "ipa": "/bɑːrk/"
+    }
+   },
+   {
+    "a": {
+     "w": "pear",
+     "ipa": "/per/"
+    },
+    "b": {
+     "w": "bear",
+     "ipa": "/ber/"
+    }
+   },
+   {
+    "a": {
+     "w": "pig",
+     "ipa": "/pɪɡ/"
+    },
+    "b": {
+     "w": "big",
+     "ipa": "/bɪɡ/"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p-f-v",
+  "kind": "pairs",
+  "level": "A1",
+  "order": 2,
+  "title": "Minimal pairs: /f/ and /v/",
+  "titleAr": "أزواج صغرى: /f/ و /v/",
+  "explainAr": "كلمتان تختلفان في صوت واحد فقط. استمع إلى الفرق بين /f/ و/v/.",
+  "pairs": [
+   {
+    "a": {
+     "w": "fan",
+     "ipa": "/fæn/"
+    },
+    "b": {
+     "w": "van",
+     "ipa": "/væn/"
+    }
+   },
+   {
+    "a": {
+     "w": "fine",
+     "ipa": "/faɪn/"
+    },
+    "b": {
+     "w": "vine",
+     "ipa": "/vaɪn/"
+    }
+   },
+   {
+    "a": {
+     "w": "ferry",
+     "ipa": "/ˈferi/"
+    },
+    "b": {
+     "w": "very",
+     "ipa": "/ˈveri/"
+    }
+   },
+   {
+    "a": {
+     "w": "safe",
+     "ipa": "/seɪf/"
+    },
+    "b": {
+     "w": "save",
+     "ipa": "/seɪv/"
+    }
+   },
+   {
+    "a": {
+     "w": "leaf",
+     "ipa": "/liːf/"
+    },
+    "b": {
+     "w": "leave",
+     "ipa": "/liːv/"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p-i-long",
+  "kind": "pairs",
+  "level": "A1",
+  "order": 3,
+  "title": "Minimal pairs: /ɪ/ and /iː/",
+  "titleAr": "أزواج صغرى: /ɪ/ و /iː/",
+  "explainAr": "الفرق بين الصوت القصير والطويل يغيّر معنى الكلمة.",
+  "pairs": [
+   {
+    "a": {
+     "w": "ship",
+     "ipa": "/ʃɪp/"
+    },
+    "b": {
+     "w": "sheep",
+     "ipa": "/ʃiːp/"
+    }
+   },
+   {
+    "a": {
+     "w": "sit",
+     "ipa": "/sɪt/"
+    },
+    "b": {
+     "w": "seat",
+     "ipa": "/siːt/"
+    }
+   },
+   {
+    "a": {
+     "w": "bit",
+     "ipa": "/bɪt/"
+    },
+    "b": {
+     "w": "beat",
+     "ipa": "/biːt/"
+    }
+   },
+   {
+    "a": {
+     "w": "live",
+     "ipa": "/lɪv/"
+    },
+    "b": {
+     "w": "leave",
+     "ipa": "/liːv/"
+    }
+   },
+   {
+    "a": {
+     "w": "fill",
+     "ipa": "/fɪl/"
+    },
+    "b": {
+     "w": "feel",
+     "ipa": "/fiːl/"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p-sh-ch",
+  "kind": "pairs",
+  "level": "A2",
+  "order": 1,
+  "title": "Minimal pairs: /ʃ/ and /tʃ/",
+  "titleAr": "أزواج صغرى: /ʃ/ و /tʃ/",
+  "explainAr": "الصوت /ʃ/ مثل «ش»، أما /tʃ/ فيبدأ بـ t قصيرة ثم ش، وهو غير موجود في العربية الفصحى.",
+  "pairs": [
+   {
+    "a": {
+     "w": "ship",
+     "ipa": "/ʃɪp/"
+    },
+    "b": {
+     "w": "chip",
+     "ipa": "/tʃɪp/"
+    }
+   },
+   {
+    "a": {
+     "w": "share",
+     "ipa": "/ʃer/"
+    },
+    "b": {
+     "w": "chair",
+     "ipa": "/tʃer/"
+    }
+   },
+   {
+    "a": {
+     "w": "sheep",
+     "ipa": "/ʃiːp/"
+    },
+    "b": {
+     "w": "cheap",
+     "ipa": "/tʃiːp/"
+    }
+   },
+   {
+    "a": {
+     "w": "wish",
+     "ipa": "/wɪʃ/"
+    },
+    "b": {
+     "w": "witch",
+     "ipa": "/wɪtʃ/"
+    }
+   },
+   {
+    "a": {
+     "w": "cash",
+     "ipa": "/kæʃ/"
+    },
+    "b": {
+     "w": "catch",
+     "ipa": "/kætʃ/"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p-ae-e",
+  "kind": "pairs",
+  "level": "A2",
+  "order": 2,
+  "title": "Minimal pairs: /æ/ and /e/",
+  "titleAr": "أزواج صغرى: /æ/ و /e/",
+  "explainAr": "الصوت /æ/ يُنطق بفم مفتوح أكثر من /e/.",
+  "pairs": [
+   {
+    "a": {
+     "w": "bad",
+     "ipa": "/bæd/"
+    },
+    "b": {
+     "w": "bed",
+     "ipa": "/bed/"
+    }
+   },
+   {
+    "a": {
+     "w": "man",
+     "ipa": "/mæn/"
+    },
+    "b": {
+     "w": "men",
+     "ipa": "/men/"
+    }
+   },
+   {
+    "a": {
+     "w": "pan",
+     "ipa": "/pæn/"
+    },
+    "b": {
+     "w": "pen",
+     "ipa": "/pen/"
+    }
+   },
+   {
+    "a": {
+     "w": "sat",
+     "ipa": "/sæt/"
+    },
+    "b": {
+     "w": "set",
+     "ipa": "/set/"
+    }
+   },
+   {
+    "a": {
+     "w": "pat",
+     "ipa": "/pæt/"
+    },
+    "b": {
+     "w": "pet",
+     "ipa": "/pet/"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sx-a2-restaurant",
+  "kind": "expressions",
+  "level": "A2",
+  "order": 1,
+  "title": "At a restaurant",
+  "titleAr": "في المطعم",
+  "items": [
+   {
+    "en": "A table for two, please.",
+    "ar": "طاولة لشخصين من فضلك."
+   },
+   {
+    "en": "Could I see the menu, please?",
+    "ar": "هل يمكنني رؤية قائمة الطعام من فضلك؟"
+   },
+   {
+    "en": "I would like the chicken with rice.",
+    "ar": "أود الدجاج مع الأرز."
+   },
+   {
+    "en": "Is this dish spicy?",
+    "ar": "هل هذا الطبق حار؟"
+   },
+   {
+    "en": "Could we have the bill, please?",
+    "ar": "هل يمكننا الحصول على الفاتورة من فضلك؟"
+   },
+   {
+    "en": "Everything was delicious, thank you.",
+    "ar": "كان كل شيء لذيذاً، شكراً."
+   }
+  ]
+ },
+ {
+  "id": "sx-b1-phone",
+  "kind": "expressions",
+  "level": "B1",
+  "order": 1,
+  "title": "On the phone and at work",
+  "titleAr": "على الهاتف وفي العمل",
+  "items": [
+   {
+    "en": "Hello, this is Omar speaking.",
+    "ar": "مرحباً، معك عمر."
+   },
+   {
+    "en": "Could I speak to Mr Hassan, please?",
+    "ar": "هل يمكنني التحدث إلى السيد حسن من فضلك؟"
+   },
+   {
+    "en": "I am afraid he is in a meeting.",
+    "ar": "أخشى أنه في اجتماع."
+   },
+   {
+    "en": "Could you take a message?",
+    "ar": "هل يمكنك تدوين رسالة؟"
+   },
+   {
+    "en": "I will call you back this afternoon.",
+    "ar": "سأعاود الاتصال بك بعد الظهر."
+   },
+   {
+    "en": "Let me check my diary.",
+    "ar": "دعني أراجع مفكرتي."
+   }
+  ]
+ }
+]

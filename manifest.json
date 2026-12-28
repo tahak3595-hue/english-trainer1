@@ -1,0 +1,77 @@
+{
+  "contentVersion": "2026.12.27-phase16-content1",
+  "files": [
+    {
+      "store": "words",
+      "path": "content/vocab/a1.json"
+    },
+    {
+      "store": "words",
+      "path": "content/vocab/a2.json"
+    },
+    {
+      "store": "words",
+      "path": "content/vocab/b1.json"
+    },
+    {
+      "store": "words",
+      "path": "content/vocab/b2.json"
+    },
+    {
+      "store": "words",
+      "path": "content/vocab/c1.json"
+    },
+    {
+      "store": "grammar",
+      "path": "content/grammar/a1.json"
+    },
+    {
+      "store": "grammar",
+      "path": "content/grammar/a2.json"
+    },
+    {
+      "store": "readings",
+      "path": "content/reading/a1.json"
+    },
+    {
+      "store": "readings",
+      "path": "content/reading/a2.json"
+    },
+    {
+      "store": "readings",
+      "path": "content/reading/b1.json"
+    },
+    {
+      "store": "readings",
+      "path": "content/reading/b2.json"
+    },
+    {
+      "store": "readings",
+      "path": "content/reading/c1.json"
+    },
+    {
+      "store": "exercises",
+      "path": "content/writing/practice.json"
+    },
+    {
+      "store": "exercises",
+      "path": "content/writing/tasks.json"
+    },
+    {
+      "store": "dialogues",
+      "path": "content/listening/listening.json"
+    },
+    {
+      "store": "speaking",
+      "path": "content/speaking/speaking.json"
+    },
+    {
+      "store": "grammar",
+      "path": "content/grammar/b1.json"
+    },
+    {
+      "store": "grammar",
+      "path": "content/grammar/b2.json"
+    }
+  ]
+}

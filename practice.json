@@ -1,0 +1,768 @@
+[
+  {
+    "id": "w-order-a1",
+    "level": "A1",
+    "type": "ordering",
+    "title": "Put the words in order",
+    "titleAr": "رتّب الكلمات",
+    "questions": [
+      {
+        "type": "order",
+        "words": [
+          "I",
+          "get",
+          "up",
+          "at",
+          "seven"
+        ],
+        "why": "الترتيب: الفاعل + الفعل + حرف الجر + الوقت."
+      },
+      {
+        "type": "order",
+        "words": [
+          "My",
+          "mother",
+          "cooks",
+          "dinner",
+          "every",
+          "day"
+        ],
+        "why": "الفعل مع she/mother يأخذ s، ويأتي ظرف التكرار every day في النهاية."
+      },
+      {
+        "type": "order",
+        "words": [
+          "They",
+          "are",
+          "not",
+          "at",
+          "home"
+        ],
+        "why": "النفي مع to be: الفاعل + are + not + المكان."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Do",
+          "you",
+          "like",
+          "coffee"
+        ],
+        "why": "سؤال المضارع البسيط يبدأ بـ Do ثم الفاعل ثم الفعل الأساسي."
+      },
+      {
+        "type": "order",
+        "words": [
+          "The",
+          "school",
+          "is",
+          "near",
+          "my",
+          "house"
+        ],
+        "why": "الفاعل the school ثم is ثم المكان near my house."
+      }
+    ]
+  },
+  {
+    "id": "w-construct-a1",
+    "level": "A1",
+    "type": "construction",
+    "title": "Build the sentence from Arabic",
+    "titleAr": "كوّن الجملة من العربية",
+    "questions": [
+      {
+        "type": "order",
+        "words": [
+          "She",
+          "works",
+          "in",
+          "a",
+          "bank"
+        ],
+        "why": "مع she نضيف s إلى الفعل، ونستخدم a قبل bank.",
+        "hintAr": "هي تعمل في بنك."
+      },
+      {
+        "type": "order",
+        "words": [
+          "We",
+          "go",
+          "to",
+          "school",
+          "by",
+          "bus"
+        ],
+        "why": "نستخدم by قبل وسيلة المواصلات: by bus.",
+        "hintAr": "نذهب إلى المدرسة بالحافلة."
+      },
+      {
+        "type": "order",
+        "words": [
+          "He",
+          "does",
+          "not",
+          "like",
+          "fish"
+        ],
+        "why": "النفي مع he: does not + الفعل الأساسي.",
+        "hintAr": "هو لا يحب السمك."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Where",
+          "is",
+          "the",
+          "station"
+        ],
+        "why": "سؤال بكلمة استفهام: Where + is + الفاعل.",
+        "hintAr": "أين المحطة؟"
+      },
+      {
+        "type": "order",
+        "words": [
+          "I",
+          "have",
+          "two",
+          "brothers",
+          "and",
+          "a",
+          "sister"
+        ],
+        "why": "نستخدم brothers بصيغة الجمع بعد two، وa قبل sister.",
+        "hintAr": "لدي أخوان وأخت."
+      }
+    ]
+  },
+  {
+    "id": "w-missing-a1",
+    "level": "A1",
+    "type": "missing",
+    "title": "Fill in the missing word",
+    "titleAr": "أكمل الكلمة الناقصة",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "I ___ breakfast at seven.",
+        "options": [
+          "eat",
+          "eats",
+          "eating",
+          "is eat"
+        ],
+        "answer": 0,
+        "why": "مع I نستخدم الفعل الأساسي eat."
+      },
+      {
+        "type": "mcq",
+        "q": "She ___ to school by bus.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "is go"
+        ],
+        "answer": 1,
+        "why": "مع she نضيف es إلى go فتصبح goes."
+      },
+      {
+        "type": "mcq",
+        "q": "There ___ a book on the table.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "be"
+        ],
+        "answer": 1,
+        "why": "book مفرد، لذلك نستخدم There is."
+      },
+      {
+        "type": "mcq",
+        "q": "We ___ English now.",
+        "options": [
+          "study",
+          "studies",
+          "are studying",
+          "studied"
+        ],
+        "answer": 2,
+        "why": "كلمة now تدل على المضارع المستمر: are studying."
+      },
+      {
+        "type": "mcq",
+        "q": "He is ___ than his brother.",
+        "options": [
+          "tall",
+          "taller",
+          "tallest",
+          "more tall"
+        ],
+        "answer": 1,
+        "why": "المقارنة بين شخصين تحتاج إلى taller + than."
+      },
+      {
+        "type": "mcq",
+        "q": "I have ___ apple and ___ orange.",
+        "options": [
+          "a / an",
+          "an / a",
+          "an / an",
+          "a / a"
+        ],
+        "answer": 2,
+        "why": "apple وorange يبدآن بصوت متحرك، فنستخدم an مع كل منهما."
+      }
+    ]
+  },
+  {
+    "id": "w-correct-a2",
+    "level": "A2",
+    "type": "correction",
+    "title": "Choose the correct sentence",
+    "titleAr": "اختر الجملة الصحيحة",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Choose the correct sentence.",
+        "options": [
+          "She don't like tea.",
+          "She doesn't like tea.",
+          "She not like tea.",
+          "She doesn't likes tea."
+        ],
+        "answer": 1,
+        "why": "مع she نستخدم doesn't ثم الفعل الأساسي بدون s."
+      },
+      {
+        "type": "mcq",
+        "q": "Choose the correct sentence.",
+        "options": [
+          "I am go to work.",
+          "I go to work.",
+          "I goes to work.",
+          "I going to work."
+        ],
+        "answer": 1,
+        "why": "في المضارع البسيط مع I نستخدم go فقط."
+      },
+      {
+        "type": "mcq",
+        "q": "Choose the correct sentence.",
+        "options": [
+          "He have two sisters.",
+          "He has two sisters.",
+          "He haves two sisters.",
+          "He is have two sisters."
+        ],
+        "answer": 1,
+        "why": "مع he نستخدم has وليس have."
+      },
+      {
+        "type": "mcq",
+        "q": "Choose the correct sentence.",
+        "options": [
+          "We goed to the park.",
+          "We went to the park.",
+          "We did went to the park.",
+          "We go to the park yesterday."
+        ],
+        "answer": 1,
+        "why": "ماضي go هو went، ولا نستخدم did مع الفعل في الماضي في الجملة المثبتة."
+      },
+      {
+        "type": "mcq",
+        "q": "Choose the correct sentence.",
+        "options": [
+          "This is more big than that.",
+          "This is bigger than that.",
+          "This is biggest than that.",
+          "This is more bigger than that."
+        ],
+        "answer": 1,
+        "why": "الصفة القصيرة big تأخذ er مع تضعيف الحرف الأخير: bigger."
+      },
+      {
+        "type": "mcq",
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Did she called you?",
+          "Did she call you?",
+          "Does she called you?",
+          "Did she calls you?"
+        ],
+        "answer": 1,
+        "why": "بعد Did يأتي الفعل الأساسي call."
+      }
+    ]
+  },
+  {
+    "id": "w-p11-a2-future",
+    "level": "A2",
+    "type": "construction",
+    "title": "Future forms practice",
+    "titleAr": "تدريب على صيغ المستقبل",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "I think our team ___ the match.",
+        "options": [
+          "wins",
+          "will win",
+          "won",
+          "winning"
+        ],
+        "answer": 1,
+        "why": "توقع عن المستقبل: will."
+      },
+      {
+        "type": "mcq",
+        "q": "Look at the sky! It ___ snow.",
+        "options": [
+          "is going to",
+          "will to",
+          "going",
+          "are going to"
+        ],
+        "answer": 0,
+        "why": "دليل حاضر على حدوث الثلج."
+      },
+      {
+        "type": "mcq",
+        "q": "We ___ visit our aunt next Friday; we arranged it yesterday.",
+        "options": [
+          "will",
+          "are going to",
+          "did",
+          "have"
+        ],
+        "answer": 1,
+        "why": "خطة مقررة مسبقاً."
+      },
+      {
+        "type": "mcq",
+        "q": "I am thirsty. I ___ get some water.",
+        "options": [
+          "am going",
+          "will",
+          "was",
+          "have"
+        ],
+        "answer": 1,
+        "why": "قرار لحظة الكلام."
+      },
+      {
+        "type": "mcq",
+        "q": "___ you help me with this box?",
+        "options": [
+          "Are",
+          "Did",
+          "Will",
+          "Have"
+        ],
+        "answer": 2,
+        "why": "طلب باستخدام Will."
+      },
+      {
+        "type": "mcq",
+        "q": "She ___ not forget your birthday.",
+        "options": [
+          "will",
+          "is",
+          "does",
+          "has"
+        ],
+        "answer": 0,
+        "why": "النفي: will not + المصدر."
+      },
+      {
+        "type": "mcq",
+        "q": "They are ___ to start a new course.",
+        "options": [
+          "go",
+          "going",
+          "will",
+          "went"
+        ],
+        "answer": 1,
+        "why": "الصيغة be going to."
+      },
+      {
+        "type": "mcq",
+        "q": "The train ___ at 8 tomorrow.",
+        "options": [
+          "leaves",
+          "left",
+          "leaving",
+          "leave"
+        ],
+        "answer": 0,
+        "why": "يمكن استخدام المضارع البسيط للمواعيد الثابتة."
+      },
+      {
+        "type": "mcq",
+        "q": "I promise I ___ tell anyone.",
+        "options": [
+          "am not",
+          "will not",
+          "did not",
+          "have not"
+        ],
+        "answer": 1,
+        "why": "الوعد مع will."
+      }
+    ]
+  },
+  {
+    "id": "w-p11-b1-perfect",
+    "level": "B1",
+    "type": "construction",
+    "title": "Present perfect practice",
+    "titleAr": "تدريب على المضارع التام",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "I have ___ this book twice.",
+        "options": [
+          "read",
+          "reads",
+          "reading",
+          "reader"
+        ],
+        "answer": 0,
+        "why": "بعد have نستخدم التصريف الثالث، وread تُكتب بالطريقة نفسها."
+      },
+      {
+        "type": "mcq",
+        "q": "She has worked here ___ 2021.",
+        "options": [
+          "for",
+          "since",
+          "during",
+          "from"
+        ],
+        "answer": 1,
+        "why": "since تسبق نقطة بداية."
+      },
+      {
+        "type": "mcq",
+        "q": "We have known each other ___ ten years.",
+        "options": [
+          "since",
+          "for",
+          "at",
+          "by"
+        ],
+        "answer": 1,
+        "why": "for تسبق مدة."
+      },
+      {
+        "type": "mcq",
+        "q": "Have you ever ___ to Canada?",
+        "options": [
+          "be",
+          "been",
+          "being",
+          "was"
+        ],
+        "answer": 1,
+        "why": "التصريف الثالث من be هو been."
+      },
+      {
+        "type": "mcq",
+        "q": "He has not finished ___ .",
+        "options": [
+          "already",
+          "yet",
+          "ever",
+          "since"
+        ],
+        "answer": 1,
+        "why": "yet في نهاية النفي."
+      },
+      {
+        "type": "mcq",
+        "q": "They ___ already eaten.",
+        "options": [
+          "has",
+          "have",
+          "are",
+          "did"
+        ],
+        "answer": 1,
+        "why": "مع they نستخدم have."
+      },
+      {
+        "type": "mcq",
+        "q": "I ___ never seen snow.",
+        "options": [
+          "has",
+          "have",
+          "was",
+          "did"
+        ],
+        "answer": 1,
+        "why": "مع I نستخدم have."
+      },
+      {
+        "type": "mcq",
+        "q": "She has just ___ home.",
+        "options": [
+          "arrive",
+          "arrived",
+          "arriving",
+          "arrives"
+        ],
+        "answer": 1,
+        "why": "بعد has نستخدم التصريف الثالث."
+      },
+      {
+        "type": "mcq",
+        "q": "How long ___ you lived here?",
+        "options": [
+          "has",
+          "have",
+          "are",
+          "did"
+        ],
+        "answer": 1,
+        "why": "السؤال في المضارع التام يبدأ بـ have."
+      }
+    ]
+  },
+  {
+    "id": "w-p11-b1-conditionals",
+    "level": "B1",
+    "type": "construction",
+    "title": "First conditional practice",
+    "titleAr": "تدريب على الشرط الأول",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "If I see Ahmed, I ___ him.",
+        "options": [
+          "tell",
+          "will tell",
+          "told",
+          "telling"
+        ],
+        "answer": 1,
+        "why": "النتيجة المستقبلية مع will."
+      },
+      {
+        "type": "mcq",
+        "q": "If it ___, the match will be cancelled.",
+        "options": [
+          "rain",
+          "rains",
+          "will rain",
+          "raining"
+        ],
+        "answer": 1,
+        "why": "بعد if مضارع بسيط."
+      },
+      {
+        "type": "mcq",
+        "q": "You will be tired if you ___ late.",
+        "options": [
+          "sleep",
+          "will sleep",
+          "slept",
+          "sleeping"
+        ],
+        "answer": 0,
+        "why": "بعد if نستخدم sleep."
+      },
+      {
+        "type": "mcq",
+        "q": "If she does not hurry, she ___ the bus.",
+        "options": [
+          "miss",
+          "misses",
+          "will miss",
+          "missing"
+        ],
+        "answer": 2,
+        "why": "النتيجة مع will."
+      },
+      {
+        "type": "mcq",
+        "q": "If we save money, we ___ travel next year.",
+        "options": [
+          "can",
+          "could have",
+          "were",
+          "has"
+        ],
+        "answer": 0,
+        "why": "can تعبر عن إمكانية في النتيجة."
+      },
+      {
+        "type": "mcq",
+        "q": "If he ___ harder, he will improve.",
+        "options": [
+          "practice",
+          "practises",
+          "will practise",
+          "practising"
+        ],
+        "answer": 1,
+        "why": "مع he نضيف s."
+      },
+      {
+        "type": "mcq",
+        "q": "I will call you if I ___ time.",
+        "options": [
+          "have",
+          "will have",
+          "had",
+          "having"
+        ],
+        "answer": 0,
+        "why": "بعد if: have."
+      },
+      {
+        "type": "mcq",
+        "q": "If they invite us, we ___ .",
+        "options": [
+          "come",
+          "came",
+          "will come",
+          "coming"
+        ],
+        "answer": 2,
+        "why": "النتيجة المستقبلية: will come."
+      },
+      {
+        "type": "mcq",
+        "q": "Unless you study, you ___ pass.",
+        "options": [
+          "will",
+          "will not",
+          "are",
+          "have"
+        ],
+        "answer": 1,
+        "why": "unless تعني if not."
+      }
+    ]
+  },
+  {
+    "id": "w-p11-b2-passive",
+    "level": "B2",
+    "type": "construction",
+    "title": "Passive voice practice",
+    "titleAr": "تدريب على المبني للمجهول",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "The office ___ every evening.",
+        "options": [
+          "cleans",
+          "is cleaned",
+          "cleaned",
+          "is cleaning"
+        ],
+        "answer": 1,
+        "why": "المضارع البسيط المبني للمجهول."
+      },
+      {
+        "type": "mcq",
+        "q": "The road ___ last year.",
+        "options": [
+          "repairs",
+          "is repaired",
+          "was repaired",
+          "has repair"
+        ],
+        "answer": 2,
+        "why": "الماضي البسيط المبني للمجهول."
+      },
+      {
+        "type": "mcq",
+        "q": "These products ___ in Europe.",
+        "options": [
+          "make",
+          "are made",
+          "is made",
+          "made"
+        ],
+        "answer": 1,
+        "why": "products جمع."
+      },
+      {
+        "type": "mcq",
+        "q": "The decision ___ tomorrow.",
+        "options": [
+          "will announce",
+          "will be announced",
+          "announced",
+          "is announcing"
+        ],
+        "answer": 1,
+        "why": "المستقبل المبني للمجهول: will be + pp."
+      },
+      {
+        "type": "mcq",
+        "q": "The documents have ___ signed.",
+        "options": [
+          "be",
+          "been",
+          "being",
+          "was"
+        ],
+        "answer": 1,
+        "why": "المضارع التام المبني للمجهول: have been + pp."
+      },
+      {
+        "type": "mcq",
+        "q": "The suspect ___ by the police yesterday.",
+        "options": [
+          "questioned",
+          "was questioned",
+          "is question",
+          "has question"
+        ],
+        "answer": 1,
+        "why": "الماضي المبني للمجهول."
+      },
+      {
+        "type": "mcq",
+        "q": "English ___ in many countries.",
+        "options": [
+          "speaks",
+          "is spoken",
+          "is speaking",
+          "spoke"
+        ],
+        "answer": 1,
+        "why": "is + التصريف الثالث."
+      },
+      {
+        "type": "mcq",
+        "q": "The rooms ___ every morning.",
+        "options": [
+          "prepare",
+          "are prepared",
+          "are preparing",
+          "prepares"
+        ],
+        "answer": 1,
+        "why": "نستخدم المضارع البسيط المبني للمجهول لوصف إجراء متكرر؛ rooms جمع."
+      },
+      {
+        "type": "mcq",
+        "q": "The new rule ___ next month.",
+        "options": [
+          "introduces",
+          "introduced",
+          "will be introduced",
+          "will introduce"
+        ],
+        "answer": 2,
+        "why": "المستقبل المبني للمجهول."
+      }
+    ]
+  }
+]

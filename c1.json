@@ -1,0 +1,2244 @@
+[
+  {
+    "id": "c1-ambiguous",
+    "word": "ambiguous",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "ar": "غامض",
+    "meanings": [
+      {
+        "ar": "غامض (يحتمل أكثر من معنى)",
+        "pos": "adjective",
+        "example": "The wording of the contract is ambiguous.",
+        "exampleAr": "صياغة العقد غامضة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "clear"
+    ]
+  },
+  {
+    "id": "c1-compelling",
+    "word": "compelling",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/kəmˈpelɪŋ/",
+    "ar": "مقنع",
+    "meanings": [
+      {
+        "ar": "مقنع، جذّاب",
+        "pos": "adjective",
+        "example": "She made a compelling argument.",
+        "exampleAr": "قدّمت حجة مقنعة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-scrutiny",
+    "word": "scrutiny",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "politics",
+    "pos": "noun",
+    "ipa": "/ˈskruːtəni/",
+    "ar": "تدقيق",
+    "meanings": [
+      {
+        "ar": "تدقيق صارم",
+        "pos": "noun",
+        "example": "The plan came under public scrutiny.",
+        "exampleAr": "خضعت الخطة لتدقيق الرأي العام."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-mitigate",
+    "word": "mitigate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "nature",
+    "pos": "verb",
+    "ipa": "/ˈmɪtɪɡeɪt/",
+    "ar": "يخفّف",
+    "meanings": [
+      {
+        "ar": "يخفّف (من أثر)",
+        "pos": "verb",
+        "example": "Trees help mitigate the effects of heat.",
+        "exampleAr": "تساعد الأشجار في التخفيف من آثار الحرارة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-resilient",
+    "word": "resilient",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/rɪˈzɪliənt/",
+    "ar": "مرِن",
+    "meanings": [
+      {
+        "ar": "مرِن، قادر على التعافي",
+        "pos": "adjective",
+        "example": "Children are often very resilient.",
+        "exampleAr": "غالباً ما يكون الأطفال قادرين على التعافي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-pragmatic",
+    "word": "pragmatic",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/præɡˈmætɪk/",
+    "ar": "عملي",
+    "meanings": [
+      {
+        "ar": "عملي، واقعي",
+        "pos": "adjective",
+        "example": "We need a pragmatic solution.",
+        "exampleAr": "نحتاج إلى حل عملي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-perception",
+    "word": "perception",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/pərˈsepʃn/",
+    "ar": "تصوّر",
+    "meanings": [
+      {
+        "ar": "إدراك، تصوّر",
+        "pos": "noun",
+        "example": "Public perception of the brand has changed.",
+        "exampleAr": "تغيّر تصوّر الناس عن العلامة التجارية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-discretion",
+    "word": "discretion",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/dɪˈskreʃn/",
+    "ar": "حصافة",
+    "meanings": [
+      {
+        "ar": "حصافة، تقدير",
+        "pos": "noun",
+        "example": "Use your discretion with private information.",
+        "exampleAr": "تصرّف بحصافة مع المعلومات الخاصة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-volatile",
+    "word": "volatile",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "adjective",
+    "ipa": "/ˈvɑːlətl/",
+    "ar": "متقلّب",
+    "meanings": [
+      {
+        "ar": "متقلّب",
+        "pos": "adjective",
+        "example": "Oil prices are volatile.",
+        "exampleAr": "أسعار النفط متقلبة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-legitimate",
+    "word": "legitimate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "politics",
+    "pos": "adjective",
+    "ipa": "/lɪˈdʒɪtəmət/",
+    "ar": "مشروع",
+    "meanings": [
+      {
+        "ar": "مشروع، شرعي",
+        "pos": "adjective",
+        "example": "She had a legitimate reason to complain.",
+        "exampleAr": "كان لديها سبب مشروع للشكوى."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-nuance",
+    "word": "nuance",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ˈnuːɑːns/",
+    "ar": "فارق دقيق",
+    "meanings": [
+      {
+        "ar": "فارق دقيق في المعنى",
+        "pos": "noun",
+        "example": "The translation misses the nuance.",
+        "exampleAr": "الترجمة تغفل الفارق الدقيق."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p12-anticipate",
+    "word": "anticipate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "work-business",
+    "pos": "verb",
+    "ar": "يتوقع",
+    "meanings": [
+      {
+        "ar": "يتوقع",
+        "pos": "verb",
+        "example": "We anticipate a rise in demand.",
+        "exampleAr": "نتوقع ارتفاع الطلب."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/æntˈɪsʌpˌeɪt/"
+  },
+  {
+    "id": "p12-comprehensive",
+    "word": "comprehensive",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ar": "شامل",
+    "meanings": [
+      {
+        "ar": "شامل",
+        "pos": "adjective",
+        "example": "The report offers a comprehensive analysis.",
+        "exampleAr": "يقدم التقرير تحليلاً شاملاً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/kˌɑmpɹihˈɛnsɪv/"
+  },
+  {
+    "id": "p12-deteriorate",
+    "word": "deteriorate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "daily-life",
+    "pos": "verb",
+    "ar": "يتدهور",
+    "meanings": [
+      {
+        "ar": "يتدهور",
+        "pos": "verb",
+        "example": "The road conditions deteriorated after the storm.",
+        "exampleAr": "تدهورت حالة الطرق بعد العاصفة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/dɪtˈɪɹiɝˌeɪt/"
+  },
+  {
+    "id": "p12-discrepancy",
+    "word": "discrepancy",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ar": "تباين / اختلاف",
+    "meanings": [
+      {
+        "ar": "تباين / اختلاف",
+        "pos": "noun",
+        "example": "We noticed a discrepancy in the figures.",
+        "exampleAr": "لاحظنا اختلافاً في الأرقام."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/dɪskɹˈɛpʌnsi/"
+  },
+  {
+    "id": "p12-facilitate",
+    "word": "facilitate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "technology",
+    "pos": "verb",
+    "ar": "يسهّل",
+    "meanings": [
+      {
+        "ar": "يسهّل",
+        "pos": "verb",
+        "example": "Technology can facilitate communication.",
+        "exampleAr": "يمكن للتكنولوجيا تسهيل التواصل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/fʌsˈɪlʌtˌeɪt/"
+  },
+  {
+    "id": "p12-integrity",
+    "word": "integrity",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "نزاهة / تكامل",
+    "meanings": [
+      {
+        "ar": "نزاهة / تكامل",
+        "pos": "noun",
+        "example": "Professional integrity builds trust.",
+        "exampleAr": "النزاهة المهنية تبني الثقة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ˌɪntˈɛɡɹʌti/"
+  },
+  {
+    "id": "p12-viable",
+    "word": "viable",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "adjective",
+    "ar": "قابل للتطبيق",
+    "meanings": [
+      {
+        "ar": "قابل للتطبيق",
+        "pos": "adjective",
+        "example": "We need a financially viable plan.",
+        "exampleAr": "نحتاج إلى خطة قابلة للاستمرار مالياً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/vˈaɪʌbʌl/"
+  },
+  {
+    "id": "p12-withstand",
+    "word": "withstand",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "technology",
+    "pos": "verb",
+    "ar": "يتحمل / يصمد أمام",
+    "meanings": [
+      {
+        "ar": "يتحمل / يصمد أمام",
+        "pos": "verb",
+        "example": "The system must withstand heavy demand.",
+        "exampleAr": "يجب أن يتحمل النظام الطلب المرتفع."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/wɪθstˈænd/"
+  },
+  {
+    "id": "p13-c1-abolish",
+    "word": "abolish",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "politics",
+    "pos": "verb",
+    "ipa": "/ɐbˈɒlɪʃ/",
+    "ar": "يلغي",
+    "meanings": [
+      {
+        "ar": "يلغي",
+        "pos": "verb",
+        "example": "People often use the verb 'abolish' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «abolish» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-accumulate",
+    "word": "accumulate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "verb",
+    "ipa": "/ɐkjˈuːmjʊlˌe‍ɪt/",
+    "ar": "يراكم",
+    "meanings": [
+      {
+        "ar": "يراكم",
+        "pos": "verb",
+        "example": "People often use the verb 'accumulate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «accumulate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-advocate",
+    "word": "advocate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "politics",
+    "pos": "verb",
+    "ipa": "/ˈadvəkˌe‍ɪt/",
+    "ar": "يدافع عن / يؤيد",
+    "meanings": [
+      {
+        "ar": "يدافع عن / يؤيد",
+        "pos": "verb",
+        "example": "People often use the verb 'advocate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «advocate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-ambition",
+    "word": "ambition",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "emotions",
+    "pos": "noun",
+    "ipa": "/ambˈɪʃən/",
+    "ar": "طموح",
+    "meanings": [
+      {
+        "ar": "طموح",
+        "pos": "noun",
+        "example": "The noun 'ambition' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «ambition» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-articulate",
+    "word": "articulate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɑːtˈɪkjʊlˌe‍ɪt/",
+    "ar": "يعبر بوضوح",
+    "meanings": [
+      {
+        "ar": "يعبر بوضوح",
+        "pos": "verb",
+        "example": "People often use the verb 'articulate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «articulate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-coherent",
+    "word": "coherent",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/kə‍ʊhˈi‍əɹənt/",
+    "ar": "مترابط",
+    "meanings": [
+      {
+        "ar": "مترابط",
+        "pos": "adjective",
+        "example": "The adjective 'coherent' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «coherent» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-concede",
+    "word": "concede",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/kənsˈiːd/",
+    "ar": "يقر / يعترف",
+    "meanings": [
+      {
+        "ar": "يقر / يعترف",
+        "pos": "verb",
+        "example": "People often use the verb 'concede' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «concede» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-contemplate",
+    "word": "contemplate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "emotions",
+    "pos": "verb",
+    "ipa": "/kˈɒntɪmplˌe‍ɪt/",
+    "ar": "يتأمل / يفكر ملياً",
+    "meanings": [
+      {
+        "ar": "يتأمل / يفكر ملياً",
+        "pos": "verb",
+        "example": "People often use the verb 'contemplate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «contemplate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-contradiction",
+    "word": "contradiction",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/kˌɒntɹədˈɪkʃən/",
+    "ar": "تناقض",
+    "meanings": [
+      {
+        "ar": "تناقض",
+        "pos": "noun",
+        "example": "The noun 'contradiction' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «contradiction» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-conventional",
+    "word": "conventional",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/kənvˈɛnʃənə‍l/",
+    "ar": "تقليدي",
+    "meanings": [
+      {
+        "ar": "تقليدي",
+        "pos": "adjective",
+        "example": "The adjective 'conventional' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «conventional» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-correlation",
+    "word": "correlation",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/kˌɒɹɪlˈe‍ɪʃən/",
+    "ar": "ارتباط",
+    "meanings": [
+      {
+        "ar": "ارتباط",
+        "pos": "noun",
+        "example": "The noun 'correlation' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «correlation» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-differentiate",
+    "word": "differentiate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/dˌɪfəɹˈɛnʃɪˌe‍ɪt/",
+    "ar": "يميز",
+    "meanings": [
+      {
+        "ar": "يميز",
+        "pos": "verb",
+        "example": "People often use the verb 'differentiate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «differentiate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-elaborate",
+    "word": "elaborate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɪlˈabəɹˌe‍ɪt/",
+    "ar": "يفصل / مفصل",
+    "meanings": [
+      {
+        "ar": "يفصل / مفصل",
+        "pos": "verb",
+        "example": "People often use the verb 'elaborate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «elaborate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-empirical",
+    "word": "empirical",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/ɛmpˈɪɹɪkə‍l/",
+    "ar": "تجريبي",
+    "meanings": [
+      {
+        "ar": "تجريبي",
+        "pos": "adjective",
+        "example": "The adjective 'empirical' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «empirical» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-exaggerate",
+    "word": "exaggerate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɛɡzˈad‍ʒəɹˌe‍ɪt/",
+    "ar": "يبالغ",
+    "meanings": [
+      {
+        "ar": "يبالغ",
+        "pos": "verb",
+        "example": "People often use the verb 'exaggerate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «exaggerate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-infrastructure",
+    "word": "infrastructure",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/ˈɪnfɹəstɹˌʌkt‍ʃə/",
+    "ar": "بنية تحتية",
+    "meanings": [
+      {
+        "ar": "بنية تحتية",
+        "pos": "noun",
+        "example": "The noun 'infrastructure' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «infrastructure» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-notion",
+    "word": "notion",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/nˈə‍ʊʃən/",
+    "ar": "مفهوم / تصور",
+    "meanings": [
+      {
+        "ar": "مفهوم / تصور",
+        "pos": "noun",
+        "example": "The noun 'notion' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «notion» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-persistent",
+    "word": "persistent",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/pəsˈɪstənt/",
+    "ar": "مثابر / مستمر",
+    "meanings": [
+      {
+        "ar": "مثابر / مستمر",
+        "pos": "adjective",
+        "example": "The adjective 'persistent' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «persistent» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-preliminary",
+    "word": "preliminary",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/pɹɪlˈɪmɪnəɹi/",
+    "ar": "تمهيدي",
+    "meanings": [
+      {
+        "ar": "تمهيدي",
+        "pos": "adjective",
+        "example": "The adjective 'preliminary' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «preliminary» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-profound",
+    "word": "profound",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/pɹəfˈa‍ʊnd/",
+    "ar": "عميق",
+    "meanings": [
+      {
+        "ar": "عميق",
+        "pos": "adjective",
+        "example": "The adjective 'profound' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «profound» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-ambivalent-extra",
+    "word": "ambivalent",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/ambˈɪvələnt/",
+    "ar": "متردد / متضارب المشاعر",
+    "meanings": [
+      {
+        "ar": "متردد / متضارب المشاعر",
+        "pos": "adjective",
+        "example": "The adjective 'ambivalent' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «ambivalent» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-contemporary-extra",
+    "word": "contemporary",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/kəntˈɛmpəɹəɹi/",
+    "ar": "معاصر",
+    "meanings": [
+      {
+        "ar": "معاصر",
+        "pos": "adjective",
+        "example": "The adjective 'contemporary' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «contemporary» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-deprive-extra",
+    "word": "deprive",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/dɪpɹˈa‍ɪv/",
+    "ar": "يحرم",
+    "meanings": [
+      {
+        "ar": "يحرم",
+        "pos": "verb",
+        "example": "People often use the verb 'deprive' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «deprive» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-explicit-extra",
+    "word": "explicit",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/ɛksplˈɪsɪt/",
+    "ar": "صريح / واضح",
+    "meanings": [
+      {
+        "ar": "صريح / واضح",
+        "pos": "adjective",
+        "example": "The adjective 'explicit' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «explicit» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-implicit-extra",
+    "word": "implicit",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/ɪmplˈɪsɪt/",
+    "ar": "ضمني",
+    "meanings": [
+      {
+        "ar": "ضمني",
+        "pos": "adjective",
+        "example": "The adjective 'implicit' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «implicit» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-inherent-extra",
+    "word": "inherent",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/ɪnhˈi‍əɹənt/",
+    "ar": "متأصل",
+    "meanings": [
+      {
+        "ar": "متأصل",
+        "pos": "adjective",
+        "example": "The adjective 'inherent' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «inherent» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-marginalise-extra",
+    "word": "marginalise",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/mˈɑːd‍ʒɪnəlˌa‍ɪz/",
+    "ar": "يهمش",
+    "meanings": [
+      {
+        "ar": "يهمش",
+        "pos": "verb",
+        "example": "People often use the verb 'marginalise' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «marginalise» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-plausible-extra",
+    "word": "plausible",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/plˈɔːzəbə‍l/",
+    "ar": "معقول / محتمل",
+    "meanings": [
+      {
+        "ar": "معقول / محتمل",
+        "pos": "adjective",
+        "example": "The adjective 'plausible' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «plausible» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-predominantly-extra",
+    "word": "predominantly",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adverb",
+    "ipa": "/pɹɪdˈɒmɪnəntli/",
+    "ar": "في الغالب",
+    "meanings": [
+      {
+        "ar": "في الغالب",
+        "pos": "adverb",
+        "example": "The adverb 'predominantly' can change the meaning of a sentence.",
+        "exampleAr": "تظهر كلمة «predominantly» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-scrutinise-extra",
+    "word": "scrutinise",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/skɹˈuːtɪnˌa‍ɪz/",
+    "ar": "يدقق",
+    "meanings": [
+      {
+        "ar": "يدقق",
+        "pos": "verb",
+        "example": "People often use the verb 'scrutinise' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «scrutinise» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-constrain-final",
+    "word": "constrain",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/kənstɹˈe‍ɪn/",
+    "ar": "يقيد",
+    "meanings": [
+      {
+        "ar": "يقيد",
+        "pos": "verb",
+        "example": "People often use the verb 'constrain' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «constrain» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-disseminate-final",
+    "word": "disseminate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/dɪsˈɛmɪnˌe‍ɪt/",
+    "ar": "ينشر / يعمم",
+    "meanings": [
+      {
+        "ar": "ينشر / يعمم",
+        "pos": "verb",
+        "example": "People often use the verb 'disseminate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «disseminate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-exacerbate-final",
+    "word": "exacerbate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/ɛɡzˈasəbˌe‍ɪt/",
+    "ar": "يفاقم",
+    "meanings": [
+      {
+        "ar": "يفاقم",
+        "pos": "verb",
+        "example": "People often use the verb 'exacerbate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «exacerbate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-resilience-final",
+    "word": "resilience",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "emotions",
+    "pos": "noun",
+    "ipa": "/ɹɪsˈɪli‍əns/",
+    "ar": "قدرة على التعافي",
+    "meanings": [
+      {
+        "ar": "قدرة على التعافي",
+        "pos": "noun",
+        "example": "The noun 'resilience' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «resilience» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-unprecedented-final",
+    "word": "unprecedented",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/ʌnpɹˈɛsɪdəntɪd/",
+    "ar": "غير مسبوق",
+    "meanings": [
+      {
+        "ar": "غير مسبوق",
+        "pos": "adjective",
+        "example": "The adjective 'unprecedented' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «unprecedented» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-c1-transformative-final3",
+    "word": "transformative",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/tɹansfˈɔːmətˌɪv/",
+    "ar": "تحويلي / قادر على إحداث تغيير",
+    "meanings": [
+      {
+        "ar": "تحويلي / قادر على إحداث تغيير",
+        "pos": "adjective",
+        "example": "The adjective 'transformative' is useful to recognise in advanced English texts.",
+        "exampleAr": "من المفيد التعرف على كلمة «transformative» في النصوص الإنجليزية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-arbitrary",
+    "word": "arbitrary",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/ˈɑːbɪtɹəɹi/",
+    "ar": "اعتباطي؛ عشوائي",
+    "meanings": [
+      {
+        "ar": "اعتباطي؛ عشوائي",
+        "pos": "adjective",
+        "example": "The decision seemed arbitrary and unfair.",
+        "exampleAr": "بدا القرار اعتباطياً وغير عادل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-contradict",
+    "word": "contradict",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/kˌɒntɹədˈɪkt/",
+    "ar": "يناقض",
+    "meanings": [
+      {
+        "ar": "يناقض",
+        "pos": "verb",
+        "example": "These figures contradict the earlier report.",
+        "exampleAr": "تناقض هذه الأرقام التقرير السابق."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-implication",
+    "word": "implication",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ˌɪmplɪkˈe‍ɪʃən/",
+    "ar": "تداعٍ؛ دلالة",
+    "meanings": [
+      {
+        "ar": "تداعٍ؛ دلالة",
+        "pos": "noun",
+        "example": "We discussed the wider implications of the policy.",
+        "exampleAr": "ناقشنا التداعيات الأوسع للسياسة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-prevalent",
+    "word": "prevalent",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/pɹˈɛvələnt/",
+    "ar": "شائع؛ منتشر",
+    "meanings": [
+      {
+        "ar": "شائع؛ منتشر",
+        "pos": "adjective",
+        "example": "Remote work is prevalent in some industries.",
+        "exampleAr": "العمل عن بعد شائع في بعض القطاعات."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-convoluted",
+    "word": "convoluted",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/kˌɒnvəlˈuːtɪd/",
+    "ar": "معقد ومتعرج",
+    "meanings": [
+      {
+        "ar": "معقد ومتعرج",
+        "pos": "adjective",
+        "example": "The contract uses convoluted language.",
+        "exampleAr": "يستخدم العقد لغة معقدة وملتوية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-discerning",
+    "word": "discerning",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/dɪsˈɜːnɪŋ/",
+    "ar": "ثاقب التمييز؛ حسن الحكم",
+    "meanings": [
+      {
+        "ar": "ثاقب التمييز؛ حسن الحكم",
+        "pos": "adjective",
+        "example": "A discerning reader notices subtle assumptions.",
+        "exampleAr": "يلاحظ القارئ الثاقب الافتراضات الدقيقة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-exhaustive",
+    "word": "exhaustive",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/ɛɡzˈɔːstɪv/",
+    "ar": "شامل ومستقصٍ",
+    "meanings": [
+      {
+        "ar": "شامل ومستقصٍ",
+        "pos": "adjective",
+        "example": "The report provides an exhaustive review.",
+        "exampleAr": "يقدم التقرير مراجعة شاملة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-inconclusive",
+    "word": "inconclusive",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/ɪnkənklˈuːsɪv/",
+    "ar": "غير حاسم",
+    "meanings": [
+      {
+        "ar": "غير حاسم",
+        "pos": "adjective",
+        "example": "The initial findings were inconclusive.",
+        "exampleAr": "لم تكن النتائج الأولية حاسمة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-intricate",
+    "word": "intricate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/ˈɪntɹɪkət/",
+    "ar": "معقد ودقيق التفاصيل",
+    "meanings": [
+      {
+        "ar": "معقد ودقيق التفاصيل",
+        "pos": "adjective",
+        "example": "The novel has an intricate plot.",
+        "exampleAr": "للرواية حبكة معقدة ودقيقة التفاصيل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-meticulous",
+    "word": "meticulous",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/mɛtˈɪkjʊləs/",
+    "ar": "دقيق للغاية",
+    "meanings": [
+      {
+        "ar": "دقيق للغاية",
+        "pos": "adjective",
+        "example": "She keeps meticulous financial records.",
+        "exampleAr": "تحتفظ بسجلات مالية دقيقة للغاية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-obsolete",
+    "word": "obsolete",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "technology",
+    "pos": "adjective",
+    "ipa": "/ˈɒbsəlˌiːt/",
+    "ar": "عفا عليه الزمن",
+    "meanings": [
+      {
+        "ar": "عفا عليه الزمن",
+        "pos": "adjective",
+        "example": "The software became obsolete.",
+        "exampleAr": "أصبح البرنامج قديماً وغير صالح للاستخدام."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-ostensibly",
+    "word": "ostensibly",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adverb",
+    "ipa": "/ɒstˈɛnsəbli/",
+    "ar": "ظاهرياً؛ فيما يبدو",
+    "meanings": [
+      {
+        "ar": "ظاهرياً؛ فيما يبدو",
+        "pos": "adverb",
+        "example": "The policy was ostensibly designed to save money.",
+        "exampleAr": "صُممت السياسة ظاهرياً لتوفير المال."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p14-tentative",
+    "word": "tentative",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/tˈɛntətˌɪv/",
+    "ar": "مبدئي؛ غير نهائي",
+    "meanings": [
+      {
+        "ar": "مبدئي؛ غير نهائي",
+        "pos": "adjective",
+        "example": "We reached a tentative agreement.",
+        "exampleAr": "توصلنا إلى اتفاق مبدئي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-substantiate",
+    "word": "substantiate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/səbstˈanʃɪˌe‍ɪt/",
+    "ar": "يدعم بالأدلة؛ يثبت",
+    "meanings": [
+      {
+        "ar": "يدعم بالأدلة؛ يثبت",
+        "pos": "verb",
+        "example": "You must substantiate your claims with evidence.",
+        "exampleAr": "يجب أن تدعم ادعاءاتك بالأدلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-convey",
+    "word": "convey",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/kənvˈe‍ɪ/",
+    "ar": "ينقل؛ يوصل",
+    "meanings": [
+      {
+        "ar": "ينقل؛ يوصل",
+        "pos": "verb",
+        "example": "A good presentation conveys complex ideas clearly.",
+        "exampleAr": "ينقل العرض الجيد الأفكار المعقدة بوضوح."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-disproportionate",
+    "word": "disproportionate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/dˌɪspɹəpˈɔːʃənət/",
+    "ar": "غير متناسب",
+    "meanings": [
+      {
+        "ar": "غير متناسب",
+        "pos": "adjective",
+        "example": "The policy places a disproportionate burden on small firms.",
+        "exampleAr": "تفرض السياسة عبئاً غير متناسب على الشركات الصغيرة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-rigorous",
+    "word": "rigorous",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/ɹˈɪɡəɹəs/",
+    "ar": "صارم؛ دقيق المنهج",
+    "meanings": [
+      {
+        "ar": "صارم؛ دقيق المنهج",
+        "pos": "adjective",
+        "example": "The study followed a rigorous research method.",
+        "exampleAr": "اتبعت الدراسة منهجاً بحثياً صارماً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-subsequent",
+    "word": "subsequent",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/sˈʌbsɪkwənt/",
+    "ar": "لاحق",
+    "meanings": [
+      {
+        "ar": "لاحق",
+        "pos": "adjective",
+        "example": "Subsequent research confirmed the initial results.",
+        "exampleAr": "أكدت الأبحاث اللاحقة النتائج الأولية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-undoubtedly",
+    "word": "undoubtedly",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "adverb",
+    "ipa": "/ʌndˈa‍ʊtɪdli/",
+    "ar": "بلا شك",
+    "meanings": [
+      {
+        "ar": "بلا شك",
+        "pos": "adverb",
+        "example": "The policy will undoubtedly affect local businesses.",
+        "exampleAr": "ستؤثر السياسة بلا شك في الشركات المحلية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-contentious",
+    "word": "contentious",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/kəntˈɛnʃəs/",
+    "ar": "مثير للجدل",
+    "meanings": [
+      {
+        "ar": "مثير للجدل",
+        "pos": "adjective",
+        "example": "The proposal remains a contentious issue.",
+        "exampleAr": "لا يزال المقترح قضية مثيرة للجدل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p15-detrimental",
+    "word": "detrimental",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "health",
+    "pos": "adjective",
+    "ipa": "/dˌɛtɹɪmˈɛntə‍l/",
+    "ar": "ضار",
+    "meanings": [
+      {
+        "ar": "ضار",
+        "pos": "adjective",
+        "example": "A lack of sleep can be detrimental to concentration.",
+        "exampleAr": "قد يكون نقص النوم ضاراً بالتركيز."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-transparency",
+    "word": "transparency",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/tɹanspˈaɹənsi/",
+    "ar": "الشفافية",
+    "meanings": [
+      {
+        "ar": "الشفافية",
+        "pos": "noun",
+        "example": "The report examines transparency and its effect on the economy.",
+        "exampleAr": "يدرس التقرير الشفافية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-disparity",
+    "word": "disparity",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/dɪspˈaɹɪti/",
+    "ar": "تفاوت",
+    "meanings": [
+      {
+        "ar": "تفاوت",
+        "pos": "noun",
+        "example": "The report examines disparity and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تفاوت وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-legitimacy",
+    "word": "legitimacy",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/ləd‍ʒˈɪtɪməsi/",
+    "ar": "الشرعية",
+    "meanings": [
+      {
+        "ar": "الشرعية",
+        "pos": "noun",
+        "example": "The report examines legitimacy and its effect on the economy.",
+        "exampleAr": "يدرس التقرير الشرعية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-vulnerability",
+    "word": "vulnerability",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/vˌʌlnəɹəbˈɪlɪti/",
+    "ar": "هشاشة",
+    "meanings": [
+      {
+        "ar": "هشاشة",
+        "pos": "noun",
+        "example": "The report examines vulnerability and its effect on the economy.",
+        "exampleAr": "يدرس التقرير هشاشة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-recession",
+    "word": "recession",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ɹɪsˈɛʃən/",
+    "ar": "ركود اقتصادي",
+    "meanings": [
+      {
+        "ar": "ركود اقتصادي",
+        "pos": "noun",
+        "example": "The report examines recession and its effect on the economy.",
+        "exampleAr": "يدرس التقرير ركود اقتصادي وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-allocation",
+    "word": "allocation",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ˌaləkˈe‍ɪʃən/",
+    "ar": "تخصيص",
+    "meanings": [
+      {
+        "ar": "تخصيص",
+        "pos": "noun",
+        "example": "The report examines allocation and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تخصيص وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-subsidy",
+    "word": "subsidy",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/sˈʌbsɪdi/",
+    "ar": "إعانة مالية",
+    "meanings": [
+      {
+        "ar": "إعانة مالية",
+        "pos": "noun",
+        "example": "The report examines subsidy and its effect on the economy.",
+        "exampleAr": "يدرس التقرير إعانة مالية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-pervasive",
+    "word": "pervasive",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "nature",
+    "pos": "adjective",
+    "ipa": "/pəvˈe‍ɪsɪv/",
+    "ar": "واسع الانتشار",
+    "meanings": [
+      {
+        "ar": "واسع الانتشار",
+        "pos": "adjective",
+        "example": "The new policy is pervasive across modern society.",
+        "exampleAr": "واسع الانتشار في المجتمع الحديث."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-macroeconomics",
+    "word": "macroeconomics",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/mˌakɹəɹˌiːkənˈɒmɪks/",
+    "ar": "اقتصاد كلي",
+    "meanings": [
+      {
+        "ar": "اقتصاد كلي",
+        "pos": "noun",
+        "example": "The report examines macroeconomics and its effect on the economy.",
+        "exampleAr": "يدرس التقرير اقتصاد كلي وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-purchasing-power",
+    "word": "purchasing power",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/pˈɜːt‍ʃɪsɪŋpˈa‍ʊə/",
+    "ar": "قدرة شرائية",
+    "meanings": [
+      {
+        "ar": "قدرة شرائية",
+        "pos": "noun",
+        "example": "The report examines purchasing power and its effect on the economy.",
+        "exampleAr": "يدرس التقرير قدرة شرائية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-fiscal-policy",
+    "word": "fiscal policy",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/fˈɪskə‍lpˈɒlɪsi/",
+    "ar": "سياسة مالية",
+    "meanings": [
+      {
+        "ar": "سياسة مالية",
+        "pos": "noun",
+        "example": "The report examines fiscal policy and its effect on the economy.",
+        "exampleAr": "يدرس التقرير سياسة مالية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-monetary-policy",
+    "word": "monetary policy",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/mˈʌnɪtəɹipˈɒlɪsi/",
+    "ar": "سياسة نقدية",
+    "meanings": [
+      {
+        "ar": "سياسة نقدية",
+        "pos": "noun",
+        "example": "The report examines monetary policy and its effect on the economy.",
+        "exampleAr": "يدرس التقرير سياسة نقدية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-liquidity",
+    "word": "liquidity",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/lɪkwˈɪdɪti/",
+    "ar": "سيولة",
+    "meanings": [
+      {
+        "ar": "سيولة",
+        "pos": "noun",
+        "example": "The report examines liquidity and its effect on the economy.",
+        "exampleAr": "يدرس التقرير سيولة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-solvency",
+    "word": "solvency",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/sˈɒlvənsi/",
+    "ar": "ملاءة مالية",
+    "meanings": [
+      {
+        "ar": "ملاءة مالية",
+        "pos": "noun",
+        "example": "The report examines solvency and its effect on the economy.",
+        "exampleAr": "يدرس التقرير ملاءة مالية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-depreciation",
+    "word": "depreciation",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/dɪpɹˌiːʃɪˈe‍ɪʃən/",
+    "ar": "انخفاض القيمة",
+    "meanings": [
+      {
+        "ar": "انخفاض القيمة",
+        "pos": "noun",
+        "example": "The report examines depreciation and its effect on the economy.",
+        "exampleAr": "يدرس التقرير انخفاض القيمة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-appreciation",
+    "word": "appreciation",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ɐpɹˌiːʃɪˈe‍ɪʃən/",
+    "ar": "ارتفاع القيمة",
+    "meanings": [
+      {
+        "ar": "ارتفاع القيمة",
+        "pos": "noun",
+        "example": "The report examines appreciation and its effect on the economy.",
+        "exampleAr": "يدرس التقرير ارتفاع القيمة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-volatility",
+    "word": "volatility",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/vˌɒlɐtˈɪlɪti/",
+    "ar": "تقلب",
+    "meanings": [
+      {
+        "ar": "تقلب",
+        "pos": "noun",
+        "example": "The report examines volatility and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تقلب وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-externality",
+    "word": "externality",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ɛkstˈɜːnˈalɪti/",
+    "ar": "أثر خارجي",
+    "meanings": [
+      {
+        "ar": "أثر خارجي",
+        "pos": "noun",
+        "example": "The report examines externality and its effect on the economy.",
+        "exampleAr": "يدرس التقرير أثر خارجي وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-marginalisation",
+    "word": "marginalisation",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/mˌɑːd‍ʒɪnəla‍ɪzˈe‍ɪʃən/",
+    "ar": "تهميش",
+    "meanings": [
+      {
+        "ar": "تهميش",
+        "pos": "noun",
+        "example": "The report examines marginalisation and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تهميش وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-cohesion",
+    "word": "cohesion",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/kə‍ʊhˈiːʒən/",
+    "ar": "تماسك",
+    "meanings": [
+      {
+        "ar": "تماسك",
+        "pos": "noun",
+        "example": "The report examines cohesion and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تماسك وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-pluralism",
+    "word": "pluralism",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/plˈʊ‍əɹəlˌɪzəm/",
+    "ar": "تعددية",
+    "meanings": [
+      {
+        "ar": "تعددية",
+        "pos": "noun",
+        "example": "The report examines pluralism and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تعددية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-bureaucracy",
+    "word": "bureaucracy",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/bjʊ‍əɹˈɒkɹəsi/",
+    "ar": "بيروقراطية",
+    "meanings": [
+      {
+        "ar": "بيروقراطية",
+        "pos": "noun",
+        "example": "The report examines bureaucracy and its effect on the economy.",
+        "exampleAr": "يدرس التقرير بيروقراطية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-jurisdiction",
+    "word": "jurisdiction",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/d‍ʒˌʊ‍əɹɪsdˈɪkʃən/",
+    "ar": "اختصاص قضائي",
+    "meanings": [
+      {
+        "ar": "اختصاص قضائي",
+        "pos": "noun",
+        "example": "The report examines jurisdiction and its effect on the economy.",
+        "exampleAr": "يدرس التقرير اختصاص قضائي وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-proliferation",
+    "word": "proliferation",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/pɹəlˌɪfəɹˈe‍ɪʃən/",
+    "ar": "انتشار متزايد",
+    "meanings": [
+      {
+        "ar": "انتشار متزايد",
+        "pos": "noun",
+        "example": "The report examines proliferation and its effect on the economy.",
+        "exampleAr": "يدرس التقرير انتشار متزايد وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-precedent",
+    "word": "precedent",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/pɹˈɛsɪdənt/",
+    "ar": "سابقة",
+    "meanings": [
+      {
+        "ar": "سابقة",
+        "pos": "noun",
+        "example": "The report examines precedent and its effect on the economy.",
+        "exampleAr": "يدرس التقرير سابقة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-discourse",
+    "word": "discourse",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/dˈɪskɔːs/",
+    "ar": "خطاب",
+    "meanings": [
+      {
+        "ar": "خطاب",
+        "pos": "noun",
+        "example": "The report examines discourse and its effect on the economy.",
+        "exampleAr": "يدرس التقرير خطاب وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-paradigm",
+    "word": "paradigm",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/pˈaɹədˌa‍ɪm/",
+    "ar": "نموذج فكري",
+    "meanings": [
+      {
+        "ar": "نموذج فكري",
+        "pos": "noun",
+        "example": "The report examines paradigm and its effect on the economy.",
+        "exampleAr": "يدرس التقرير نموذج فكري وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-corroborate",
+    "word": "corroborate",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/kəɹˈɒbəɹˌe‍ɪt/",
+    "ar": "يعزز بالدليل",
+    "meanings": [
+      {
+        "ar": "يعزز بالدليل",
+        "pos": "verb",
+        "example": "The team will corroborate the claim with evidence.",
+        "exampleAr": "يعزز الباحث الادعاء بالأدلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-reconcile",
+    "word": "reconcile",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɹˈɛkənsˌa‍ɪl/",
+    "ar": "يوفّق",
+    "meanings": [
+      {
+        "ar": "يوفّق",
+        "pos": "verb",
+        "example": "The committee tried to reconcile the two accounts.",
+        "exampleAr": "يوفق المحقق بين الروايتين."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-infer",
+    "word": "infer",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɪnfˈɜː/",
+    "ar": "يستنتج",
+    "meanings": [
+      {
+        "ar": "يستنتج",
+        "pos": "verb",
+        "example": "We can infer the likely cause.",
+        "exampleAr": "يستنتج الباحث السبب المحتمل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-exemplify",
+    "word": "exemplify",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɛɡzˈɛmplɪfˌa‍ɪ/",
+    "ar": "يجسّد بمثال",
+    "meanings": [
+      {
+        "ar": "يجسّد بمثال",
+        "pos": "verb",
+        "example": "The team will exemplify the principle.",
+        "exampleAr": "يجسد المثال المبدأ."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-reciprocity",
+    "word": "reciprocity",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/ɹɪsɪpɹˈɒsɪti/",
+    "ar": "المعاملة بالمثل",
+    "meanings": [
+      {
+        "ar": "المعاملة بالمثل",
+        "pos": "noun",
+        "example": "The report examines reciprocity and its effect on the economy.",
+        "exampleAr": "يدرس التقرير المعاملة بالمثل وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-autonomy",
+    "word": "autonomy",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/ɔːtˈɒnəmi/",
+    "ar": "استقلالية",
+    "meanings": [
+      {
+        "ar": "استقلالية",
+        "pos": "noun",
+        "example": "The report examines autonomy and its effect on the economy.",
+        "exampleAr": "يدرس التقرير استقلالية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-feasibility",
+    "word": "feasibility",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/fˌiːzəbˈɪlɪti/",
+    "ar": "قابلية التنفيذ",
+    "meanings": [
+      {
+        "ar": "قابلية التنفيذ",
+        "pos": "noun",
+        "example": "The report examines feasibility and its effect on the economy.",
+        "exampleAr": "يدرس التقرير قابلية التنفيذ وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-prevalence",
+    "word": "prevalence",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/pɹˈɛvələns/",
+    "ar": "انتشار",
+    "meanings": [
+      {
+        "ar": "انتشار",
+        "pos": "noun",
+        "example": "The report examines prevalence and its effect on the economy.",
+        "exampleAr": "يدرس التقرير انتشار وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "c1-p16-convergence",
+    "word": "convergence",
+    "level": "C1",
+    "difficulty": 5,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/kənvˈɜːd‍ʒəns/",
+    "ar": "تقارب",
+    "meanings": [
+      {
+        "ar": "تقارب",
+        "pos": "noun",
+        "example": "The report examines convergence and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تقارب وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  }
+]

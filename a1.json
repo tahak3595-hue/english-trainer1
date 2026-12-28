@@ -1,0 +1,3205 @@
+[
+  {
+    "id": "a1-hello",
+    "word": "hello",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "communication",
+    "pos": "interjection",
+    "ipa": "/həˈloʊ/",
+    "ar": "مرحباً",
+    "meanings": [
+      {
+        "ar": "مرحباً (تحية)",
+        "pos": "interjection",
+        "example": "Hello, my name is Sara.",
+        "exampleAr": "مرحباً، اسمي سارة."
+      }
+    ],
+    "synonyms": [
+      "hi"
+    ],
+    "antonyms": [
+      "goodbye"
+    ]
+  },
+  {
+    "id": "a1-water",
+    "word": "water",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/ˈwɔːtər/",
+    "ar": "ماء",
+    "meanings": [
+      {
+        "ar": "ماء",
+        "pos": "noun",
+        "example": "Can I have a glass of water, please?",
+        "exampleAr": "هل يمكنني الحصول على كوب ماء من فضلك؟"
+      },
+      {
+        "ar": "يسقي",
+        "pos": "verb",
+        "example": "I water the plants every morning.",
+        "exampleAr": "أسقي النباتات كل صباح."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-book",
+    "word": "book",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/bʊk/",
+    "ar": "كتاب",
+    "meanings": [
+      {
+        "ar": "كتاب",
+        "pos": "noun",
+        "example": "I read a book every month.",
+        "exampleAr": "أقرأ كتاباً كل شهر."
+      },
+      {
+        "ar": "يحجز",
+        "pos": "verb",
+        "example": "I want to book a table for two.",
+        "exampleAr": "أريد أن أحجز طاولة لشخصين."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-family",
+    "word": "family",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/ˈfæməli/",
+    "ar": "عائلة",
+    "meanings": [
+      {
+        "ar": "عائلة، أسرة",
+        "pos": "noun",
+        "example": "My family lives in Amman.",
+        "exampleAr": "تعيش عائلتي في عمّان."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-happy",
+    "word": "happy",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/ˈhæpi/",
+    "ar": "سعيد",
+    "meanings": [
+      {
+        "ar": "سعيد",
+        "pos": "adjective",
+        "example": "She is happy because it is her birthday.",
+        "exampleAr": "هي سعيدة لأنه يوم ميلادها."
+      }
+    ],
+    "synonyms": [
+      "glad",
+      "cheerful"
+    ],
+    "antonyms": [
+      "sad",
+      "unhappy"
+    ]
+  },
+  {
+    "id": "a1-eat",
+    "word": "eat",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "verb",
+    "ipa": "/iːt/",
+    "ar": "يأكل",
+    "meanings": [
+      {
+        "ar": "يأكل، يتناول",
+        "pos": "verb",
+        "example": "We usually eat dinner at seven.",
+        "exampleAr": "نتناول العشاء عادةً في السابعة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-train",
+    "word": "train",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "noun",
+    "ipa": "/treɪn/",
+    "ar": "قطار",
+    "meanings": [
+      {
+        "ar": "قطار",
+        "pos": "noun",
+        "example": "The train to Cairo leaves at nine.",
+        "exampleAr": "يغادر القطار المتجه إلى القاهرة في التاسعة."
+      },
+      {
+        "ar": "يتدرّب",
+        "pos": "verb",
+        "example": "She trains at the gym three times a week.",
+        "exampleAr": "تتدرّب في النادي الرياضي ثلاث مرات في الأسبوع."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-doctor",
+    "word": "doctor",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "health",
+    "pos": "noun",
+    "ipa": "/ˈdɑːktər/",
+    "ar": "طبيب",
+    "meanings": [
+      {
+        "ar": "طبيب",
+        "pos": "noun",
+        "example": "I have an appointment with the doctor today.",
+        "exampleAr": "لدي موعد مع الطبيب اليوم."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-phone",
+    "word": "phone",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "technology",
+    "pos": "noun",
+    "ipa": "/foʊn/",
+    "ar": "هاتف",
+    "meanings": [
+      {
+        "ar": "هاتف",
+        "pos": "noun",
+        "example": "My phone is on the table.",
+        "exampleAr": "هاتفي على الطاولة."
+      },
+      {
+        "ar": "يتصل هاتفياً",
+        "pos": "verb",
+        "example": "I will phone you tonight.",
+        "exampleAr": "سأتصل بك هاتفياً الليلة."
+      }
+    ],
+    "synonyms": [
+      "call"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "a1-friend",
+    "word": "friend",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/frend/",
+    "ar": "صديق",
+    "meanings": [
+      {
+        "ar": "صديق",
+        "pos": "noun",
+        "example": "He is my best friend.",
+        "exampleAr": "هو أفضل صديق لي."
+      }
+    ],
+    "synonyms": [
+      "mate"
+    ],
+    "antonyms": [
+      "enemy"
+    ]
+  },
+  {
+    "id": "a1-house",
+    "word": "house",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/haʊs/",
+    "ar": "بيت",
+    "meanings": [
+      {
+        "ar": "بيت، منزل",
+        "pos": "noun",
+        "example": "We live in a small house near the sea.",
+        "exampleAr": "نعيش في بيت صغير قرب البحر."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-school",
+    "word": "school",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/skuːl/",
+    "ar": "مدرسة",
+    "meanings": [
+      {
+        "ar": "مدرسة",
+        "pos": "noun",
+        "example": "My sister goes to school by bus.",
+        "exampleAr": "تذهب أختي إلى المدرسة بالحافلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-work",
+    "word": "work",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/wɜːrk/",
+    "ar": "يعمل",
+    "meanings": [
+      {
+        "ar": "يعمل",
+        "pos": "verb",
+        "example": "He works in a bank.",
+        "exampleAr": "هو يعمل في بنك."
+      },
+      {
+        "ar": "عمل، شغل",
+        "pos": "noun",
+        "example": "I have a lot of work today.",
+        "exampleAr": "لدي كثير من العمل اليوم."
+      },
+      {
+        "ar": "يعمل (يؤدّي وظيفته)",
+        "pos": "verb",
+        "example": "The printer does not work.",
+        "exampleAr": "الطابعة لا تعمل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-mother",
+    "word": "mother",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/ˈmʌðər/",
+    "ar": "أم",
+    "meanings": [
+      {
+        "ar": "أم",
+        "pos": "noun",
+        "example": "My mother cooks very well.",
+        "exampleAr": "تطبخ أمي بشكل ممتاز."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-big",
+    "word": "big",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/bɪɡ/",
+    "ar": "كبير",
+    "meanings": [
+      {
+        "ar": "كبير",
+        "pos": "adjective",
+        "example": "They have a big garden.",
+        "exampleAr": "لديهم حديقة كبيرة."
+      }
+    ],
+    "synonyms": [
+      "large"
+    ],
+    "antonyms": [
+      "small"
+    ]
+  },
+  {
+    "id": "a1-drink",
+    "word": "drink",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "verb",
+    "ipa": "/drɪŋk/",
+    "ar": "يشرب",
+    "meanings": [
+      {
+        "ar": "يشرب",
+        "pos": "verb",
+        "example": "I drink tea in the morning.",
+        "exampleAr": "أشرب الشاي في الصباح."
+      },
+      {
+        "ar": "مشروب",
+        "pos": "noun",
+        "example": "Would you like a drink?",
+        "exampleAr": "هل تريد مشروباً؟"
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-sleep",
+    "word": "sleep",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "health",
+    "pos": "verb",
+    "ipa": "/sliːp/",
+    "ar": "ينام",
+    "meanings": [
+      {
+        "ar": "ينام",
+        "pos": "verb",
+        "example": "The baby sleeps in the afternoon.",
+        "exampleAr": "ينام الطفل بعد الظهر."
+      },
+      {
+        "ar": "نوم",
+        "pos": "noun",
+        "example": "Children need ten hours of sleep.",
+        "exampleAr": "يحتاج الأطفال إلى عشر ساعات من النوم."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "wake up"
+    ]
+  },
+  {
+    "id": "a1-bus",
+    "word": "bus",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "noun",
+    "ipa": "/bʌs/",
+    "ar": "حافلة",
+    "meanings": [
+      {
+        "ar": "حافلة، باص",
+        "pos": "noun",
+        "example": "The bus stops in front of the school.",
+        "exampleAr": "تتوقف الحافلة أمام المدرسة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-market",
+    "word": "market",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ˈmɑːrkɪt/",
+    "ar": "سوق",
+    "meanings": [
+      {
+        "ar": "سوق",
+        "pos": "noun",
+        "example": "We buy fresh fruit at the market.",
+        "exampleAr": "نشتري الفاكهة الطازجة من السوق."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-buy",
+    "word": "buy",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "economics",
+    "pos": "verb",
+    "ipa": "/baɪ/",
+    "ar": "يشتري",
+    "meanings": [
+      {
+        "ar": "يشتري",
+        "pos": "verb",
+        "example": "I want to buy a new bag.",
+        "exampleAr": "أريد أن أشتري حقيبة جديدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "sell"
+    ]
+  },
+  {
+    "id": "a1-sell",
+    "word": "sell",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "economics",
+    "pos": "verb",
+    "ipa": "/sel/",
+    "ar": "يبيع",
+    "meanings": [
+      {
+        "ar": "يبيع",
+        "pos": "verb",
+        "example": "He sells vegetables in the market.",
+        "exampleAr": "هو يبيع الخضروات في السوق."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "buy"
+    ]
+  },
+  {
+    "id": "a1-morning",
+    "word": "morning",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ˈmɔːrnɪŋ/",
+    "ar": "صباح",
+    "meanings": [
+      {
+        "ar": "صباح",
+        "pos": "noun",
+        "example": "I go for a walk in the morning.",
+        "exampleAr": "أذهب للمشي في الصباح."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "evening"
+    ]
+  },
+  {
+    "id": "a1-cold",
+    "word": "cold",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "health",
+    "pos": "adjective",
+    "ipa": "/koʊld/",
+    "ar": "بارد",
+    "meanings": [
+      {
+        "ar": "بارد",
+        "pos": "adjective",
+        "example": "The water is very cold.",
+        "exampleAr": "الماء بارد جداً."
+      },
+      {
+        "ar": "نزلة برد",
+        "pos": "noun",
+        "example": "I have a cold, so I am staying home.",
+        "exampleAr": "أنا مصاب بنزلة برد، لذلك أبقى في البيت."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "hot"
+    ]
+  },
+  {
+    "id": "a1-hot",
+    "word": "hot",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/hɑːt/",
+    "ar": "حار",
+    "meanings": [
+      {
+        "ar": "ساخن",
+        "pos": "adjective",
+        "example": "Be careful, the soup is hot.",
+        "exampleAr": "انتبه، الحساء ساخن."
+      },
+      {
+        "ar": "حار (الطقس)",
+        "pos": "adjective",
+        "example": "It is very hot in summer.",
+        "exampleAr": "الجو حار جداً في الصيف."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "cold"
+    ]
+  },
+  {
+    "id": "a1-teacher",
+    "word": "teacher",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ˈtiːtʃər/",
+    "ar": "معلم",
+    "meanings": [
+      {
+        "ar": "معلم، مدرّس",
+        "pos": "noun",
+        "example": "Our teacher is very patient.",
+        "exampleAr": "معلمنا صبور جداً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-student",
+    "word": "student",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ˈstuːdnt/",
+    "ar": "طالب",
+    "meanings": [
+      {
+        "ar": "طالب",
+        "pos": "noun",
+        "example": "She is a university student.",
+        "exampleAr": "هي طالبة جامعية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-city",
+    "word": "city",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "noun",
+    "ipa": "/ˈsɪti/",
+    "ar": "مدينة",
+    "meanings": [
+      {
+        "ar": "مدينة",
+        "pos": "noun",
+        "example": "Cairo is a big city.",
+        "exampleAr": "القاهرة مدينة كبيرة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-money",
+    "word": "money",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ˈmʌni/",
+    "ar": "مال",
+    "meanings": [
+      {
+        "ar": "مال، نقود",
+        "pos": "noun",
+        "example": "I do not have enough money.",
+        "exampleAr": "ليس لدي مال كافٍ."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-help",
+    "word": "help",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/help/",
+    "ar": "يساعد",
+    "meanings": [
+      {
+        "ar": "يساعد",
+        "pos": "verb",
+        "example": "Can you help me with this bag?",
+        "exampleAr": "هل يمكنك مساعدتي في حمل هذه الحقيبة؟"
+      },
+      {
+        "ar": "مساعدة",
+        "pos": "noun",
+        "example": "Thank you for your help.",
+        "exampleAr": "شكراً على مساعدتك."
+      }
+    ],
+    "synonyms": [
+      "assist"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "a1-sad",
+    "word": "sad",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/sæd/",
+    "ar": "حزين",
+    "meanings": [
+      {
+        "ar": "حزين",
+        "pos": "adjective",
+        "example": "He was sad when his friend left.",
+        "exampleAr": "كان حزيناً عندما غادر صديقه."
+      }
+    ],
+    "synonyms": [
+      "unhappy"
+    ],
+    "antonyms": [
+      "happy"
+    ]
+  },
+  {
+    "id": "a1-apple",
+    "word": "apple",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/ˈæpl/",
+    "ar": "تفاحة",
+    "meanings": [
+      {
+        "ar": "تفاحة",
+        "pos": "noun",
+        "example": "I eat an apple every day.",
+        "exampleAr": "آكل تفاحة كل يوم."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-sun",
+    "word": "sun",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "nature",
+    "pos": "noun",
+    "ipa": "/sʌn/",
+    "ar": "شمس",
+    "meanings": [
+      {
+        "ar": "شمس",
+        "pos": "noun",
+        "example": "The sun rises in the east.",
+        "exampleAr": "تشرق الشمس من الشرق."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-tree",
+    "word": "tree",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "nature",
+    "pos": "noun",
+    "ipa": "/triː/",
+    "ar": "شجرة",
+    "meanings": [
+      {
+        "ar": "شجرة",
+        "pos": "noun",
+        "example": "There is a tall tree behind our house.",
+        "exampleAr": "توجد شجرة طويلة خلف بيتنا."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-ask",
+    "word": "ask",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/æsk/",
+    "ar": "يسأل",
+    "meanings": [
+      {
+        "ar": "يسأل",
+        "pos": "verb",
+        "example": "Please ask the teacher a question.",
+        "exampleAr": "من فضلك اسأل المعلم سؤالاً."
+      },
+      {
+        "ar": "يطلب",
+        "pos": "verb",
+        "example": "She asked me for some help.",
+        "exampleAr": "طلبت مني بعض المساعدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "answer"
+    ]
+  },
+  {
+    "id": "a1-answer",
+    "word": "answer",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ˈænsər/",
+    "ar": "يجيب",
+    "meanings": [
+      {
+        "ar": "يجيب",
+        "pos": "verb",
+        "example": "Can you answer this question?",
+        "exampleAr": "هل تستطيع الإجابة عن هذا السؤال؟"
+      },
+      {
+        "ar": "إجابة",
+        "pos": "noun",
+        "example": "I do not know the answer.",
+        "exampleAr": "لا أعرف الإجابة."
+      }
+    ],
+    "synonyms": [
+      "reply"
+    ],
+    "antonyms": [
+      "ask"
+    ]
+  },
+  {
+    "id": "a1-rain",
+    "word": "rain",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "nature",
+    "pos": "noun",
+    "ipa": "/reɪn/",
+    "ar": "مطر",
+    "meanings": [
+      {
+        "ar": "مطر",
+        "pos": "noun",
+        "example": "I do not like the rain.",
+        "exampleAr": "لا أحب المطر."
+      },
+      {
+        "ar": "يمطر",
+        "pos": "verb",
+        "example": "It rains a lot in winter.",
+        "exampleAr": "تمطر كثيراً في الشتاء."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-car",
+    "word": "car",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "noun",
+    "ipa": "/kɑːr/",
+    "ar": "سيارة",
+    "meanings": [
+      {
+        "ar": "سيارة",
+        "pos": "noun",
+        "example": "My father drives a red car.",
+        "exampleAr": "يقود والدي سيارة حمراء."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-door",
+    "word": "door",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/dɔːr/",
+    "ar": "باب",
+    "meanings": [
+      {
+        "ar": "باب",
+        "pos": "noun",
+        "example": "Please close the door.",
+        "exampleAr": "من فضلك أغلق الباب."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-window",
+    "word": "window",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ˈwɪndoʊ/",
+    "ar": "نافذة",
+    "meanings": [
+      {
+        "ar": "نافذة",
+        "pos": "noun",
+        "example": "She opens the window every morning.",
+        "exampleAr": "تفتح النافذة كل صباح."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-table",
+    "word": "table",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ˈteɪbl/",
+    "ar": "طاولة",
+    "meanings": [
+      {
+        "ar": "طاولة",
+        "pos": "noun",
+        "example": "The keys are on the table.",
+        "exampleAr": "المفاتيح على الطاولة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-chair",
+    "word": "chair",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/tʃer/",
+    "ar": "كرسي",
+    "meanings": [
+      {
+        "ar": "كرسي",
+        "pos": "noun",
+        "example": "Take a chair and sit down.",
+        "exampleAr": "خذ كرسياً واجلس."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-bed",
+    "word": "bed",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/bed/",
+    "ar": "سرير",
+    "meanings": [
+      {
+        "ar": "سرير",
+        "pos": "noun",
+        "example": "I go to bed at eleven.",
+        "exampleAr": "أذهب إلى السرير في الحادية عشرة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-bread",
+    "word": "bread",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/bred/",
+    "ar": "خبز",
+    "meanings": [
+      {
+        "ar": "خبز",
+        "pos": "noun",
+        "example": "We buy fresh bread every day.",
+        "exampleAr": "نشتري خبزاً طازجاً كل يوم."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-milk",
+    "word": "milk",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/mɪlk/",
+    "ar": "حليب",
+    "meanings": [
+      {
+        "ar": "حليب",
+        "pos": "noun",
+        "example": "She drinks a glass of milk.",
+        "exampleAr": "تشرب كأساً من الحليب."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-rice",
+    "word": "rice",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/raɪs/",
+    "ar": "أرز",
+    "meanings": [
+      {
+        "ar": "أرز",
+        "pos": "noun",
+        "example": "We eat rice with chicken.",
+        "exampleAr": "نأكل الأرز مع الدجاج."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-fish",
+    "word": "fish",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/fɪʃ/",
+    "ar": "سمك",
+    "meanings": [
+      {
+        "ar": "سمك",
+        "pos": "noun",
+        "example": "My uncle likes fresh fish.",
+        "exampleAr": "يحب عمي السمك الطازج."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-egg",
+    "word": "egg",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/eɡ/",
+    "ar": "بيضة",
+    "meanings": [
+      {
+        "ar": "بيضة",
+        "pos": "noun",
+        "example": "I have an egg for breakfast.",
+        "exampleAr": "أتناول بيضة على الفطور."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-tea",
+    "word": "tea",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/tiː/",
+    "ar": "شاي",
+    "meanings": [
+      {
+        "ar": "شاي",
+        "pos": "noun",
+        "example": "Would you like some tea?",
+        "exampleAr": "هل تريد بعض الشاي؟"
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-read",
+    "word": "read",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/riːd/",
+    "ar": "يقرأ",
+    "meanings": [
+      {
+        "ar": "يقرأ",
+        "pos": "verb",
+        "example": "I read the news every morning.",
+        "exampleAr": "أقرأ الأخبار كل صباح."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-write",
+    "word": "write",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/raɪt/",
+    "ar": "يكتب",
+    "meanings": [
+      {
+        "ar": "يكتب",
+        "pos": "verb",
+        "example": "Please write your name here.",
+        "exampleAr": "من فضلك اكتب اسمك هنا."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-walk",
+    "word": "walk",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/wɔːk/",
+    "ar": "يمشي",
+    "meanings": [
+      {
+        "ar": "يمشي",
+        "pos": "verb",
+        "example": "We walk to school together.",
+        "exampleAr": "نمشي إلى المدرسة معاً."
+      },
+      {
+        "ar": "نزهة على الأقدام",
+        "pos": "noun",
+        "example": "Let's go for a walk after dinner.",
+        "exampleAr": "لنذهب في نزهة على الأقدام بعد العشاء."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-open",
+    "word": "open",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/ˈoʊpən/",
+    "ar": "يفتح",
+    "meanings": [
+      {
+        "ar": "يفتح",
+        "pos": "verb",
+        "example": "Can you open the window?",
+        "exampleAr": "هل يمكنك فتح النافذة؟"
+      },
+      {
+        "ar": "مفتوح",
+        "pos": "adjective",
+        "example": "The shop is open until ten.",
+        "exampleAr": "المحل مفتوح حتى العاشرة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "close"
+    ]
+  },
+  {
+    "id": "a1-close",
+    "word": "close",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/kloʊz/",
+    "ar": "يغلق",
+    "meanings": [
+      {
+        "ar": "يغلق",
+        "pos": "verb",
+        "example": "The bank closes at four.",
+        "exampleAr": "يُغلق البنك في الرابعة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "open"
+    ]
+  },
+  {
+    "id": "a1-small",
+    "word": "small",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/smɔːl/",
+    "ar": "صغير",
+    "meanings": [
+      {
+        "ar": "صغير",
+        "pos": "adjective",
+        "example": "We live in a small flat.",
+        "exampleAr": "نعيش في شقة صغيرة."
+      }
+    ],
+    "synonyms": [
+      "little"
+    ],
+    "antonyms": [
+      "big"
+    ]
+  },
+  {
+    "id": "a1-new",
+    "word": "new",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/nuː/",
+    "ar": "جديد",
+    "meanings": [
+      {
+        "ar": "جديد",
+        "pos": "adjective",
+        "example": "I have a new phone.",
+        "exampleAr": "لدي هاتف جديد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "old"
+    ]
+  },
+  {
+    "id": "a1-old",
+    "word": "old",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/oʊld/",
+    "ar": "قديم",
+    "meanings": [
+      {
+        "ar": "قديم",
+        "pos": "adjective",
+        "example": "This building is very old.",
+        "exampleAr": "هذا المبنى قديم جداً."
+      },
+      {
+        "ar": "عمره",
+        "pos": "adjective",
+        "example": "How old are you?",
+        "exampleAr": "كم عمرك؟"
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "new",
+      "young"
+    ]
+  },
+  {
+    "id": "a1-good",
+    "word": "good",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/ɡʊd/",
+    "ar": "جيد",
+    "meanings": [
+      {
+        "ar": "جيد",
+        "pos": "adjective",
+        "example": "This is a good idea.",
+        "exampleAr": "هذه فكرة جيدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "bad"
+    ]
+  },
+  {
+    "id": "a1-bad",
+    "word": "bad",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/bæd/",
+    "ar": "سيئ",
+    "meanings": [
+      {
+        "ar": "سيئ",
+        "pos": "adjective",
+        "example": "The weather is bad today.",
+        "exampleAr": "الطقس سيئ اليوم."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "good"
+    ]
+  },
+  {
+    "id": "a1-father",
+    "word": "father",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/ˈfɑːðər/",
+    "ar": "أب",
+    "meanings": [
+      {
+        "ar": "أب",
+        "pos": "noun",
+        "example": "My father works in a hospital.",
+        "exampleAr": "يعمل والدي في مستشفى."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-brother",
+    "word": "brother",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/ˈbrʌðər/",
+    "ar": "أخ",
+    "meanings": [
+      {
+        "ar": "أخ",
+        "pos": "noun",
+        "example": "I have two brothers.",
+        "exampleAr": "لدي أخوان."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-sister",
+    "word": "sister",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/ˈsɪstər/",
+    "ar": "أخت",
+    "meanings": [
+      {
+        "ar": "أخت",
+        "pos": "noun",
+        "example": "My sister lives in Dubai.",
+        "exampleAr": "تعيش أختي في دبي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-address",
+    "word": "address",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ɐdɹˈɛs/",
+    "ar": "عنوان",
+    "meanings": [
+      {
+        "ar": "عنوان",
+        "pos": "noun",
+        "example": "The noun 'address' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «address» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-afraid",
+    "word": "afraid",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/ɐfɹˈe‍ɪd/",
+    "ar": "خائف",
+    "meanings": [
+      {
+        "ar": "خائف",
+        "pos": "adjective",
+        "example": "The adjective 'afraid' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «afraid» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-after",
+    "word": "after",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "preposition",
+    "ipa": "/ˈaftə/",
+    "ar": "بعد",
+    "meanings": [
+      {
+        "ar": "بعد",
+        "pos": "preposition",
+        "example": "The preposition 'after' helps show a relationship between ideas.",
+        "exampleAr": "تظهر كلمة «after» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-again",
+    "word": "again",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adverb",
+    "ipa": "/ɐɡˈɛn/",
+    "ar": "مرة أخرى",
+    "meanings": [
+      {
+        "ar": "مرة أخرى",
+        "pos": "adverb",
+        "example": "The adverb 'again' can change the meaning of a sentence.",
+        "exampleAr": "تظهر كلمة «again» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-airport",
+    "word": "airport",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "noun",
+    "ipa": "/ˈe‍əpɔːt/",
+    "ar": "مطار",
+    "meanings": [
+      {
+        "ar": "مطار",
+        "pos": "noun",
+        "example": "The noun 'airport' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «airport» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-almost",
+    "word": "almost",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adverb",
+    "ipa": "/ˈɔːlmə‍ʊst/",
+    "ar": "تقريباً",
+    "meanings": [
+      {
+        "ar": "تقريباً",
+        "pos": "adverb",
+        "example": "The adverb 'almost' can change the meaning of a sentence.",
+        "exampleAr": "تظهر كلمة «almost» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-always",
+    "word": "always",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adverb",
+    "ipa": "/ˈɔːlwe‍ɪz/",
+    "ar": "دائماً",
+    "meanings": [
+      {
+        "ar": "دائماً",
+        "pos": "adverb",
+        "example": "The adverb 'always' can change the meaning of a sentence.",
+        "exampleAr": "تظهر كلمة «always» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-around",
+    "word": "around",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "preposition",
+    "ipa": "/ɐɹˈa‍ʊnd/",
+    "ar": "حول",
+    "meanings": [
+      {
+        "ar": "حول",
+        "pos": "preposition",
+        "example": "The preposition 'around' helps show a relationship between ideas.",
+        "exampleAr": "تظهر كلمة «around» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-arrive",
+    "word": "arrive",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "verb",
+    "ipa": "/ɐɹˈa‍ɪv/",
+    "ar": "يصل",
+    "meanings": [
+      {
+        "ar": "يصل",
+        "pos": "verb",
+        "example": "People often use the verb 'arrive' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «arrive» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-artist",
+    "word": "artist",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/ˈɑːtɪst/",
+    "ar": "فنان",
+    "meanings": [
+      {
+        "ar": "فنان",
+        "pos": "noun",
+        "example": "The noun 'artist' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «artist» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-autumn",
+    "word": "autumn",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "nature",
+    "pos": "noun",
+    "ipa": "/ˈɔːtʌm/",
+    "ar": "الخريف",
+    "meanings": [
+      {
+        "ar": "الخريف",
+        "pos": "noun",
+        "example": "The noun 'autumn' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «autumn» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-beautiful",
+    "word": "beautiful",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/bjˈuːtifə‍l/",
+    "ar": "جميل",
+    "meanings": [
+      {
+        "ar": "جميل",
+        "pos": "adjective",
+        "example": "The adjective 'beautiful' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «beautiful» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-because",
+    "word": "because",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "communication",
+    "pos": "conjunction",
+    "ipa": "/bɪkˈʌz/",
+    "ar": "لأن",
+    "meanings": [
+      {
+        "ar": "لأن",
+        "pos": "conjunction",
+        "example": "The conjunction 'because' connects words or clauses.",
+        "exampleAr": "تظهر كلمة «because» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-begin",
+    "word": "begin",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/bɪɡˈɪn/",
+    "ar": "يبدأ",
+    "meanings": [
+      {
+        "ar": "يبدأ",
+        "pos": "verb",
+        "example": "People often use the verb 'begin' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «begin» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-between",
+    "word": "between",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "preposition",
+    "ipa": "/bɪtwˈiːn/",
+    "ar": "بين",
+    "meanings": [
+      {
+        "ar": "بين",
+        "pos": "preposition",
+        "example": "The preposition 'between' helps show a relationship between ideas.",
+        "exampleAr": "تظهر كلمة «between» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-birthday",
+    "word": "birthday",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/bˈɜːθde‍ɪ/",
+    "ar": "عيد ميلاد",
+    "meanings": [
+      {
+        "ar": "عيد ميلاد",
+        "pos": "noun",
+        "example": "The noun 'birthday' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «birthday» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-boring",
+    "word": "boring",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/bˈɔːɹɪŋ/",
+    "ar": "ممل",
+    "meanings": [
+      {
+        "ar": "ممل",
+        "pos": "adjective",
+        "example": "The adjective 'boring' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «boring» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-break",
+    "word": "break",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/bɹˈe‍ɪk/",
+    "ar": "استراحة",
+    "meanings": [
+      {
+        "ar": "استراحة",
+        "pos": "noun",
+        "example": "The noun 'break' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «break» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-busy",
+    "word": "busy",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/bˈɪzi/",
+    "ar": "مشغول",
+    "meanings": [
+      {
+        "ar": "مشغول",
+        "pos": "adjective",
+        "example": "The adjective 'busy' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «busy» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-careful",
+    "word": "careful",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/kˈe‍əfə‍l/",
+    "ar": "حذر",
+    "meanings": [
+      {
+        "ar": "حذر",
+        "pos": "adjective",
+        "example": "The adjective 'careful' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «careful» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-carry",
+    "word": "carry",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/kˈaɹi/",
+    "ar": "يحمل",
+    "meanings": [
+      {
+        "ar": "يحمل",
+        "pos": "verb",
+        "example": "People often use the verb 'carry' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «carry» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-cheap",
+    "word": "cheap",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "economics",
+    "pos": "adjective",
+    "ipa": "/t‍ʃˈiːp/",
+    "ar": "رخيص",
+    "meanings": [
+      {
+        "ar": "رخيص",
+        "pos": "adjective",
+        "example": "The adjective 'cheap' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «cheap» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-choose",
+    "word": "choose",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/t‍ʃˈuːz/",
+    "ar": "يختار",
+    "meanings": [
+      {
+        "ar": "يختار",
+        "pos": "verb",
+        "example": "People often use the verb 'choose' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «choose» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-clean",
+    "word": "clean",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/klˈiːn/",
+    "ar": "نظيف",
+    "meanings": [
+      {
+        "ar": "نظيف",
+        "pos": "adjective",
+        "example": "The adjective 'clean' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «clean» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-cloudy",
+    "word": "cloudy",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "nature",
+    "pos": "adjective",
+    "ipa": "/klˈa‍ʊdi/",
+    "ar": "غائم",
+    "meanings": [
+      {
+        "ar": "غائم",
+        "pos": "adjective",
+        "example": "The adjective 'cloudy' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «cloudy» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-cook",
+    "word": "cook",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "verb",
+    "ipa": "/kˈʊk/",
+    "ar": "يطبخ",
+    "meanings": [
+      {
+        "ar": "يطبخ",
+        "pos": "verb",
+        "example": "People often use the verb 'cook' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «cook» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-corner",
+    "word": "corner",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/kˈɔːnə/",
+    "ar": "زاوية",
+    "meanings": [
+      {
+        "ar": "زاوية",
+        "pos": "noun",
+        "example": "The noun 'corner' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «corner» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-country",
+    "word": "country",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/kˈʌntɹi/",
+    "ar": "بلد",
+    "meanings": [
+      {
+        "ar": "بلد",
+        "pos": "noun",
+        "example": "The noun 'country' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «country» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-dangerous",
+    "word": "dangerous",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "health",
+    "pos": "adjective",
+    "ipa": "/dˈe‍ɪnd‍ʒəɹəs/",
+    "ar": "خطير",
+    "meanings": [
+      {
+        "ar": "خطير",
+        "pos": "adjective",
+        "example": "The adjective 'dangerous' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «dangerous» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-different",
+    "word": "different",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/dˈɪfɹənt/",
+    "ar": "مختلف",
+    "meanings": [
+      {
+        "ar": "مختلف",
+        "pos": "adjective",
+        "example": "The adjective 'different' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «different» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-early",
+    "word": "early",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adverb",
+    "ipa": "/ˈɜːlɪ/",
+    "ar": "مبكراً",
+    "meanings": [
+      {
+        "ar": "مبكراً",
+        "pos": "adverb",
+        "example": "The adverb 'early' can change the meaning of a sentence.",
+        "exampleAr": "تظهر كلمة «early» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-easy",
+    "word": "easy",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "adjective",
+    "ipa": "/ˈiːzi/",
+    "ar": "سهل",
+    "meanings": [
+      {
+        "ar": "سهل",
+        "pos": "adjective",
+        "example": "The adjective 'easy' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «easy» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-email",
+    "word": "email",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "technology",
+    "pos": "noun",
+    "ipa": "/ˈiːme‍ɪl/",
+    "ar": "بريد إلكتروني",
+    "meanings": [
+      {
+        "ar": "بريد إلكتروني",
+        "pos": "noun",
+        "example": "The noun 'email' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «email» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-enough",
+    "word": "enough",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/ɪnˈʌf/",
+    "ar": "كافٍ",
+    "meanings": [
+      {
+        "ar": "كافٍ",
+        "pos": "adjective",
+        "example": "The adjective 'enough' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «enough» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-expensive",
+    "word": "expensive",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "economics",
+    "pos": "adjective",
+    "ipa": "/ɛkspˈɛnsɪv/",
+    "ar": "غالي الثمن",
+    "meanings": [
+      {
+        "ar": "غالي الثمن",
+        "pos": "adjective",
+        "example": "The adjective 'expensive' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «expensive» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-famous",
+    "word": "famous",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/fˈe‍ɪməs/",
+    "ar": "مشهور",
+    "meanings": [
+      {
+        "ar": "مشهور",
+        "pos": "adjective",
+        "example": "The adjective 'famous' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «famous» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-finish",
+    "word": "finish",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/fˈɪnɪʃ/",
+    "ar": "ينهي",
+    "meanings": [
+      {
+        "ar": "ينهي",
+        "pos": "verb",
+        "example": "People often use the verb 'finish' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «finish» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-animal-extra",
+    "word": "animal",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "nature",
+    "pos": "noun",
+    "ipa": "/ˈanɪmə‍l/",
+    "ar": "حيوان",
+    "meanings": [
+      {
+        "ar": "حيوان",
+        "pos": "noun",
+        "example": "The noun 'animal' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «animal» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-apartment-extra",
+    "word": "apartment",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ɐpˈɑːtmənt/",
+    "ar": "شقة",
+    "meanings": [
+      {
+        "ar": "شقة",
+        "pos": "noun",
+        "example": "The noun 'apartment' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «apartment» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-behind-extra",
+    "word": "behind",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "preposition",
+    "ipa": "/bɪhˈa‍ɪnd/",
+    "ar": "خلف",
+    "meanings": [
+      {
+        "ar": "خلف",
+        "pos": "preposition",
+        "example": "The expression 'behind' is useful in everyday English.",
+        "exampleAr": "تظهر كلمة «behind» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-bottle-extra",
+    "word": "bottle",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/bˈɒtə‍l/",
+    "ar": "زجاجة",
+    "meanings": [
+      {
+        "ar": "زجاجة",
+        "pos": "noun",
+        "example": "The noun 'bottle' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «bottle» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-breakfast-extra",
+    "word": "breakfast",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/bɹˈɛkfəst/",
+    "ar": "فطور",
+    "meanings": [
+      {
+        "ar": "فطور",
+        "pos": "noun",
+        "example": "The noun 'breakfast' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «breakfast» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-delicious-extra",
+    "word": "delicious",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "adjective",
+    "ipa": "/dɪlˈɪʃəs/",
+    "ar": "لذيذ",
+    "meanings": [
+      {
+        "ar": "لذيذ",
+        "pos": "adjective",
+        "example": "The adjective 'delicious' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «delicious» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-dictionary-extra",
+    "word": "dictionary",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/dˈɪkʃənəɹi/",
+    "ar": "قاموس",
+    "meanings": [
+      {
+        "ar": "قاموس",
+        "pos": "noun",
+        "example": "The noun 'dictionary' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «dictionary» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-excited-extra",
+    "word": "excited",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/ɛksˈa‍ɪtɪd/",
+    "ar": "متحمس",
+    "meanings": [
+      {
+        "ar": "متحمس",
+        "pos": "adjective",
+        "example": "The adjective 'excited' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «excited» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-friendly-extra",
+    "word": "friendly",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "adjective",
+    "ipa": "/fɹˈɛndli/",
+    "ar": "ودود",
+    "meanings": [
+      {
+        "ar": "ودود",
+        "pos": "adjective",
+        "example": "The adjective 'friendly' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «friendly» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-usually-extra",
+    "word": "usually",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adverb",
+    "ipa": "/jˈuːʒuːə‍li/",
+    "ar": "عادةً",
+    "meanings": [
+      {
+        "ar": "عادةً",
+        "pos": "adverb",
+        "example": "The adverb 'usually' can change the meaning of a sentence.",
+        "exampleAr": "تظهر كلمة «usually» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-bathroom-final",
+    "word": "bathroom",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/bˈaθɹuːm/",
+    "ar": "حمّام",
+    "meanings": [
+      {
+        "ar": "حمّام",
+        "pos": "noun",
+        "example": "The noun 'bathroom' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «bathroom» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-bedroom-final",
+    "word": "bedroom",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/bˈɛdɹuːm/",
+    "ar": "غرفة نوم",
+    "meanings": [
+      {
+        "ar": "غرفة نوم",
+        "pos": "noun",
+        "example": "The noun 'bedroom' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «bedroom» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-cousin-final",
+    "word": "cousin",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/kˈʌzən/",
+    "ar": "ابن / ابنة العم أو الخال",
+    "meanings": [
+      {
+        "ar": "ابن / ابنة العم أو الخال",
+        "pos": "noun",
+        "example": "The noun 'cousin' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «cousin» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-dentist-final",
+    "word": "dentist",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "health",
+    "pos": "noun",
+    "ipa": "/dˈɛntɪst/",
+    "ar": "طبيب أسنان",
+    "meanings": [
+      {
+        "ar": "طبيب أسنان",
+        "pos": "noun",
+        "example": "The noun 'dentist' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «dentist» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-floor-final",
+    "word": "floor",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/flˈɔː/",
+    "ar": "طابق / أرضية",
+    "meanings": [
+      {
+        "ar": "طابق / أرضية",
+        "pos": "noun",
+        "example": "The noun 'floor' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «floor» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-hungry-final",
+    "word": "hungry",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "adjective",
+    "ipa": "/hˈʌŋɡɹi/",
+    "ar": "جائع",
+    "meanings": [
+      {
+        "ar": "جائع",
+        "pos": "adjective",
+        "example": "The adjective 'hungry' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «hungry» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-kitchen-final",
+    "word": "kitchen",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/kˈɪt‍ʃən/",
+    "ar": "مطبخ",
+    "meanings": [
+      {
+        "ar": "مطبخ",
+        "pos": "noun",
+        "example": "The noun 'kitchen' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «kitchen» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-thirsty-final",
+    "word": "thirsty",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "health",
+    "pos": "adjective",
+    "ipa": "/θˈɜːsti/",
+    "ar": "عطشان",
+    "meanings": [
+      {
+        "ar": "عطشان",
+        "pos": "adjective",
+        "example": "The adjective 'thirsty' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «thirsty» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-playground-final2",
+    "word": "playground",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/plˈe‍ɪɡɹa‍ʊnd/",
+    "ar": "ملعب",
+    "meanings": [
+      {
+        "ar": "ملعب",
+        "pos": "noun",
+        "example": "The noun 'playground' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «playground» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-a1-weekend-final2",
+    "word": "weekend",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/wiːkˈɛnd/",
+    "ar": "عطلة نهاية الأسبوع",
+    "meanings": [
+      {
+        "ar": "عطلة نهاية الأسبوع",
+        "pos": "noun",
+        "example": "The noun 'weekend' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «weekend» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-quiet",
+    "word": "quiet",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/kwˈa‍ɪ‍ət/",
+    "ar": "هادئ",
+    "meanings": [
+      {
+        "ar": "هادئ",
+        "pos": "adjective",
+        "example": "The library is quiet in the morning.",
+        "exampleAr": "المكتبة هادئة في الصباح."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-noisy",
+    "word": "noisy",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/nˈɔ‍ɪzi/",
+    "ar": "صاخب",
+    "meanings": [
+      {
+        "ar": "صاخب",
+        "pos": "adjective",
+        "example": "The street is noisy at night.",
+        "exampleAr": "الشارع صاخب في الليل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-neighbour",
+    "word": "neighbour",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/nˈe‍ɪbə/",
+    "ar": "جار",
+    "meanings": [
+      {
+        "ar": "جار",
+        "pos": "noun",
+        "example": "Our neighbour has a friendly dog.",
+        "exampleAr": "لدى جارنا كلب أليف."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-wallet",
+    "word": "wallet",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/wˈɒlɪt/",
+    "ar": "محفظة نقود",
+    "meanings": [
+      {
+        "ar": "محفظة نقود",
+        "pos": "noun",
+        "example": "I keep my bus card in my wallet.",
+        "exampleAr": "أحتفظ ببطاقة الحافلة في محفظتي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-exit",
+    "word": "exit",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "noun",
+    "ipa": "/ˈɛɡzɪt/",
+    "ar": "مخرج",
+    "meanings": [
+      {
+        "ar": "مخرج",
+        "pos": "noun",
+        "example": "The emergency exit is behind you.",
+        "exampleAr": "مخرج الطوارئ خلفك."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-stairs",
+    "word": "stairs",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/stˈe‍əz/",
+    "ar": "درج",
+    "meanings": [
+      {
+        "ar": "درج",
+        "pos": "noun",
+        "example": "The lift is broken, so use the stairs.",
+        "exampleAr": "المصعد معطل، لذلك استخدم الدرج."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-lift",
+    "word": "lift",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/lˈɪft/",
+    "ar": "مصعد",
+    "meanings": [
+      {
+        "ar": "مصعد",
+        "pos": "noun",
+        "example": "Take the lift to the third floor.",
+        "exampleAr": "استقل المصعد إلى الطابق الثالث."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-across",
+    "word": "across",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "preposition",
+    "ipa": "/əkɹˈɒs/",
+    "ar": "على الجانب المقابل",
+    "meanings": [
+      {
+        "ar": "على الجانب المقابل",
+        "pos": "preposition",
+        "example": "The bank is across the street.",
+        "exampleAr": "البنك على الجانب المقابل من الشارع."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-straight",
+    "word": "straight",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "adverb",
+    "ipa": "/stɹˈe‍ɪt/",
+    "ar": "مباشرةً؛ مستقيم",
+    "meanings": [
+      {
+        "ar": "مباشرةً؛ مستقيم",
+        "pos": "adverb",
+        "example": "Go straight for two blocks.",
+        "exampleAr": "سر مباشرةً لمسافتين من الأبنية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-clinic",
+    "word": "clinic",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "health",
+    "pos": "noun",
+    "ipa": "/klˈɪnɪk/",
+    "ar": "عيادة",
+    "meanings": [
+      {
+        "ar": "عيادة",
+        "pos": "noun",
+        "example": "The clinic opens at eight.",
+        "exampleAr": "تفتح العيادة في الثامنة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-ceiling",
+    "word": "ceiling",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/sˈiːlɪŋ/",
+    "ar": "سقف",
+    "meanings": [
+      {
+        "ar": "سقف",
+        "pos": "noun",
+        "example": "The lamp is hanging from the ceiling.",
+        "exampleAr": "المصباح معلق من السقف."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-blanket",
+    "word": "blanket",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/blˈaŋkɪt/",
+    "ar": "بطانية",
+    "meanings": [
+      {
+        "ar": "بطانية",
+        "pos": "noun",
+        "example": "I need a warm blanket tonight.",
+        "exampleAr": "أحتاج إلى بطانية دافئة الليلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-drawer",
+    "word": "drawer",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/dɹˈɔː/",
+    "ar": "درج؛ جارور",
+    "meanings": [
+      {
+        "ar": "درج؛ جارور",
+        "pos": "noun",
+        "example": "The keys are in the top drawer.",
+        "exampleAr": "المفاتيح في الدرج العلوي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-pillow",
+    "word": "pillow",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/pˈɪlə‍ʊ/",
+    "ar": "وسادة",
+    "meanings": [
+      {
+        "ar": "وسادة",
+        "pos": "noun",
+        "example": "This pillow is very soft.",
+        "exampleAr": "هذه الوسادة ناعمة جداً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-umbrella",
+    "word": "umbrella",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ʌmbɹˈɛlə/",
+    "ar": "مظلة",
+    "meanings": [
+      {
+        "ar": "مظلة",
+        "pos": "noun",
+        "example": "Take an umbrella because it may rain.",
+        "exampleAr": "خذ مظلة لأنه قد تمطر."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-mirror",
+    "word": "mirror",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/mˈɪɹə/",
+    "ar": "مرآة",
+    "meanings": [
+      {
+        "ar": "مرآة",
+        "pos": "noun",
+        "example": "There is a mirror next to the door.",
+        "exampleAr": "توجد مرآة بجانب الباب."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p14-pocket",
+    "word": "pocket",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/pˈɒkɪt/",
+    "ar": "جيب",
+    "meanings": [
+      {
+        "ar": "جيب",
+        "pos": "noun",
+        "example": "He put the coins in his pocket.",
+        "exampleAr": "وضع العملات في جيبه."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-kettle",
+    "word": "kettle",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/kˈɛtə‍l/",
+    "ar": "غلاية",
+    "meanings": [
+      {
+        "ar": "غلاية",
+        "pos": "noun",
+        "example": "The kettle is on the kitchen table.",
+        "exampleAr": "الغلاية على طاولة المطبخ."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-shelf",
+    "word": "shelf",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/ʃˈɛlf/",
+    "ar": "رف",
+    "meanings": [
+      {
+        "ar": "رف",
+        "pos": "noun",
+        "example": "Put the books on the shelf.",
+        "exampleAr": "ضع الكتب على الرف."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-cushion",
+    "word": "cushion",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/kˈʊʃən/",
+    "ar": "وسادة صغيرة",
+    "meanings": [
+      {
+        "ar": "وسادة صغيرة",
+        "pos": "noun",
+        "example": "There is a blue cushion on the sofa.",
+        "exampleAr": "توجد وسادة زرقاء على الأريكة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-tap",
+    "word": "tap",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/tˈap/",
+    "ar": "صنبور",
+    "meanings": [
+      {
+        "ar": "صنبور",
+        "pos": "noun",
+        "example": "Please turn off the tap.",
+        "exampleAr": "يرجى إغلاق الصنبور."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-spoon",
+    "word": "spoon",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/spˈuːn/",
+    "ar": "ملعقة",
+    "meanings": [
+      {
+        "ar": "ملعقة",
+        "pos": "noun",
+        "example": "I need a spoon for my soup.",
+        "exampleAr": "أحتاج إلى ملعقة لشوربتي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-plate",
+    "word": "plate",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "food",
+    "pos": "noun",
+    "ipa": "/plˈe‍ɪt/",
+    "ar": "طبق",
+    "meanings": [
+      {
+        "ar": "طبق",
+        "pos": "noun",
+        "example": "She put the vegetables on a plate.",
+        "exampleAr": "وضعت الخضروات في طبق."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-quietly",
+    "word": "quietly",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "communication",
+    "pos": "adverb",
+    "ipa": "/kwˈa‍ɪ‍ətli/",
+    "ar": "بهدوء",
+    "meanings": [
+      {
+        "ar": "بهدوء",
+        "pos": "adverb",
+        "example": "Please speak quietly in the library.",
+        "exampleAr": "يرجى التحدث بهدوء في المكتبة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-carefully",
+    "word": "carefully",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adverb",
+    "ipa": "/kˈe‍əfəli/",
+    "ar": "بعناية",
+    "meanings": [
+      {
+        "ar": "بعناية",
+        "pos": "adverb",
+        "example": "Read the instructions carefully.",
+        "exampleAr": "اقرأ التعليمات بعناية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-borrow",
+    "word": "borrow",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/bˈɒɹə‍ʊ/",
+    "ar": "يستعير",
+    "meanings": [
+      {
+        "ar": "يستعير",
+        "pos": "verb",
+        "example": "Can I borrow your pen?",
+        "exampleAr": "هل يمكنني استعارة قلمك؟"
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-lend",
+    "word": "lend",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/lˈɛnd/",
+    "ar": "يُعير",
+    "meanings": [
+      {
+        "ar": "يُعير",
+        "pos": "verb",
+        "example": "I can lend you my dictionary.",
+        "exampleAr": "يمكنني إعارتك قاموسي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-invite",
+    "word": "invite",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "relationships",
+    "pos": "verb",
+    "ipa": "/ɪnvˈa‍ɪt/",
+    "ar": "يدعو",
+    "meanings": [
+      {
+        "ar": "يدعو",
+        "pos": "verb",
+        "example": "We want to invite our neighbours to dinner.",
+        "exampleAr": "نريد دعوة جيراننا إلى العشاء."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-leave",
+    "word": "leave",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "travel",
+    "pos": "verb",
+    "ipa": "/lˈiːv/",
+    "ar": "يغادر؛ يترك",
+    "meanings": [
+      {
+        "ar": "يغادر؛ يترك",
+        "pos": "verb",
+        "example": "We leave home early every morning.",
+        "exampleAr": "نغادر المنزل مبكراً كل صباح."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-same",
+    "word": "same",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/sˈe‍ɪm/",
+    "ar": "نفس؛ مماثل",
+    "meanings": [
+      {
+        "ar": "نفس؛ مماثل",
+        "pos": "adjective",
+        "example": "We study at the same school.",
+        "exampleAr": "ندرس في المدرسة نفسها."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-comb",
+    "word": "comb",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/kˈə‍ʊm/",
+    "ar": "مشط",
+    "meanings": [
+      {
+        "ar": "مشط",
+        "pos": "noun",
+        "example": "I keep a comb in my bag.",
+        "exampleAr": "أحتفظ بمشط في حقيبتي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-soap",
+    "word": "soap",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "noun",
+    "ipa": "/sˈə‍ʊp/",
+    "ar": "صابون",
+    "meanings": [
+      {
+        "ar": "صابون",
+        "pos": "noun",
+        "example": "Wash your hands with soap.",
+        "exampleAr": "اغسل يديك بالصابون."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-thick",
+    "word": "thick",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/θˈɪk/",
+    "ar": "سميك",
+    "meanings": [
+      {
+        "ar": "سميك",
+        "pos": "adjective",
+        "example": "This book is very thick.",
+        "exampleAr": "هذا الكتاب سميك جداً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a1-p15-thin",
+    "word": "thin",
+    "level": "A1",
+    "difficulty": 1,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/θˈɪn/",
+    "ar": "رفيع؛ نحيف",
+    "meanings": [
+      {
+        "ar": "رفيع؛ نحيف",
+        "pos": "adjective",
+        "example": "The paper is too thin.",
+        "exampleAr": "الورق رقيق جداً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "w-family-a1",
+  "level": "A1",
+  "type": "description",
+  "title": "Describe your family",
+  "titleAr": "صف عائلتك",
+  "prompt": "Write 4 to 6 sentences about your family.",
+  "promptAr": "اكتب من 4 إلى 6 جمل تصف فيها أفراد عائلتك.",
+  "minWords": 25,
+  "checklist": [
+   "Name at least three family members",
+   "Use is / are correctly",
+   "Start each sentence with a capital letter",
+   "End each sentence with a full stop"
+  ],
+  "model": "I have a small family. My father is a teacher and my mother is a nurse. I have one brother and one sister. My brother is twelve years old and my sister is eight. We live in a flat near the sea. I love my family very much.",
+  "modelNoteAr": "هذه إجابة نموذجية واحدة من إجابات كثيرة ممكنة. لاحظ استخدام is وare وترتيب الجمل: عدد الأفراد، ثم وظائفهم، ثم أعمارهم، ثم مكان السكن."
+ },
+ {
+  "id": "w-invite-a2",
+  "level": "A2",
+  "type": "email",
+  "title": "Invite a friend",
+  "titleAr": "ادعُ صديقاً",
+  "prompt": "Write a short email to a friend. Invite him or her to your birthday party. Give the day, time and place.",
+  "promptAr": "اكتب رسالة إلكترونية قصيرة إلى صديق تدعوه فيها إلى حفلة عيد ميلادك. اذكر اليوم والوقت والمكان.",
+  "minWords": 40,
+  "checklist": [
+   "Greeting (Dear ...)",
+   "Say why you are writing",
+   "Give the day, time and place",
+   "Ask for a reply",
+   "Closing (See you soon) and your name"
+  ],
+  "model": "Subject: Birthday party\n\nDear Sami,\n\nI am writing to invite you to my birthday party. It is on Friday, 14 June, at six o'clock in the evening. The party is at my house, 12 Palm Street.\n\nWe will have dinner, music and a cake. Please tell me if you can come.\n\nSee you soon,\nLayla",
+  "modelNoteAr": "الرسالة القصيرة لها هيكل ثابت: سطر الموضوع، تحية، سبب الكتابة، التفاصيل، طلب الرد، ثم خاتمة واسم. هذه إجابة واحدة ممكنة."
+ },
+ {
+  "id": "w-routine-a2",
+  "level": "A2",
+  "type": "paragraph",
+  "title": "My daily routine",
+  "titleAr": "روتيني اليومي",
+  "prompt": "Write a paragraph of 6 to 8 sentences about your daily routine.",
+  "promptAr": "اكتب فقرة من 6 إلى 8 جمل عن روتينك اليومي.",
+  "minWords": 50,
+  "checklist": [
+   "Use the present simple",
+   "Use sequence words (first, then, after that)",
+   "Include times (at six, at noon)",
+   "Add -s to the verb with he / she / it if you write about someone else"
+  ],
+  "model": "On weekdays I get up at six o'clock. First, I have a shower and eat breakfast. Then I take the bus to university and I arrive at eight. I have classes until two, and after that I have lunch with my friends. In the afternoon I study in the library. I get home at six and help my mother with dinner. Before bed, I read for half an hour.",
+  "modelNoteAr": "لاحظ كلمات التسلسل (First, Then, after that) التي تربط الجمل، واستخدام المضارع البسيط للعادات اليومية."
+ },
+ {
+  "id": "w-place-b1",
+  "level": "B1",
+  "type": "description",
+  "title": "A place I like",
+  "titleAr": "مكان أحبه",
+  "prompt": "Describe a place you like to visit. Say where it is, what you can see and do there, and why you like it.",
+  "promptAr": "صف مكاناً تحب زيارته. اذكر أين يقع، وماذا يمكنك أن ترى وتفعل فيه، ولماذا تحبه.",
+  "minWords": 80,
+  "checklist": [
+   "Say where the place is",
+   "Use at least four adjectives",
+   "Use the past simple for one memory",
+   "Give a reason with because"
+  ],
+  "model": "One of my favourite places is the old market in my city. It is in the centre, next to the big mosque. The streets are narrow and busy, and you can smell fresh bread and spices everywhere. There are colourful shops that sell clothes, tea and small gifts. Last winter I went there with my cousin and we found a beautiful lamp for my mother. I like this place because it is full of life, and because the people are friendly and always ready to talk. Whenever I feel tired, a walk through the market makes me happy.",
+  "modelNoteAr": "الوصف الجيد يجمع بين الموقع والتفاصيل الحسية (الرائحة والألوان) وذكرى شخصية بالماضي البسيط، وينتهي بسبب الإعجاب."
+ },
+ {
+  "id": "w-uniform-b1",
+  "level": "B1",
+  "type": "opinion",
+  "title": "School uniforms",
+  "titleAr": "الزي المدرسي",
+  "prompt": "Should students wear school uniforms? Give your opinion and two reasons.",
+  "promptAr": "هل يجب أن يرتدي الطلاب زياً مدرسياً؟ اذكر رأيك مع سببين.",
+  "minWords": 80,
+  "checklist": [
+   "State your opinion clearly (In my opinion / I think)",
+   "Give two reasons with examples",
+   "Use linking words (First, Second, However)",
+   "Finish with a short conclusion"
+  ],
+  "model": "In my opinion, students should wear school uniforms. First, uniforms make everyone equal. When all students wear the same clothes, nobody feels embarrassed because their clothes are cheaper than someone else's. Second, uniforms save time and money. Parents do not need to buy many different outfits, and students do not waste time choosing what to wear in the morning. However, some people say that uniforms limit self-expression. I agree that this is true, but students can still show their personality in other ways, such as through hobbies and projects. Overall, I believe the advantages are greater than the disadvantages.",
+  "modelNoteAr": "هذه إجابة نموذجية تؤيد الزي المدرسي، ويمكنك الكتابة بالرأي المعاكس. المهم هو البنية: رأي واضح، سببان، اعتراض مع رد، ثم خاتمة."
+ },
+ {
+  "id": "w-remote-b2",
+  "level": "B2",
+  "type": "opinion",
+  "title": "Working from home",
+  "titleAr": "العمل من المنزل",
+  "prompt": "Some people believe that working from home is better than working in an office. To what extent do you agree? Write an essay of at least 120 words.",
+  "promptAr": "يرى بعض الناس أن العمل من المنزل أفضل من العمل في المكتب. إلى أي مدى تتفق مع ذلك؟ اكتب مقالاً لا يقل عن 120 كلمة.",
+  "minWords": 120,
+  "checklist": [
+   "A clear introduction with your position",
+   "Two or more developed arguments",
+   "At least one counter-argument and your response",
+   "Formal linking words (Moreover, Nevertheless, As a result)",
+   "A conclusion that does not repeat the introduction word for word"
+  ],
+  "model": "Working from home has become common in recent years, and I largely agree that it offers important advantages. However, it is not suitable for every person or every job.\n\nTo begin with, remote work saves time and money. Employees avoid long journeys, which reduces stress and transport costs. Moreover, many people concentrate better at home because they are not interrupted by noise. As a result, their productivity can actually increase.\n\nNevertheless, critics rightly point out that working alone can be isolating. Young employees, in particular, learn a great deal by watching experienced colleagues. This kind of informal learning is difficult to reproduce online.\n\nIn conclusion, working from home is better for tasks that require focus, but a mixture of home and office days is probably the most balanced solution.",
+  "modelNoteAr": "هذا مقال من أربع فقرات: مقدمة بالموقف، حجج مع روابط رسمية، اعتراض مع رد، وخاتمة. تعبير to what extent يطلب منك أن تحدد درجة موافقتك وليس الموافقة الكاملة فقط."
+ }
+]

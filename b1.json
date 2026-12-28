@@ -1,0 +1,2944 @@
+[
+  {
+    "id": "b1-charge",
+    "word": "charge",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "verb",
+    "ipa": "/tʃɑːrdʒ/",
+    "ar": "يتقاضى رسوماً",
+    "meanings": [
+      {
+        "ar": "يتقاضى رسوماً",
+        "pos": "verb",
+        "example": "The hotel charges $100 per night.",
+        "exampleAr": "يتقاضى الفندق 100 دولار في الليلة."
+      },
+      {
+        "ar": "يتهم",
+        "pos": "verb",
+        "example": "The police charged him with theft.",
+        "exampleAr": "اتهمته الشرطة بالسرقة."
+      },
+      {
+        "ar": "يشحن",
+        "pos": "verb",
+        "example": "I need to charge my phone.",
+        "exampleAr": "أحتاج إلى شحن هاتفي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-achieve",
+    "word": "achieve",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/əˈtʃiːv/",
+    "ar": "يحقق",
+    "meanings": [
+      {
+        "ar": "يحقق",
+        "pos": "verb",
+        "example": "She worked hard to achieve her goal.",
+        "exampleAr": "عملت بجد لتحقق هدفها."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-opportunity",
+    "word": "opportunity",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ˌɑːpərˈtuːnəti/",
+    "ar": "فرصة",
+    "meanings": [
+      {
+        "ar": "فرصة",
+        "pos": "noun",
+        "example": "This job is a great opportunity.",
+        "exampleAr": "هذه الوظيفة فرصة رائعة."
+      }
+    ],
+    "synonyms": [
+      "chance"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "b1-pollution",
+    "word": "pollution",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "nature",
+    "pos": "noun",
+    "ipa": "/pəˈluːʃn/",
+    "ar": "تلوث",
+    "meanings": [
+      {
+        "ar": "تلوث",
+        "pos": "noun",
+        "example": "Pollution is a problem in big cities.",
+        "exampleAr": "التلوث مشكلة في المدن الكبيرة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-government",
+    "word": "government",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "politics",
+    "pos": "noun",
+    "ipa": "/ˈɡʌvərnmənt/",
+    "ar": "حكومة",
+    "meanings": [
+      {
+        "ar": "حكومة",
+        "pos": "noun",
+        "example": "The government announced a new law.",
+        "exampleAr": "أعلنت الحكومة قانوناً جديداً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-law",
+    "word": "law",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "politics",
+    "pos": "noun",
+    "ipa": "/lɔː/",
+    "ar": "قانون",
+    "meanings": [
+      {
+        "ar": "قانون",
+        "pos": "noun",
+        "example": "It is against the law to drive without a license.",
+        "exampleAr": "من المخالف للقانون القيادة دون رخصة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-election",
+    "word": "election",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "politics",
+    "pos": "noun",
+    "ipa": "/ɪˈlekʃn/",
+    "ar": "انتخابات",
+    "meanings": [
+      {
+        "ar": "انتخابات",
+        "pos": "noun",
+        "example": "The election takes place in November.",
+        "exampleAr": "تُجرى الانتخابات في نوفمبر."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-citizen",
+    "word": "citizen",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "politics",
+    "pos": "noun",
+    "ipa": "/ˈsɪtɪzn/",
+    "ar": "مواطن",
+    "meanings": [
+      {
+        "ar": "مواطن",
+        "pos": "noun",
+        "example": "Every citizen has the right to vote.",
+        "exampleAr": "لكل مواطن الحق في التصويت."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-community",
+    "word": "community",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/kəˈmjuːnəti/",
+    "ar": "مجتمع محلي",
+    "meanings": [
+      {
+        "ar": "مجتمع محلي",
+        "pos": "noun",
+        "example": "Our community organizes a clean-up day.",
+        "exampleAr": "ينظّم مجتمعنا المحلي يوماً للتنظيف."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-tradition",
+    "word": "tradition",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/trəˈdɪʃn/",
+    "ar": "تقليد",
+    "meanings": [
+      {
+        "ar": "تقليد",
+        "pos": "noun",
+        "example": "Giving gifts is a family tradition.",
+        "exampleAr": "تقديم الهدايا تقليد عائلي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-society",
+    "word": "society",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/səˈsaɪəti/",
+    "ar": "مجتمع",
+    "meanings": [
+      {
+        "ar": "مجتمع",
+        "pos": "noun",
+        "example": "Education is important for society.",
+        "exampleAr": "التعليم مهم للمجتمع."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-attitude",
+    "word": "attitude",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/ˈætɪtuːd/",
+    "ar": "موقف",
+    "meanings": [
+      {
+        "ar": "موقف، اتجاه",
+        "pos": "noun",
+        "example": "She has a positive attitude to work.",
+        "exampleAr": "لديها موقف إيجابي تجاه العمل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-disappointed",
+    "word": "disappointed",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+    "ar": "خائب الأمل",
+    "meanings": [
+      {
+        "ar": "خائب الأمل",
+        "pos": "adjective",
+        "example": "I was disappointed with the result.",
+        "exampleAr": "شعرت بخيبة أمل من النتيجة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-confident",
+    "word": "confident",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/ˈkɑːnfɪdənt/",
+    "ar": "واثق",
+    "meanings": [
+      {
+        "ar": "واثق من نفسه",
+        "pos": "adjective",
+        "example": "He feels confident before the interview.",
+        "exampleAr": "يشعر بالثقة قبل المقابلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "nervous"
+    ]
+  },
+  {
+    "id": "b1-suggest",
+    "word": "suggest",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/səɡˈdʒest/",
+    "ar": "يقترح",
+    "meanings": [
+      {
+        "ar": "يقترح",
+        "pos": "verb",
+        "example": "I suggest taking a taxi.",
+        "exampleAr": "أقترح أن نستقلّ سيارة أجرة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-apologize",
+    "word": "apologize",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/əˈpɑːlədʒaɪz/",
+    "ar": "يعتذر",
+    "meanings": [
+      {
+        "ar": "يعتذر",
+        "pos": "verb",
+        "example": "He apologized for being late.",
+        "exampleAr": "اعتذر عن تأخره."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-trust",
+    "word": "trust",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "relationships",
+    "pos": "verb",
+    "ipa": "/trʌst/",
+    "ar": "يثق بـ",
+    "meanings": [
+      {
+        "ar": "يثق بـ",
+        "pos": "verb",
+        "example": "I trust my best friend.",
+        "exampleAr": "أثق بأعز أصدقائي."
+      },
+      {
+        "ar": "ثقة",
+        "pos": "noun",
+        "example": "Trust is important in a friendship.",
+        "exampleAr": "الثقة مهمة في الصداقة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-relationship",
+    "word": "relationship",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "relationships",
+    "pos": "noun",
+    "ipa": "/rɪˈleɪʃnʃɪp/",
+    "ar": "علاقة",
+    "meanings": [
+      {
+        "ar": "علاقة",
+        "pos": "noun",
+        "example": "They have a good relationship.",
+        "exampleAr": "تربطهم علاقة جيدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-privacy",
+    "word": "privacy",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "technology",
+    "pos": "noun",
+    "ipa": "/ˈpraɪvəsi/",
+    "ar": "خصوصية",
+    "meanings": [
+      {
+        "ar": "خصوصية",
+        "pos": "noun",
+        "example": "Online privacy is important.",
+        "exampleAr": "الخصوصية على الإنترنت مهمة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-software",
+    "word": "software",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "technology",
+    "pos": "noun",
+    "ipa": "/ˈsɔːftwer/",
+    "ar": "برنامج حاسوب",
+    "meanings": [
+      {
+        "ar": "برمجيات، برنامج",
+        "pos": "noun",
+        "example": "I need to update the software.",
+        "exampleAr": "أحتاج إلى تحديث البرنامج."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-budget",
+    "word": "budget",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ˈbʌdʒɪt/",
+    "ar": "ميزانية",
+    "meanings": [
+      {
+        "ar": "ميزانية",
+        "pos": "noun",
+        "example": "We need a budget for the trip.",
+        "exampleAr": "نحتاج إلى ميزانية للرحلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-income",
+    "word": "income",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ˈɪnkʌm/",
+    "ar": "دخل",
+    "meanings": [
+      {
+        "ar": "دخل",
+        "pos": "noun",
+        "example": "Her income is higher this year.",
+        "exampleAr": "دخلها أعلى هذا العام."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-unemployment",
+    "word": "unemployment",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+    "ar": "بطالة",
+    "meanings": [
+      {
+        "ar": "بطالة",
+        "pos": "noun",
+        "example": "Unemployment is high in some areas.",
+        "exampleAr": "البطالة مرتفعة في بعض المناطق."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-achievement",
+    "word": "achievement",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ʌtʃˈivmʌnt/",
+    "ar": "إنجاز",
+    "meanings": [
+      {
+        "ar": "إنجاز",
+        "pos": "noun",
+        "example": "Passing the exam was a great achievement.",
+        "exampleAr": "كان اجتياز الامتحان إنجازاً كبيراً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-beneficial",
+    "word": "beneficial",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "health",
+    "pos": "adjective",
+    "ipa": "/bˌɛnʌfˈɪʃʌl/",
+    "ar": "مفيد",
+    "meanings": [
+      {
+        "ar": "مفيد",
+        "pos": "adjective",
+        "example": "Regular reading is beneficial for your vocabulary.",
+        "exampleAr": "القراءة المنتظمة مفيدة لمفرداتك."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-challenge",
+    "word": "challenge",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/tʃˈælʌndʒ/",
+    "ar": "تحدٍّ",
+    "meanings": [
+      {
+        "ar": "تحدٍّ",
+        "pos": "noun",
+        "example": "Learning a language is a rewarding challenge.",
+        "exampleAr": "تعلم لغة تحدٍّ مجزٍ."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-contribute",
+    "word": "contribute",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/kʌntɹˈɪbjut/",
+    "ar": "يساهم",
+    "meanings": [
+      {
+        "ar": "يساهم",
+        "pos": "verb",
+        "example": "Everyone can contribute to the project.",
+        "exampleAr": "يمكن للجميع المساهمة في المشروع."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-effective",
+    "word": "effective",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/ɪfˈɛktɪv/",
+    "ar": "فعّال",
+    "meanings": [
+      {
+        "ar": "فعّال",
+        "pos": "adjective",
+        "example": "We need an effective way to solve this problem.",
+        "exampleAr": "نحتاج إلى طريقة فعالة لحل هذه المشكلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-establish",
+    "word": "establish",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/ɪstˈæblɪʃ/",
+    "ar": "يؤسس",
+    "meanings": [
+      {
+        "ar": "يؤسس",
+        "pos": "verb",
+        "example": "They plan to establish a small company.",
+        "exampleAr": "يخططون لتأسيس شركة صغيرة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-evidence",
+    "word": "evidence",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ˈɛvʌdʌns/",
+    "ar": "دليل، أدلة",
+    "meanings": [
+      {
+        "ar": "دليل، أدلة",
+        "pos": "noun",
+        "example": "The report provides evidence of improvement.",
+        "exampleAr": "يقدم التقرير أدلة على التحسن."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-flexible",
+    "word": "flexible",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/flˈɛksʌbʌl/",
+    "ar": "مرن",
+    "meanings": [
+      {
+        "ar": "مرن",
+        "pos": "adjective",
+        "example": "My employer offers flexible working hours.",
+        "exampleAr": "يوفر صاحب عملي ساعات عمل مرنة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-impact",
+    "word": "impact",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/ˌɪmpˈækt/",
+    "ar": "تأثير",
+    "meanings": [
+      {
+        "ar": "تأثير",
+        "pos": "noun",
+        "example": "Social media has an impact on communication.",
+        "exampleAr": "لوسائل التواصل الاجتماعي تأثير على التواصل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-maintain",
+    "word": "maintain",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "daily-life",
+    "pos": "verb",
+    "ipa": "/meɪntˈeɪn/",
+    "ar": "يحافظ على",
+    "meanings": [
+      {
+        "ar": "يحافظ على",
+        "pos": "verb",
+        "example": "It is important to maintain a healthy routine.",
+        "exampleAr": "من المهم الحفاظ على روتين صحي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-opinion",
+    "word": "opinion",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ʌpˈɪnjʌn/",
+    "ar": "رأي",
+    "meanings": [
+      {
+        "ar": "رأي",
+        "pos": "noun",
+        "example": "In my opinion, the plan is realistic.",
+        "exampleAr": "في رأيي، الخطة واقعية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-prevent",
+    "word": "prevent",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "health",
+    "pos": "verb",
+    "ipa": "/pɹɪvˈɛnt/",
+    "ar": "يمنع",
+    "meanings": [
+      {
+        "ar": "يمنع",
+        "pos": "verb",
+        "example": "Good planning can prevent mistakes.",
+        "exampleAr": "يمكن للتخطيط الجيد أن يمنع الأخطاء."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-require",
+    "word": "require",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/ɹˌikwˈaɪɝ/",
+    "ar": "يتطلب",
+    "meanings": [
+      {
+        "ar": "يتطلب",
+        "pos": "verb",
+        "example": "This position requires strong communication skills.",
+        "exampleAr": "تتطلب هذه الوظيفة مهارات تواصل قوية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-resource",
+    "word": "resource",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ɹˈisɔɹs/",
+    "ar": "مورد، مصدر",
+    "meanings": [
+      {
+        "ar": "مورد، مصدر",
+        "pos": "noun",
+        "example": "The library is a useful learning resource.",
+        "exampleAr": "المكتبة مصدر مفيد للتعلم."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-strategy",
+    "word": "strategy",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/stɹˈætʌdʒi/",
+    "ar": "استراتيجية",
+    "meanings": [
+      {
+        "ar": "استراتيجية",
+        "pos": "noun",
+        "example": "We need a clear strategy for growth.",
+        "exampleAr": "نحتاج إلى استراتيجية واضحة للنمو."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p11-widespread",
+    "word": "widespread",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/wˈaɪdspɹˈɛd/",
+    "ar": "واسع الانتشار",
+    "meanings": [
+      {
+        "ar": "واسع الانتشار",
+        "pos": "adjective",
+        "example": "Online shopping is widespread today.",
+        "exampleAr": "التسوق عبر الإنترنت واسع الانتشار اليوم."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p12-requirement",
+    "word": "requirement",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "متطلب",
+    "meanings": [
+      {
+        "ar": "متطلب",
+        "pos": "noun",
+        "example": "Experience is a basic requirement for this job.",
+        "exampleAr": "الخبرة متطلب أساسي لهذه الوظيفة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ɹɪkwˈaɪɹmʌnt/"
+  },
+  {
+    "id": "p12-responsible",
+    "word": "responsible",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "adjective",
+    "ar": "مسؤول",
+    "meanings": [
+      {
+        "ar": "مسؤول",
+        "pos": "adjective",
+        "example": "She is responsible for the weekly report.",
+        "exampleAr": "هي مسؤولة عن التقرير الأسبوعي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ɹispˈɑnsʌbʌl/"
+  },
+  {
+    "id": "p12-complaint",
+    "word": "complaint",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "شكوى",
+    "meanings": [
+      {
+        "ar": "شكوى",
+        "pos": "noun",
+        "example": "The manager listened to my complaint.",
+        "exampleAr": "استمع المدير إلى شكواي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/kʌmplˈeɪnt/"
+  },
+  {
+    "id": "p12-delivery",
+    "word": "delivery",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "daily-life",
+    "pos": "noun",
+    "ar": "توصيل",
+    "meanings": [
+      {
+        "ar": "توصيل",
+        "pos": "noun",
+        "example": "The delivery will arrive this afternoon.",
+        "exampleAr": "سيصل الطلب هذا المساء."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/dɪlˈɪvɝi/"
+  },
+  {
+    "id": "p12-increase",
+    "word": "increase",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "verb",
+    "ar": "يزيد",
+    "meanings": [
+      {
+        "ar": "يزيد",
+        "pos": "verb",
+        "example": "The company plans to increase salaries.",
+        "exampleAr": "تخطط الشركة لزيادة الرواتب."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ˌɪnkɹˈis/"
+  },
+  {
+    "id": "p12-decrease",
+    "word": "decrease",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "verb",
+    "ar": "ينخفض",
+    "meanings": [
+      {
+        "ar": "ينخفض",
+        "pos": "verb",
+        "example": "The number of mistakes decreased.",
+        "exampleAr": "انخفض عدد الأخطاء."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/dɪkɹˈis/"
+  },
+  {
+    "id": "p12-likely",
+    "word": "likely",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ar": "محتمل",
+    "meanings": [
+      {
+        "ar": "محتمل",
+        "pos": "adjective",
+        "example": "Prices are likely to rise.",
+        "exampleAr": "من المحتمل أن ترتفع الأسعار."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/lˈaɪkli/"
+  },
+  {
+    "id": "p12-prepare",
+    "word": "prepare",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ar": "يحضّر",
+    "meanings": [
+      {
+        "ar": "يحضّر",
+        "pos": "verb",
+        "example": "We need to prepare for the interview.",
+        "exampleAr": "نحتاج إلى الاستعداد للمقابلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/pɹipˈɛɹ/"
+  },
+  {
+    "id": "p12-employee",
+    "word": "employee",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "موظف",
+    "meanings": [
+      {
+        "ar": "موظف",
+        "pos": "noun",
+        "example": "Every employee receives safety training.",
+        "exampleAr": "يتلقى كل موظف تدريباً على السلامة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ɛmplˈɔɪi/"
+  },
+  {
+    "id": "p12-expense",
+    "word": "expense",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ar": "نفقة / مصروف",
+    "meanings": [
+      {
+        "ar": "نفقة / مصروف",
+        "pos": "noun",
+        "example": "Rent is our largest monthly expense.",
+        "exampleAr": "الإيجار أكبر مصروف شهري لدينا."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ɪkspˈɛns/"
+  },
+  {
+    "id": "p12-saving",
+    "word": "saving",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ar": "ادخار",
+    "meanings": [
+      {
+        "ar": "ادخار",
+        "pos": "noun",
+        "example": "Saving a little every month can help.",
+        "exampleAr": "يمكن أن يساعد ادخار مبلغ صغير كل شهر."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/sˈeɪvɪŋ/"
+  },
+  {
+    "id": "p12-contract",
+    "word": "contract",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "عقد",
+    "meanings": [
+      {
+        "ar": "عقد",
+        "pos": "noun",
+        "example": "Read the contract before you sign it.",
+        "exampleAr": "اقرأ العقد قبل توقيعه."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/kˈɑntɹˌækt/"
+  },
+  {
+    "id": "p12-skill",
+    "word": "skill",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "مهارة",
+    "meanings": [
+      {
+        "ar": "مهارة",
+        "pos": "noun",
+        "example": "Communication is an important skill.",
+        "exampleAr": "التواصل مهارة مهمة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/skˈɪl/"
+  },
+  {
+    "id": "p12-provide",
+    "word": "provide",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "travel",
+    "pos": "verb",
+    "ar": "يوفر / يقدم",
+    "meanings": [
+      {
+        "ar": "يوفر / يقدم",
+        "pos": "verb",
+        "example": "The hotel provides free breakfast.",
+        "exampleAr": "يوفر الفندق فطوراً مجانياً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/pɹʌvˈaɪd/"
+  },
+  {
+    "id": "p12-accommodation",
+    "word": "accommodation",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "travel",
+    "pos": "noun",
+    "ar": "سكن / إقامة",
+    "meanings": [
+      {
+        "ar": "سكن / إقامة",
+        "pos": "noun",
+        "example": "We found affordable accommodation near the station.",
+        "exampleAr": "وجدنا سكناً بسعر مناسب قرب المحطة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ʌkˌɑmʌdˈeɪʃʌn/"
+  },
+  {
+    "id": "p12-application",
+    "word": "application",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "طلب / استمارة",
+    "meanings": [
+      {
+        "ar": "طلب / استمارة",
+        "pos": "noun",
+        "example": "I submitted my application yesterday.",
+        "exampleAr": "قدمت طلبي أمس."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ˌæplʌkˈeɪʃʌn/"
+  },
+  {
+    "id": "p12-choice",
+    "word": "choice",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "daily-life",
+    "pos": "noun",
+    "ar": "اختيار",
+    "meanings": [
+      {
+        "ar": "اختيار",
+        "pos": "noun",
+        "example": "You have a choice between two plans.",
+        "exampleAr": "لديك اختيار بين خطتين."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/tʃˈɔɪs/"
+  },
+  {
+    "id": "p12-familiar",
+    "word": "familiar",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ar": "مألوف",
+    "meanings": [
+      {
+        "ar": "مألوف",
+        "pos": "adjective",
+        "example": "This street looks familiar.",
+        "exampleAr": "يبدو هذا الشارع مألوفاً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/fʌmˈɪljɝ/"
+  },
+  {
+    "id": "p12-habit",
+    "word": "habit",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ar": "عادة",
+    "meanings": [
+      {
+        "ar": "عادة",
+        "pos": "noun",
+        "example": "Reading every day is a useful habit.",
+        "exampleAr": "القراءة كل يوم عادة مفيدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/hˈæbʌt/"
+  },
+  {
+    "id": "p12-handle",
+    "word": "handle",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ar": "يتعامل مع",
+    "meanings": [
+      {
+        "ar": "يتعامل مع",
+        "pos": "verb",
+        "example": "She can handle difficult customers.",
+        "exampleAr": "تستطيع التعامل مع الزبائن الصعبين."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/hˈændʌl/"
+  },
+  {
+    "id": "p12-mention",
+    "word": "mention",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "daily-life",
+    "pos": "verb",
+    "ar": "يذكر",
+    "meanings": [
+      {
+        "ar": "يذكر",
+        "pos": "verb",
+        "example": "He did not mention the extra cost.",
+        "exampleAr": "لم يذكر التكلفة الإضافية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/mˈɛnʃʌn/"
+  },
+  {
+    "id": "p12-candidate",
+    "word": "candidate",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "مرشح",
+    "meanings": [
+      {
+        "ar": "مرشح",
+        "pos": "noun",
+        "example": "Each candidate answered three questions.",
+        "exampleAr": "أجاب كل مرشح عن ثلاثة أسئلة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/kˈændʌdeɪt/"
+  },
+  {
+    "id": "p12-confirm",
+    "word": "confirm",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ar": "يؤكد",
+    "meanings": [
+      {
+        "ar": "يؤكد",
+        "pos": "verb",
+        "example": "Please confirm your booking by email.",
+        "exampleAr": "يرجى تأكيد حجزك عبر البريد الإلكتروني."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/kʌnfˈɝm/"
+  },
+  {
+    "id": "p12-customer-service",
+    "word": "customer service",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "خدمة العملاء",
+    "meanings": [
+      {
+        "ar": "خدمة العملاء",
+        "pos": "noun",
+        "example": "Good customer service builds trust.",
+        "exampleAr": "خدمة العملاء الجيدة تبني الثقة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/kˈʌstʌmɝ sˈɝvʌs/"
+  },
+  {
+    "id": "p12-estimate",
+    "word": "estimate",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ar": "يقدّر",
+    "meanings": [
+      {
+        "ar": "يقدّر",
+        "pos": "verb",
+        "example": "Can you estimate the total cost?",
+        "exampleAr": "هل يمكنك تقدير التكلفة الإجمالية؟"
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ˈɛstʌmʌt/"
+  },
+  {
+    "id": "p12-in-advance",
+    "word": "in advance",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "adverb",
+    "ar": "مسبقاً",
+    "meanings": [
+      {
+        "ar": "مسبقاً",
+        "pos": "adverb",
+        "example": "Please book your ticket in advance.",
+        "exampleAr": "يرجى حجز تذكرتك مسبقاً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ɪn ʌdvˈæns/"
+  },
+  {
+    "id": "p12-supplier",
+    "word": "supplier",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ar": "مورد",
+    "meanings": [
+      {
+        "ar": "مورد",
+        "pos": "noun",
+        "example": "The supplier delivers materials every week.",
+        "exampleAr": "يسلم المورد المواد كل أسبوع."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/sʌplˈaɪɝ/"
+  },
+  {
+    "id": "p12-negotiate-price",
+    "word": "negotiate a price",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "phrase",
+    "ar": "يفاوض على السعر",
+    "meanings": [
+      {
+        "ar": "يفاوض على السعر",
+        "pos": "phrase",
+        "example": "We negotiated a lower price with the supplier.",
+        "exampleAr": "فاوضنا المورد على سعر أقل."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/nʌɡˈoʊʃiˌeɪt ʌ pɹˈaɪs/"
+  },
+  {
+    "id": "p12-on-time",
+    "word": "on time",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "phrase",
+    "ar": "في الوقت المحدد",
+    "meanings": [
+      {
+        "ar": "في الوقت المحدد",
+        "pos": "phrase",
+        "example": "The train arrived on time.",
+        "exampleAr": "وصل القطار في الوقت المحدد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "ipa": "/ˈɑn tˈaɪm/"
+  },
+  {
+    "id": "p12-adapt",
+    "word": "adapt",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/ʌdˈæpt/",
+    "ar": "يتكيف",
+    "meanings": [
+      {
+        "ar": "يتكيف",
+        "pos": "verb",
+        "example": "Children adapt quickly to new environments.",
+        "exampleAr": "يتكيف الأطفال بسرعة مع البيئات الجديدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p12-aware",
+    "word": "aware",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "daily-life",
+    "pos": "adjective",
+    "ipa": "/ʌwˈɛɹ/",
+    "ar": "مدرك",
+    "meanings": [
+      {
+        "ar": "مدرك",
+        "pos": "adjective",
+        "example": "You should be aware of the risks.",
+        "exampleAr": "ينبغي أن تكون مدركاً للمخاطر."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-advantage",
+    "word": "advantage",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ɐdvˈantɪd‍ʒ/",
+    "ar": "ميزة",
+    "meanings": [
+      {
+        "ar": "ميزة",
+        "pos": "noun",
+        "example": "The noun 'advantage' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «advantage» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-anxious",
+    "word": "anxious",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "emotions",
+    "pos": "adjective",
+    "ipa": "/ˈaŋʃəs/",
+    "ar": "قلق",
+    "meanings": [
+      {
+        "ar": "قلق",
+        "pos": "adjective",
+        "example": "The adjective 'anxious' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «anxious» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-approach",
+    "word": "approach",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ɐpɹˈə‍ʊt‍ʃ/",
+    "ar": "نهج / يقترب",
+    "meanings": [
+      {
+        "ar": "نهج / يقترب",
+        "pos": "noun",
+        "example": "The noun 'approach' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «approach» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-argument",
+    "word": "argument",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ˈɑːɡjuːmənt/",
+    "ar": "حجة / نقاش",
+    "meanings": [
+      {
+        "ar": "حجة / نقاش",
+        "pos": "noun",
+        "example": "The noun 'argument' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «argument» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-arrange",
+    "word": "arrange",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/ɐɹˈe‍ɪnd‍ʒ/",
+    "ar": "يرتب",
+    "meanings": [
+      {
+        "ar": "يرتب",
+        "pos": "verb",
+        "example": "People often use the verb 'arrange' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «arrange» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-average",
+    "word": "average",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/ˈavɹɪd‍ʒ/",
+    "ar": "متوسط",
+    "meanings": [
+      {
+        "ar": "متوسط",
+        "pos": "noun",
+        "example": "The noun 'average' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «average» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-behave",
+    "word": "behave",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/bɪhˈe‍ɪv/",
+    "ar": "يتصرف",
+    "meanings": [
+      {
+        "ar": "يتصرف",
+        "pos": "verb",
+        "example": "People often use the verb 'behave' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «behave» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-benefit",
+    "word": "benefit",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/bˈɛnɪfˌɪt/",
+    "ar": "فائدة",
+    "meanings": [
+      {
+        "ar": "فائدة",
+        "pos": "noun",
+        "example": "The noun 'benefit' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «benefit» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-commitment",
+    "word": "commitment",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/kəmˈɪtmənt/",
+    "ar": "التزام",
+    "meanings": [
+      {
+        "ar": "التزام",
+        "pos": "noun",
+        "example": "The noun 'commitment' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «commitment» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-compare",
+    "word": "compare",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/kəmpˈe‍ə/",
+    "ar": "يقارن",
+    "meanings": [
+      {
+        "ar": "يقارن",
+        "pos": "verb",
+        "example": "People often use the verb 'compare' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «compare» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-concentrate",
+    "word": "concentrate",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/kˈɒnsəntɹˌe‍ɪt/",
+    "ar": "يركز",
+    "meanings": [
+      {
+        "ar": "يركز",
+        "pos": "verb",
+        "example": "People often use the verb 'concentrate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «concentrate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-consequence",
+    "word": "consequence",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/kˈɒnsɪkwəns/",
+    "ar": "نتيجة / عاقبة",
+    "meanings": [
+      {
+        "ar": "نتيجة / عاقبة",
+        "pos": "noun",
+        "example": "The noun 'consequence' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «consequence» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-consider",
+    "word": "consider",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/kənsˈɪdə/",
+    "ar": "يأخذ بعين الاعتبار",
+    "meanings": [
+      {
+        "ar": "يأخذ بعين الاعتبار",
+        "pos": "verb",
+        "example": "People often use the verb 'consider' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «consider» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-consumer",
+    "word": "consumer",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/kənsˈuːmə/",
+    "ar": "مستهلك",
+    "meanings": [
+      {
+        "ar": "مستهلك",
+        "pos": "noun",
+        "example": "The noun 'consumer' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «consumer» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-creative",
+    "word": "creative",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/kɹiːˈe‍ɪtɪv/",
+    "ar": "مبدع",
+    "meanings": [
+      {
+        "ar": "مبدع",
+        "pos": "adjective",
+        "example": "The adjective 'creative' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «creative» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-culture",
+    "word": "culture",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/kˈʌlt‍ʃə/",
+    "ar": "ثقافة",
+    "meanings": [
+      {
+        "ar": "ثقافة",
+        "pos": "noun",
+        "example": "The noun 'culture' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «culture» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-demand",
+    "word": "demand",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/dɪmˈand/",
+    "ar": "طلب",
+    "meanings": [
+      {
+        "ar": "طلب",
+        "pos": "noun",
+        "example": "The noun 'demand' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «demand» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-efficient",
+    "word": "efficient",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/ɪfˈɪʃənt/",
+    "ar": "كفؤ",
+    "meanings": [
+      {
+        "ar": "كفؤ",
+        "pos": "adjective",
+        "example": "The adjective 'efficient' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «efficient» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-employ",
+    "word": "employ",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/ɛmplˈɔ‍ɪ/",
+    "ar": "يوظف",
+    "meanings": [
+      {
+        "ar": "يوظف",
+        "pos": "verb",
+        "example": "People often use the verb 'employ' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «employ» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-encourage",
+    "word": "encourage",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "relationships",
+    "pos": "verb",
+    "ipa": "/ɛnkˈʌɹɪd‍ʒ/",
+    "ar": "يشجع",
+    "meanings": [
+      {
+        "ar": "يشجع",
+        "pos": "verb",
+        "example": "People often use the verb 'encourage' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «encourage» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-goal",
+    "word": "goal",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ɡˈə‍ʊl/",
+    "ar": "هدف",
+    "meanings": [
+      {
+        "ar": "هدف",
+        "pos": "noun",
+        "example": "The noun 'goal' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «goal» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-independent",
+    "word": "independent",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "adjective",
+    "ipa": "/ˌɪndɪpˈɛndənt/",
+    "ar": "مستقل",
+    "meanings": [
+      {
+        "ar": "مستقل",
+        "pos": "adjective",
+        "example": "The adjective 'independent' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «independent» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-influence",
+    "word": "influence",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/ˈɪnfluːəns/",
+    "ar": "يؤثر في",
+    "meanings": [
+      {
+        "ar": "يؤثر في",
+        "pos": "verb",
+        "example": "People often use the verb 'influence' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «influence» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-organise",
+    "word": "organise",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/ˈɔːɡɐnˌa‍ɪz/",
+    "ar": "ينظم",
+    "meanings": [
+      {
+        "ar": "ينظم",
+        "pos": "verb",
+        "example": "People often use the verb 'organise' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «organise» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-perform",
+    "word": "perform",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/pəfˈɔːm/",
+    "ar": "يؤدي",
+    "meanings": [
+      {
+        "ar": "يؤدي",
+        "pos": "verb",
+        "example": "People often use the verb 'perform' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «perform» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-priority",
+    "word": "priority",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/pɹa‍ɪˈɒɹɪti/",
+    "ar": "أولوية",
+    "meanings": [
+      {
+        "ar": "أولوية",
+        "pos": "noun",
+        "example": "The noun 'priority' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «priority» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-reduce",
+    "word": "reduce",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "verb",
+    "ipa": "/ɹɪdjˈuːs/",
+    "ar": "يقلل",
+    "meanings": [
+      {
+        "ar": "يقلل",
+        "pos": "verb",
+        "example": "People often use the verb 'reduce' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «reduce» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-assistance-extra",
+    "word": "assistance",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ɐsˈɪstəns/",
+    "ar": "مساعدة",
+    "meanings": [
+      {
+        "ar": "مساعدة",
+        "pos": "noun",
+        "example": "The noun 'assistance' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «assistance» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-background-extra",
+    "word": "background",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/bˈakɡɹa‍ʊnd/",
+    "ar": "خلفية",
+    "meanings": [
+      {
+        "ar": "خلفية",
+        "pos": "noun",
+        "example": "The noun 'background' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «background» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-career-extra",
+    "word": "career",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/kəɹˈi‍ə/",
+    "ar": "مسار مهني",
+    "meanings": [
+      {
+        "ar": "مسار مهني",
+        "pos": "noun",
+        "example": "The noun 'career' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «career» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-competition-extra",
+    "word": "competition",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "noun",
+    "ipa": "/kˌɒmpətˈɪʃən/",
+    "ar": "منافسة",
+    "meanings": [
+      {
+        "ar": "منافسة",
+        "pos": "noun",
+        "example": "The noun 'competition' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «competition» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-confidently-extra",
+    "word": "confidently",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "adverb",
+    "ipa": "/kˈɒnfɪdəntli/",
+    "ar": "بثقة",
+    "meanings": [
+      {
+        "ar": "بثقة",
+        "pos": "adverb",
+        "example": "The adverb 'confidently' can change the meaning of a sentence.",
+        "exampleAr": "تظهر كلمة «confidently» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-emergency-extra",
+    "word": "emergency",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "health",
+    "pos": "noun",
+    "ipa": "/ɪmˈɜːd‍ʒənsi/",
+    "ar": "حالة طوارئ",
+    "meanings": [
+      {
+        "ar": "حالة طوارئ",
+        "pos": "noun",
+        "example": "The noun 'emergency' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «emergency» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-financial-extra",
+    "word": "financial",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "economics",
+    "pos": "adjective",
+    "ipa": "/fa‍ɪnˈanʃə‍l/",
+    "ar": "مالي",
+    "meanings": [
+      {
+        "ar": "مالي",
+        "pos": "adjective",
+        "example": "The adjective 'financial' helps describe a person, place or situation.",
+        "exampleAr": "تظهر كلمة «financial» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-negotiate-extra",
+    "word": "negotiate",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/nɪɡˈə‍ʊʃɪˌe‍ɪt/",
+    "ar": "يتفاوض",
+    "meanings": [
+      {
+        "ar": "يتفاوض",
+        "pos": "verb",
+        "example": "People often use the verb 'negotiate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «negotiate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-employer-final",
+    "word": "employer",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ɛmplˈɔ‍ɪə/",
+    "ar": "صاحب العمل",
+    "meanings": [
+      {
+        "ar": "صاحب العمل",
+        "pos": "noun",
+        "example": "The noun 'employer' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «employer» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-motivate-final",
+    "word": "motivate",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/mˈə‍ʊtɪvˌe‍ɪt/",
+    "ar": "يحفز",
+    "meanings": [
+      {
+        "ar": "يحفز",
+        "pos": "verb",
+        "example": "People often use the verb 'motivate' when they talk about everyday situations.",
+        "exampleAr": "تظهر كلمة «motivate» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-volunteer-final",
+    "word": "volunteer",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/vˌɒləntˈi‍ə/",
+    "ar": "متطوع",
+    "meanings": [
+      {
+        "ar": "متطوع",
+        "pos": "noun",
+        "example": "The noun 'volunteer' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «volunteer» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-workload-final",
+    "word": "workload",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/wˈɜːklə‍ʊd/",
+    "ar": "عبء العمل",
+    "meanings": [
+      {
+        "ar": "عبء العمل",
+        "pos": "noun",
+        "example": "The noun 'workload' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «workload» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "p13-b1-promotion-final2",
+    "word": "promotion",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/pɹəmˈə‍ʊʃən/",
+    "ar": "ترقية",
+    "meanings": [
+      {
+        "ar": "ترقية",
+        "pos": "noun",
+        "example": "The noun 'promotion' appears in many everyday conversations.",
+        "exampleAr": "تظهر كلمة «promotion» في سياقات المحادثة الإنجليزية اليومية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p14-responsibility",
+    "word": "responsibility",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ɹɪspˌɒnsəbˈɪlɪti/",
+    "ar": "مسؤولية",
+    "meanings": [
+      {
+        "ar": "مسؤولية",
+        "pos": "noun",
+        "example": "Managing the budget is her responsibility.",
+        "exampleAr": "إدارة الميزانية من مسؤوليتها."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p14-performance",
+    "word": "performance",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/pəfˈɔːməns/",
+    "ar": "أداء",
+    "meanings": [
+      {
+        "ar": "أداء",
+        "pos": "noun",
+        "example": "The manager reviewed my performance.",
+        "exampleAr": "راجع المدير أدائي."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p14-accomplish",
+    "word": "accomplish",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/ɐkˈɒmplɪʃ/",
+    "ar": "ينجز؛ يحقق",
+    "meanings": [
+      {
+        "ar": "ينجز؛ يحقق",
+        "pos": "verb",
+        "example": "She accomplished all her goals this year.",
+        "exampleAr": "حققت جميع أهدافها هذا العام."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p14-hesitate",
+    "word": "hesitate",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "emotions",
+    "pos": "verb",
+    "ipa": "/hˈɛsɪtˌe‍ɪt/",
+    "ar": "يتردد",
+    "meanings": [
+      {
+        "ar": "يتردد",
+        "pos": "verb",
+        "example": "Do not hesitate to ask for help.",
+        "exampleAr": "لا تتردد في طلب المساعدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p15-reliable",
+    "word": "reliable",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "adjective",
+    "ipa": "/ɹɪlˈa‍ɪəbə‍l/",
+    "ar": "موثوق",
+    "meanings": [
+      {
+        "ar": "موثوق",
+        "pos": "adjective",
+        "example": "We need reliable information before making a decision.",
+        "exampleAr": "نحتاج إلى معلومات موثوقة قبل اتخاذ قرار."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p15-outcome",
+    "word": "outcome",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/ˈa‍ʊtkʌm/",
+    "ar": "نتيجة؛ حصيلة",
+    "meanings": [
+      {
+        "ar": "نتيجة؛ حصيلة",
+        "pos": "noun",
+        "example": "The outcome of the meeting was positive.",
+        "exampleAr": "كانت نتيجة الاجتماع إيجابية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p15-feedback",
+    "word": "feedback",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "noun",
+    "ipa": "/fˈiːdbak/",
+    "ar": "ملاحظات؛ تغذية راجعة",
+    "meanings": [
+      {
+        "ar": "ملاحظات؛ تغذية راجعة",
+        "pos": "noun",
+        "example": "The teacher gave us useful feedback.",
+        "exampleAr": "قدم لنا المعلم ملاحظات مفيدة."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p15-participate",
+    "word": "participate",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "verb",
+    "ipa": "/pɑːtˈɪsɪpˌe‍ɪt/",
+    "ar": "يشارك",
+    "meanings": [
+      {
+        "ar": "يشارك",
+        "pos": "verb",
+        "example": "All students can participate in the discussion.",
+        "exampleAr": "يمكن لجميع الطلاب المشاركة في النقاش."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p15-considerable",
+    "word": "considerable",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "adjective",
+    "ipa": "/kənsˈɪdəɹəbə‍l/",
+    "ar": "كبير؛ ملحوظ",
+    "meanings": [
+      {
+        "ar": "كبير؛ ملحوظ",
+        "pos": "adjective",
+        "example": "The project requires considerable effort.",
+        "exampleAr": "يتطلب المشروع جهداً كبيراً."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p15-particularly",
+    "word": "particularly",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "adverb",
+    "ipa": "/pətˈɪkjʊləli/",
+    "ar": "خصوصاً؛ بشكل خاص",
+    "meanings": [
+      {
+        "ar": "خصوصاً؛ بشكل خاص",
+        "pos": "adverb",
+        "example": "This advice is particularly useful for beginners.",
+        "exampleAr": "هذه النصيحة مفيدة بشكل خاص للمبتدئين."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p15-eventually",
+    "word": "eventually",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "adverb",
+    "ipa": "/ɪvˈɛnt‍ʃuːə‍li/",
+    "ar": "في نهاية المطاف",
+    "meanings": [
+      {
+        "ar": "في نهاية المطاف",
+        "pos": "adverb",
+        "example": "After several attempts, she eventually succeeded.",
+        "exampleAr": "بعد عدة محاولات، نجحت في نهاية المطاف."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-interview",
+    "word": "interview",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ˈɪntəvjˌuː/",
+    "ar": "مقابلة",
+    "meanings": [
+      {
+        "ar": "مقابلة",
+        "pos": "noun",
+        "example": "The report examines interview and its effect on the economy.",
+        "exampleAr": "يدرس التقرير مقابلة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-hire",
+    "word": "hire",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/hˈa‍ɪ‍ə/",
+    "ar": "يوظّف",
+    "meanings": [
+      {
+        "ar": "يوظّف",
+        "pos": "verb",
+        "example": "The team will hire new employees.",
+        "exampleAr": "توظف الشركة موظفين جدد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-resign",
+    "word": "resign",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "verb",
+    "ipa": "/ɹɪzˈa‍ɪn/",
+    "ar": "يستقيل",
+    "meanings": [
+      {
+        "ar": "يستقيل",
+        "pos": "verb",
+        "example": "She may resign from her position.",
+        "exampleAr": "استقالت من منصبها."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-agreement",
+    "word": "agreement",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ɐɡɹˈiːmənt/",
+    "ar": "اتفاق",
+    "meanings": [
+      {
+        "ar": "اتفاق",
+        "pos": "noun",
+        "example": "The report examines agreement and its effect on the economy.",
+        "exampleAr": "يدرس التقرير اتفاق وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-announcement",
+    "word": "announcement",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ɐnˈa‍ʊnsmənt/",
+    "ar": "إعلان",
+    "meanings": [
+      {
+        "ar": "إعلان",
+        "pos": "noun",
+        "example": "The report examines announcement and its effect on the economy.",
+        "exampleAr": "يدرس التقرير إعلان وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-conversation",
+    "word": "conversation",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/kɒnvəsˈe‍ɪʃən/",
+    "ar": "محادثة",
+    "meanings": [
+      {
+        "ar": "محادثة",
+        "pos": "noun",
+        "example": "The report examines conversation and its effect on the economy.",
+        "exampleAr": "يدرس التقرير محادثة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-expression",
+    "word": "expression",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ɛkspɹˈɛʃən/",
+    "ar": "تعبير",
+    "meanings": [
+      {
+        "ar": "تعبير",
+        "pos": "noun",
+        "example": "The report examines expression and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تعبير وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-response",
+    "word": "response",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/ɹɪspˈɒns/",
+    "ar": "رد",
+    "meanings": [
+      {
+        "ar": "رد",
+        "pos": "noun",
+        "example": "The report examines response and its effect on the economy.",
+        "exampleAr": "يدرس التقرير رد وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-suggestion",
+    "word": "suggestion",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/səd‍ʒˈɛst‍ʃən/",
+    "ar": "اقتراح",
+    "meanings": [
+      {
+        "ar": "اقتراح",
+        "pos": "noun",
+        "example": "The report examines suggestion and its effect on the economy.",
+        "exampleAr": "يدرس التقرير اقتراح وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-warning",
+    "word": "warning",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "noun",
+    "ipa": "/wˈɔːnɪŋ/",
+    "ar": "تحذير",
+    "meanings": [
+      {
+        "ar": "تحذير",
+        "pos": "noun",
+        "example": "The report examines warning and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تحذير وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-charity",
+    "word": "charity",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "society",
+    "pos": "noun",
+    "ipa": "/t‍ʃˈaɹɪti/",
+    "ar": "جمعية خيرية",
+    "meanings": [
+      {
+        "ar": "جمعية خيرية",
+        "pos": "noun",
+        "example": "The report examines charity and its effect on the economy.",
+        "exampleAr": "يدرس التقرير جمعية خيرية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-revise",
+    "word": "revise",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/ɹɪvˈa‍ɪz/",
+    "ar": "يراجع دروسه",
+    "meanings": [
+      {
+        "ar": "يراجع دروسه",
+        "pos": "verb",
+        "example": "The team will revise her essay.",
+        "exampleAr": "تراجع الطالبة مقالها."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-summarise",
+    "word": "summarise",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "education",
+    "pos": "verb",
+    "ipa": "/sˈʌməɹˌa‍ɪz/",
+    "ar": "يلخّص",
+    "meanings": [
+      {
+        "ar": "يلخّص",
+        "pos": "verb",
+        "example": "The team will summarise the main points.",
+        "exampleAr": "يلخص الطالب النقاط الرئيسية."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-internship",
+    "word": "internship",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ɪntˈɜːnʃɪp/",
+    "ar": "تدريب مهني",
+    "meanings": [
+      {
+        "ar": "تدريب مهني",
+        "pos": "noun",
+        "example": "The report examines internship and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تدريب مهني وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-occupation",
+    "word": "occupation",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ˌɒkjʊpˈe‍ɪʃən/",
+    "ar": "مهنة",
+    "meanings": [
+      {
+        "ar": "مهنة",
+        "pos": "noun",
+        "example": "The report examines occupation and its effect on the economy.",
+        "exampleAr": "يدرس التقرير مهنة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-qualification",
+    "word": "qualification",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/kwˌɒlɪfɪkˈe‍ɪʃən/",
+    "ar": "مؤهل",
+    "meanings": [
+      {
+        "ar": "مؤهل",
+        "pos": "noun",
+        "example": "The report examines qualification and its effect on the economy.",
+        "exampleAr": "يدرس التقرير مؤهل وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-enterprise",
+    "word": "enterprise",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ˈɛntəpɹˌa‍ɪz/",
+    "ar": "مؤسسة تجارية",
+    "meanings": [
+      {
+        "ar": "مؤسسة تجارية",
+        "pos": "noun",
+        "example": "The report examines enterprise and its effect on the economy.",
+        "exampleAr": "يدرس التقرير مؤسسة تجارية وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-retail",
+    "word": "retail",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ɹˈiːte‍ɪl/",
+    "ar": "تجارة التجزئة",
+    "meanings": [
+      {
+        "ar": "تجارة التجزئة",
+        "pos": "noun",
+        "example": "The report examines retail and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تجارة التجزئة وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-manufacturing",
+    "word": "manufacturing",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/mˌanjuːfˈakt‍ʃəɹɪŋ/",
+    "ar": "تصنيع",
+    "meanings": [
+      {
+        "ar": "تصنيع",
+        "pos": "noun",
+        "example": "The report examines manufacturing and its effect on the economy.",
+        "exampleAr": "يدرس التقرير تصنيع وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-recruitment",
+    "word": "recruitment",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "work-business",
+    "pos": "noun",
+    "ipa": "/ɹɪkɹˈuːtmənt/",
+    "ar": "توظيف",
+    "meanings": [
+      {
+        "ar": "توظيف",
+        "pos": "noun",
+        "example": "The report examines recruitment and its effect on the economy.",
+        "exampleAr": "يدرس التقرير توظيف وتأثيره في الاقتصاد."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-interrupt",
+    "word": "interrupt",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ˈɪntəɹˌʌpt/",
+    "ar": "يقاطع",
+    "meanings": [
+      {
+        "ar": "يقاطع",
+        "pos": "verb",
+        "example": "The team will interrupt the speaker.",
+        "exampleAr": "يقاطع الرجل المتحدث."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-misunderstand",
+    "word": "misunderstand",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/mɪsˌʌndəstˈand/",
+    "ar": "يسيء الفهم",
+    "meanings": [
+      {
+        "ar": "يسيء الفهم",
+        "pos": "verb",
+        "example": "The team will misunderstand the instructions.",
+        "exampleAr": "يسيء الموظف فهم التعليمات."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-announce",
+    "word": "announce",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɐnˈa‍ʊns/",
+    "ar": "يعلن",
+    "meanings": [
+      {
+        "ar": "يعلن",
+        "pos": "verb",
+        "example": "The team will announce the decision.",
+        "exampleAr": "تعلن الشركة القرار."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-respond",
+    "word": "respond",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/ɹɪspˈɒnd/",
+    "ar": "يرد",
+    "meanings": [
+      {
+        "ar": "يرد",
+        "pos": "verb",
+        "example": "Please respond to the question.",
+        "exampleAr": "يجيب المتحدث عن السؤال."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b1-p16-whisper",
+    "word": "whisper",
+    "level": "B1",
+    "difficulty": 3,
+    "category": "communication",
+    "pos": "verb",
+    "ipa": "/wˈɪspə/",
+    "ar": "يهمس",
+    "meanings": [
+      {
+        "ar": "يهمس",
+        "pos": "verb",
+        "example": "The child began to whisper a secret.",
+        "exampleAr": "يهمس الطفل بسر."
+      }
+    ],
+    "synonyms": [],
+    "antonyms": []
+  }
+]

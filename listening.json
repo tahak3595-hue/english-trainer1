@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "d-a1-meeting",
+    "kind": "dialogue",
+    "level": "A1",
+    "order": 1,
+    "title": "Meeting someone new",
+    "titleAr": "التعرّف على شخص جديد",
+    "lines": [
+      {
+        "who": "A",
+        "en": "Hello! My name is Sara. What is your name?",
+        "ar": "مرحباً! اسمي سارة. ما اسمك؟"
+      },
+      {
+        "who": "B",
+        "en": "Hi, Sara. I am Karim. Nice to meet you.",
+        "ar": "أهلاً يا سارة. أنا كريم. تشرفت بمعرفتك."
+      },
+      {
+        "who": "A",
+        "en": "Nice to meet you too. Where are you from?",
+        "ar": "وأنا أيضاً تشرفت بمعرفتك. من أين أنت؟"
+      },
+      {
+        "who": "B",
+        "en": "I am from Jordan. And you?",
+        "ar": "أنا من الأردن. وأنت؟"
+      },
+      {
+        "who": "A",
+        "en": "I am from Egypt. I live in Cairo.",
+        "ar": "أنا من مصر. أعيش في القاهرة."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the man's name?",
+        "options": [
+          "Sami",
+          "Karim",
+          "Omar",
+          "Sara"
+        ],
+        "answer": 1,
+        "why": "قال: I am Karim."
+      },
+      {
+        "type": "mcq",
+        "q": "Where is Karim from?",
+        "options": [
+          "Egypt",
+          "Jordan",
+          "Cairo",
+          "Dubai"
+        ],
+        "answer": 1,
+        "why": "قال كريم: I am from Jordan."
+      },
+      {
+        "type": "mcq",
+        "q": "Where does Sara live?",
+        "options": [
+          "Amman",
+          "Cairo",
+          "Alexandria",
+          "Dubai"
+        ],
+        "answer": 1,
+        "why": "قالت سارة: I live in Cairo."
+      }
+    ]
+  },
+  {
+    "id": "d-a1-cafe",
+    "kind": "dialogue",
+    "level": "A1",
+    "order": 2,
+    "title": "At the café",
+    "titleAr": "في المقهى",
+    "lines": [
+      {
+        "who": "A",
+        "en": "Good morning. What would you like?",
+        "ar": "صباح الخير. ماذا تريد؟"
+      },
+      {
+        "who": "B",
+        "en": "A cup of tea and a sandwich, please.",
+        "ar": "فنجان شاي وسندويتش من فضلك."
+      },
+      {
+        "who": "A",
+        "en": "Sure. Would you like sugar in your tea?",
+        "ar": "بالتأكيد. هل تريد سكراً في الشاي؟"
+      },
+      {
+        "who": "B",
+        "en": "No, thank you. How much is it?",
+        "ar": "لا، شكراً. كم الحساب؟"
+      },
+      {
+        "who": "A",
+        "en": "It is six dollars.",
+        "ar": "ستة دولارات."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What does the customer order?",
+        "options": [
+          "Coffee and cake",
+          "Tea and a sandwich",
+          "Juice and bread",
+          "Tea and cake"
+        ],
+        "answer": 1,
+        "why": "طلب: a cup of tea and a sandwich."
+      },
+      {
+        "type": "mcq",
+        "q": "Does the customer want sugar?",
+        "options": [
+          "Yes",
+          "No",
+          "He does not say",
+          "Only a little"
+        ],
+        "answer": 1,
+        "why": "قال: No, thank you."
+      },
+      {
+        "type": "mcq",
+        "q": "How much is the order?",
+        "options": [
+          "Four dollars",
+          "Five dollars",
+          "Six dollars",
+          "Seven dollars"
+        ],
+        "answer": 2,
+        "why": "قال النادل: It is six dollars."
+      }
+    ]
+  },
+  {
+    "id": "d-a2-directions",
+    "kind": "dialogue",
+    "level": "A2",
+    "order": 1,
+    "title": "Asking for directions",
+    "titleAr": "السؤال عن الاتجاهات",
+    "lines": [
+      {
+        "who": "A",
+        "en": "Excuse me, where is the post office?",
+        "ar": "المعذرة، أين مكتب البريد؟"
+      },
+      {
+        "who": "B",
+        "en": "Go straight along this street, then turn left at the bank.",
+        "ar": "امشِ مباشرة في هذا الشارع، ثم انعطف يساراً عند البنك."
+      },
+      {
+        "who": "A",
+        "en": "Is it far from here?",
+        "ar": "هل هو بعيد من هنا؟"
+      },
+      {
+        "who": "B",
+        "en": "No, it is about five minutes on foot.",
+        "ar": "لا، يبعد نحو خمس دقائق سيراً على الأقدام."
+      },
+      {
+        "who": "A",
+        "en": "Thank you very much for your help.",
+        "ar": "شكراً جزيلاً على مساعدتك."
+      },
+      {
+        "who": "B",
+        "en": "You are welcome. Have a nice day.",
+        "ar": "عفواً. أتمنى لك يوماً سعيداً."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where should the person turn left?",
+        "options": [
+          "At the bank",
+          "At the station",
+          "At the school",
+          "At the hotel"
+        ],
+        "answer": 0,
+        "why": "قال: turn left at the bank."
+      },
+      {
+        "type": "mcq",
+        "q": "How long does it take on foot?",
+        "options": [
+          "Two minutes",
+          "Five minutes",
+          "Ten minutes",
+          "Fifteen minutes"
+        ],
+        "answer": 1,
+        "why": "قال: about five minutes on foot."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the person looking for?",
+        "options": [
+          "A bank",
+          "A post office",
+          "A station",
+          "A hotel"
+        ],
+        "answer": 1,
+        "why": "سأل: where is the post office?"
+      }
+    ]
+  },
+  {
+    "id": "d-a2-appointment",
+    "kind": "dialogue",
+    "level": "A2",
+    "order": 2,
+    "title": "Making an appointment",
+    "titleAr": "حجز موعد",
+    "lines": [
+      {
+        "who": "A",
+        "en": "Good afternoon, Dr Hassan's clinic.",
+        "ar": "مساء الخير، عيادة الدكتور حسن."
+      },
+      {
+        "who": "B",
+        "en": "Hello. I would like to make an appointment, please. I have a bad headache.",
+        "ar": "مرحباً. أود حجز موعد من فضلك. أعاني من صداع شديد."
+      },
+      {
+        "who": "A",
+        "en": "Can you come tomorrow at ten o'clock?",
+        "ar": "هل يمكنك المجيء غداً في العاشرة؟"
+      },
+      {
+        "who": "B",
+        "en": "I am sorry, I have a meeting at ten. Is eleven possible?",
+        "ar": "آسف، لدي اجتماع في العاشرة. هل الحادية عشرة ممكنة؟"
+      },
+      {
+        "who": "A",
+        "en": "Yes, that is fine. Can I have your name, please?",
+        "ar": "نعم، هذا مناسب. هل يمكنني الحصول على اسمك من فضلك؟"
+      },
+      {
+        "who": "B",
+        "en": "It is Adam Farouk.",
+        "ar": "إنه آدم فاروق."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why does the patient call?",
+        "options": [
+          "To cancel a visit",
+          "To make an appointment",
+          "To buy medicine",
+          "To ask the price"
+        ],
+        "answer": 1,
+        "why": "قال: I would like to make an appointment."
+      },
+      {
+        "type": "mcq",
+        "q": "Why can't he come at ten?",
+        "options": [
+          "He is sick",
+          "He has a meeting",
+          "The clinic is closed",
+          "He is travelling"
+        ],
+        "answer": 1,
+        "why": "قال: I have a meeting at ten."
+      },
+      {
+        "type": "mcq",
+        "q": "What time is the appointment?",
+        "options": [
+          "Ten",
+          "Eleven",
+          "Twelve",
+          "Nine"
+        ],
+        "answer": 1,
+        "why": "اتفقا على الساعة الحادية عشرة."
+      }
+    ]
+  },
+  {
+    "id": "d-b1-interview",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 1,
+    "title": "A job interview",
+    "titleAr": "مقابلة عمل",
+    "lines": [
+      {
+        "who": "A",
+        "en": "Thank you for coming in today. Can you tell me about your experience?",
+        "ar": "شكراً لحضورك اليوم. هل يمكنك أن تحدثني عن خبرتك؟"
+      },
+      {
+        "who": "B",
+        "en": "Of course. I worked as a sales assistant for three years, and then I became a team leader.",
+        "ar": "بالتأكيد. عملت مساعد مبيعات لمدة ثلاث سنوات، ثم أصبحت قائد فريق."
+      },
+      {
+        "who": "A",
+        "en": "Why do you want to leave your current job?",
+        "ar": "لماذا تريد ترك عملك الحالي؟"
+      },
+      {
+        "who": "B",
+        "en": "I enjoy it, but I want more opportunities to learn new skills.",
+        "ar": "أستمتع به، لكنني أريد فرصاً أكثر لتعلّم مهارات جديدة."
+      },
+      {
+        "who": "A",
+        "en": "That sounds reasonable. When could you start if we offered you the position?",
+        "ar": "هذا يبدو معقولاً. متى يمكنك أن تبدأ إذا عرضنا عليك الوظيفة؟"
+      },
+      {
+        "who": "B",
+        "en": "I need to give one month's notice, so I could start in early March.",
+        "ar": "أحتاج إلى إشعار مدته شهر، لذلك يمكنني البدء في أوائل مارس."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What was the candidate's first job?",
+        "options": [
+          "Team leader",
+          "Sales assistant",
+          "Teacher",
+          "Manager"
+        ],
+        "answer": 1,
+        "why": "عمل أولاً مساعد مبيعات ثم أصبح قائد فريق."
+      },
+      {
+        "type": "mcq",
+        "q": "Why does he want to leave his job?",
+        "options": [
+          "He dislikes it",
+          "He wants to learn new skills",
+          "The salary is low",
+          "He wants to travel"
+        ],
+        "answer": 1,
+        "why": "قال: I want more opportunities to learn new skills."
+      },
+      {
+        "type": "mcq",
+        "q": "When could he start?",
+        "options": [
+          "Next week",
+          "In early March",
+          "In one year",
+          "Tomorrow"
+        ],
+        "answer": 1,
+        "why": "قال: I could start in early March."
+      }
+    ]
+  },
+  {
+    "id": "d-b2-project",
+    "kind": "dialogue",
+    "level": "B2",
+    "order": 1,
+    "title": "A project meeting",
+    "titleAr": "اجتماع مشروع",
+    "lines": [
+      {
+        "who": "A",
+        "en": "Let's review the schedule. We are two weeks behind, mainly because the supplier delayed the materials.",
+        "ar": "لنراجع الجدول الزمني. نحن متأخرون أسبوعين، بشكل رئيسي لأن المورّد أخّر المواد."
+      },
+      {
+        "who": "B",
+        "en": "I suggest we assign extra staff to the testing phase. That would help us recover some time.",
+        "ar": "أقترح أن نخصص موظفين إضافيين لمرحلة الاختبار. سيساعدنا ذلك على استعادة بعض الوقت."
+      },
+      {
+        "who": "A",
+        "en": "That might work, but it would exceed our budget unless we reduce another cost.",
+        "ar": "قد ينجح هذا، لكنه سيتجاوز ميزانيتنا ما لم نخفّض تكلفة أخرى."
+      },
+      {
+        "who": "B",
+        "en": "In that case, we could postpone the training sessions until the next quarter.",
+        "ar": "في هذه الحالة، يمكننا تأجيل الدورات التدريبية إلى الربع القادم."
+      },
+      {
+        "who": "A",
+        "en": "Fine. Let's present both options to the client on Friday and let them decide.",
+        "ar": "حسناً. لنعرض الخيارين على العميل يوم الجمعة ونترك له القرار."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why is the project behind schedule?",
+        "options": [
+          "Staff were ill",
+          "The supplier delayed materials",
+          "The client changed the plan",
+          "The budget was cut"
+        ],
+        "answer": 1,
+        "why": "قال: the supplier delayed the materials."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the problem with adding extra staff?",
+        "options": [
+          "It would exceed the budget",
+          "It would take too long",
+          "Nobody is available",
+          "The client refuses"
+        ],
+        "answer": 0,
+        "why": "قال: it would exceed our budget."
+      },
+      {
+        "type": "mcq",
+        "q": "What will they do on Friday?",
+        "options": [
+          "Cancel the project",
+          "Present two options to the client",
+          "Hire new staff",
+          "Postpone the training"
+        ],
+        "answer": 1,
+        "why": "سيعرضون الخيارين على العميل."
+      }
+    ]
+  },
+  {
+    "id": "x-a1-greetings",
+    "kind": "expressions",
+    "level": "A1",
+    "order": 1,
+    "title": "Greetings and polite phrases",
+    "titleAr": "التحيات والعبارات المهذبة",
+    "items": [
+      {
+        "en": "Good morning.",
+        "ar": "صباح الخير."
+      },
+      {
+        "en": "How are you?",
+        "ar": "كيف حالك؟"
+      },
+      {
+        "en": "I am fine, thank you.",
+        "ar": "أنا بخير، شكراً."
+      },
+      {
+        "en": "Nice to meet you.",
+        "ar": "تشرفت بمعرفتك."
+      },
+      {
+        "en": "See you tomorrow.",
+        "ar": "أراك غداً."
+      },
+      {
+        "en": "Excuse me.",
+        "ar": "المعذرة."
+      },
+      {
+        "en": "I am sorry.",
+        "ar": "أنا آسف."
+      },
+      {
+        "en": "Thank you very much.",
+        "ar": "شكراً جزيلاً."
+      },
+      {
+        "en": "You are welcome.",
+        "ar": "عفواً."
+      },
+      {
+        "en": "Have a nice day.",
+        "ar": "أتمنى لك يوماً سعيداً."
+      }
+    ]
+  },
+  {
+    "id": "x-a2-travel",
+    "kind": "expressions",
+    "level": "A2",
+    "order": 1,
+    "title": "Travel and shopping",
+    "titleAr": "السفر والتسوق",
+    "items": [
+      {
+        "en": "How much is this?",
+        "ar": "كم سعر هذا؟"
+      },
+      {
+        "en": "Can I pay by card?",
+        "ar": "هل يمكنني الدفع بالبطاقة؟"
+      },
+      {
+        "en": "Do you have a smaller size?",
+        "ar": "هل لديك مقاس أصغر؟"
+      },
+      {
+        "en": "Where is the nearest station?",
+        "ar": "أين أقرب محطة؟"
+      },
+      {
+        "en": "What time does the train leave?",
+        "ar": "متى يغادر القطار؟"
+      },
+      {
+        "en": "I would like a ticket to Cairo, please.",
+        "ar": "أود تذكرة إلى القاهرة من فضلك."
+      },
+      {
+        "en": "Could you speak more slowly, please?",
+        "ar": "هل يمكنك التحدث ببطء أكثر من فضلك؟"
+      },
+      {
+        "en": "I do not understand.",
+        "ar": "لا أفهم."
+      }
+    ]
+  },
+  {
+    "id": "dc-a1-1",
+    "kind": "dictation",
+    "level": "A1",
+    "order": 1,
+    "title": "Dictation: short sentences",
+    "titleAr": "إملاء: جمل قصيرة",
+    "sentences": [
+      {
+        "en": "My name is Ali.",
+        "ar": "اسمي علي."
+      },
+      {
+        "en": "She has a red car.",
+        "ar": "لديها سيارة حمراء."
+      },
+      {
+        "en": "We go to school by bus.",
+        "ar": "نذهب إلى المدرسة بالحافلة."
+      },
+      {
+        "en": "The book is on the table.",
+        "ar": "الكتاب على الطاولة."
+      },
+      {
+        "en": "Do you like coffee?",
+        "ar": "هل تحب القهوة؟"
+      }
+    ]
+  },
+  {
+    "id": "dc-a2-1",
+    "kind": "dictation",
+    "level": "A2",
+    "order": 1,
+    "title": "Dictation: everyday life",
+    "titleAr": "إملاء: الحياة اليومية",
+    "sentences": [
+      {
+        "en": "I usually get up at half past six.",
+        "ar": "أستيقظ عادةً في السادسة والنصف."
+      },
+      {
+        "en": "She is waiting for the bus outside the hotel.",
+        "ar": "هي تنتظر الحافلة خارج الفندق."
+      },
+      {
+        "en": "Yesterday we visited my grandmother in Alexandria.",
+        "ar": "زرنا جدتي أمس في الإسكندرية."
+      },
+      {
+        "en": "Could you tell me where the station is?",
+        "ar": "هل يمكنك أن تخبرني أين المحطة؟"
+      },
+      {
+        "en": "The weather will be cold tomorrow.",
+        "ar": "سيكون الطقس بارداً غداً."
+      }
+    ]
+  },
+  {
+    "id": "dc-b1-1",
+    "kind": "dictation",
+    "level": "B1",
+    "order": 1,
+    "title": "Dictation: longer sentences",
+    "titleAr": "إملاء: جمل أطول",
+    "sentences": [
+      {
+        "en": "Although it was raining, we decided to walk home.",
+        "ar": "رغم أن المطر كان يهطل، قررنا أن نمشي إلى البيت."
+      },
+      {
+        "en": "He has been learning English for three years.",
+        "ar": "هو يتعلم الإنجليزية منذ ثلاث سنوات."
+      },
+      {
+        "en": "The government announced a new policy yesterday.",
+        "ar": "أعلنت الحكومة سياسة جديدة أمس."
+      },
+      {
+        "en": "I would rather stay at home than go out tonight.",
+        "ar": "أفضّل البقاء في البيت على الخروج الليلة."
+      },
+      {
+        "en": "She apologized for arriving late to the meeting.",
+        "ar": "اعتذرت عن وصولها متأخرة إلى الاجتماع."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-hotel",
+    "kind": "dialogue",
+    "level": "A2",
+    "order": 101,
+    "title": "Checking in at a hotel",
+    "titleAr": "تسجيل الدخول إلى فندق",
+    "lines": [
+      {
+        "who": "Guest",
+        "en": "Hello, I have a reservation under the name Karim.",
+        "ar": "مرحباً، لدي حجز باسم كريم."
+      },
+      {
+        "who": "Receptionist",
+        "en": "Certainly. May I see your passport, please?",
+        "ar": "بالتأكيد. هل يمكنني رؤية جواز سفرك؟"
+      },
+      {
+        "who": "Guest",
+        "en": "Here it is. Is breakfast included?",
+        "ar": "تفضل. هل الفطور مشمول؟"
+      },
+      {
+        "who": "Receptionist",
+        "en": "Yes, breakfast is served from seven to ten.",
+        "ar": "نعم، يُقدم الفطور من السابعة إلى العاشرة."
+      },
+      {
+        "who": "Guest",
+        "en": "Great. What time is check-out?",
+        "ar": "ممتاز. في أي ساعة تسجيل المغادرة؟"
+      },
+      {
+        "who": "Receptionist",
+        "en": "Check-out is at eleven in the morning.",
+        "ar": "تسجيل المغادرة في الحادية عشرة صباحاً."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Checking in at a hotel",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-pharmacy",
+    "kind": "dialogue",
+    "level": "A2",
+    "order": 102,
+    "title": "At the pharmacy",
+    "titleAr": "في الصيدلية",
+    "lines": [
+      {
+        "who": "Customer",
+        "en": "I have a headache. Can you recommend something?",
+        "ar": "أعاني من صداع. هل يمكنك اقتراح شيء؟"
+      },
+      {
+        "who": "Pharmacist",
+        "en": "How long have you had it?",
+        "ar": "منذ متى وأنت تعاني منه؟"
+      },
+      {
+        "who": "Customer",
+        "en": "Since this morning. I do not have a fever.",
+        "ar": "منذ هذا الصباح. ليس لدي حمى."
+      },
+      {
+        "who": "Pharmacist",
+        "en": "This is a common pain reliever. Please read the instructions.",
+        "ar": "هذا مسكن شائع للألم. يرجى قراءة التعليمات."
+      },
+      {
+        "who": "Customer",
+        "en": "Should I take it with food?",
+        "ar": "هل ينبغي أن أتناوله مع الطعام؟"
+      },
+      {
+        "who": "Pharmacist",
+        "en": "Follow the label, and ask a doctor if symptoms continue.",
+        "ar": "اتبع التعليمات، واستشر طبيباً إذا استمرت الأعراض."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "At the pharmacy",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-train",
+    "kind": "dialogue",
+    "level": "A2",
+    "order": 103,
+    "title": "Buying a train ticket",
+    "titleAr": "شراء تذكرة قطار",
+    "lines": [
+      {
+        "who": "Passenger",
+        "en": "Good morning. I need a ticket to Rabat.",
+        "ar": "صباح الخير. أحتاج إلى تذكرة إلى الرباط."
+      },
+      {
+        "who": "Clerk",
+        "en": "Single or return?",
+        "ar": "ذهاب فقط أم ذهاب وإياب؟"
+      },
+      {
+        "who": "Passenger",
+        "en": "Return, please. What time is the next train?",
+        "ar": "ذهاب وإياب من فضلك. متى موعد القطار التالي؟"
+      },
+      {
+        "who": "Clerk",
+        "en": "It leaves at ten fifteen from platform three.",
+        "ar": "يغادر في العاشرة والربع من الرصيف الثالث."
+      },
+      {
+        "who": "Passenger",
+        "en": "How much is the ticket?",
+        "ar": "كم ثمن التذكرة؟"
+      },
+      {
+        "who": "Clerk",
+        "en": "It is one hundred and twenty dirhams.",
+        "ar": "ثمنها مئة وعشرون درهماً."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Buying a train ticket",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-interview",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 104,
+    "title": "A job interview",
+    "titleAr": "مقابلة عمل",
+    "lines": [
+      {
+        "who": "Interviewer",
+        "en": "Could you tell me about your previous experience?",
+        "ar": "هل يمكنك أن تحدثني عن خبرتك السابقة؟"
+      },
+      {
+        "who": "Candidate",
+        "en": "I worked in customer service for two years.",
+        "ar": "عملت في خدمة العملاء لمدة سنتين."
+      },
+      {
+        "who": "Interviewer",
+        "en": "What did you learn from that role?",
+        "ar": "ماذا تعلمت من ذلك الدور؟"
+      },
+      {
+        "who": "Candidate",
+        "en": "I learned to listen carefully and solve problems calmly.",
+        "ar": "تعلمت الإنصات جيداً وحل المشكلات بهدوء."
+      },
+      {
+        "who": "Interviewer",
+        "en": "Why are you interested in this position?",
+        "ar": "لماذا تهتم بهذه الوظيفة؟"
+      },
+      {
+        "who": "Candidate",
+        "en": "It combines communication, organisation and responsibility.",
+        "ar": "إنها تجمع بين التواصل والتنظيم وتحمل المسؤولية."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "A job interview",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-complaint",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 105,
+    "title": "Making a polite complaint",
+    "titleAr": "تقديم شكوى بأدب",
+    "lines": [
+      {
+        "who": "Customer",
+        "en": "Excuse me, I think there is a mistake on my bill.",
+        "ar": "عذراً، أعتقد أن هناك خطأ في فاتورتي."
+      },
+      {
+        "who": "Staff",
+        "en": "I am sorry about that. Let me check it for you.",
+        "ar": "أعتذر عن ذلك. دعني أتحقق منها."
+      },
+      {
+        "who": "Customer",
+        "en": "I was charged twice for the same item.",
+        "ar": "تم احتساب ثمن السلعة نفسها مرتين."
+      },
+      {
+        "who": "Staff",
+        "en": "You are right. I will correct the charge immediately.",
+        "ar": "أنت محق. سأصحح المبلغ فوراً."
+      },
+      {
+        "who": "Customer",
+        "en": "Thank you for dealing with it.",
+        "ar": "شكراً لمعالجة الأمر."
+      },
+      {
+        "who": "Staff",
+        "en": "You are welcome, and apologies for the inconvenience.",
+        "ar": "على الرحب والسعة، ونعتذر عن الإزعاج."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Making a polite complaint",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-project",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 106,
+    "title": "Planning a team project",
+    "titleAr": "التخطيط لمشروع جماعي",
+    "lines": [
+      {
+        "who": "Maya",
+        "en": "We need to agree on the main tasks today.",
+        "ar": "نحتاج إلى الاتفاق على المهام الرئيسية اليوم."
+      },
+      {
+        "who": "Omar",
+        "en": "I can prepare the research and share it by Thursday.",
+        "ar": "يمكنني إعداد البحث ومشاركته بحلول الخميس."
+      },
+      {
+        "who": "Maya",
+        "en": "Good. I will contact the client and confirm the requirements.",
+        "ar": "جيد. سأتواصل مع العميل وأؤكد المتطلبات."
+      },
+      {
+        "who": "Omar",
+        "en": "Who will prepare the presentation?",
+        "ar": "من سيعد العرض التقديمي؟"
+      },
+      {
+        "who": "Maya",
+        "en": "Let us ask Sara. She has experience with presentations.",
+        "ar": "دعنا نسأل سارة. لديها خبرة في العروض."
+      },
+      {
+        "who": "Omar",
+        "en": "Agreed. We should review everything on Friday.",
+        "ar": "متفق. ينبغي أن نراجع كل شيء يوم الجمعة."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Planning a team project",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-renting",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 107,
+    "title": "Viewing an apartment",
+    "titleAr": "معاينة شقة",
+    "lines": [
+      {
+        "who": "Tenant",
+        "en": "Is the apartment still available?",
+        "ar": "هل الشقة ما زالت متاحة؟"
+      },
+      {
+        "who": "Agent",
+        "en": "Yes. It has two bedrooms and a small balcony.",
+        "ar": "نعم. فيها غرفتا نوم وشرفة صغيرة."
+      },
+      {
+        "who": "Tenant",
+        "en": "Are utilities included in the rent?",
+        "ar": "هل المرافق مشمولة في الإيجار؟"
+      },
+      {
+        "who": "Agent",
+        "en": "Water is included, but electricity and internet are separate.",
+        "ar": "الماء مشمول، لكن الكهرباء والإنترنت منفصلان."
+      },
+      {
+        "who": "Tenant",
+        "en": "How much is the security deposit?",
+        "ar": "كم مبلغ التأمين؟"
+      },
+      {
+        "who": "Agent",
+        "en": "It is equal to one month of rent.",
+        "ar": "يعادل إيجار شهر واحد."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Viewing an apartment",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-feedback",
+    "kind": "dialogue",
+    "level": "B2",
+    "order": 108,
+    "title": "Giving constructive feedback",
+    "titleAr": "تقديم ملاحظات بناءة",
+    "lines": [
+      {
+        "who": "Manager",
+        "en": "Your report is well researched and clearly structured.",
+        "ar": "بحثك جيد التنظيم ويستند إلى معلومات وافية."
+      },
+      {
+        "who": "Employee",
+        "en": "Thank you. Is there anything I should improve?",
+        "ar": "شكراً. هل هناك شيء ينبغي أن أحسنه؟"
+      },
+      {
+        "who": "Manager",
+        "en": "The recommendations would be stronger with clearer evidence.",
+        "ar": "ستكون التوصيات أقوى إذا دعمتها أدلة أوضح."
+      },
+      {
+        "who": "Employee",
+        "en": "I can add recent figures and explain their relevance.",
+        "ar": "يمكنني إضافة أرقام حديثة وشرح أهميتها."
+      },
+      {
+        "who": "Manager",
+        "en": "That would make the argument more convincing.",
+        "ar": "سيجعل ذلك الحجة أكثر إقناعاً."
+      },
+      {
+        "who": "Employee",
+        "en": "I will revise that section before Friday.",
+        "ar": "سأراجع ذلك القسم قبل يوم الجمعة."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Giving constructive feedback",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-negotiation",
+    "kind": "dialogue",
+    "level": "B2",
+    "order": 109,
+    "title": "Negotiating a deadline",
+    "titleAr": "التفاوض حول موعد نهائي",
+    "lines": [
+      {
+        "who": "Client",
+        "en": "Could the delivery be completed by the fifteenth?",
+        "ar": "هل يمكن إتمام التسليم بحلول الخامس عشر؟"
+      },
+      {
+        "who": "Supplier",
+        "en": "That may be difficult because one component is delayed.",
+        "ar": "قد يكون ذلك صعباً لأن أحد المكونات تأخر."
+      },
+      {
+        "who": "Client",
+        "en": "What alternative can you offer?",
+        "ar": "ما البديل الذي يمكنك تقديمه؟"
+      },
+      {
+        "who": "Supplier",
+        "en": "We could deliver the first part on the fifteenth and the rest three days later.",
+        "ar": "يمكننا تسليم الجزء الأول في الخامس عشر والباقي بعد ثلاثة أيام."
+      },
+      {
+        "who": "Client",
+        "en": "That would work if the quality checks are unchanged.",
+        "ar": "سيكون ذلك مناسباً إذا لم تتغير فحوص الجودة."
+      },
+      {
+        "who": "Supplier",
+        "en": "Agreed. I will send the revised schedule today.",
+        "ar": "متفق. سأرسل الجدول المعدل اليوم."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Negotiating a deadline",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "d-p11-debate",
+    "kind": "dialogue",
+    "level": "C1",
+    "order": 110,
+    "title": "Discussing technology and privacy",
+    "titleAr": "مناقشة التكنولوجيا والخصوصية",
+    "lines": [
+      {
+        "who": "Nadia",
+        "en": "Convenience is often used to justify collecting more personal data.",
+        "ar": "غالباً ما تُستخدم الراحة لتبرير جمع مزيد من البيانات الشخصية."
+      },
+      {
+        "who": "Youssef",
+        "en": "That is true, although some data collection can improve security and services.",
+        "ar": "هذا صحيح، رغم أن بعض جمع البيانات قد يحسن الأمن والخدمات."
+      },
+      {
+        "who": "Nadia",
+        "en": "The issue is whether people understand what they are agreeing to.",
+        "ar": "المشكلة هي ما إذا كان الناس يفهمون ما يوافقون عليه."
+      },
+      {
+        "who": "Youssef",
+        "en": "Transparency matters, but meaningful control matters just as much.",
+        "ar": "الشفافية مهمة، لكن التحكم الفعلي لا يقل أهمية."
+      },
+      {
+        "who": "Nadia",
+        "en": "So consent should be specific, informed and easy to withdraw.",
+        "ar": "إذن ينبغي أن تكون الموافقة محددة ومستنيرة وسهلة السحب."
+      },
+      {
+        "who": "Youssef",
+        "en": "Exactly. Responsibility should not be placed entirely on users.",
+        "ar": "بالضبط. لا ينبغي تحميل المستخدمين المسؤولية كاملة."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Discussing technology and privacy",
+          "To discuss a sports result",
+          "To describe a holiday",
+          "To tell a historical story"
+        ],
+        "answer": 0,
+        "why": "موضوع الحوار يطابق عنوانه والموقف المذكور."
+      },
+      {
+        "type": "mcq",
+        "q": "How do the speakers communicate?",
+        "options": [
+          "They exchange relevant information.",
+          "They avoid the topic.",
+          "They argue without listening.",
+          "They speak about an unrelated event."
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان المعلومات المرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which skill is most useful in this situation?",
+        "options": [
+          "Clear and polite communication",
+          "Memorising unrelated facts",
+          "Speaking as quickly as possible",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "الموقف يتطلب تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "p12-d-rent-viewing",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 120,
+    "title": "Viewing an apartment",
+    "titleAr": "معاينة شقة للإيجار",
+    "lines": [
+      {
+        "who": "Tenant",
+        "en": "Is the apartment still available?",
+        "ar": "هل الشقة ما زالت متاحة؟"
+      },
+      {
+        "who": "Agent",
+        "en": "Yes. Would you like to have a look around?",
+        "ar": "نعم. هل ترغب في إلقاء نظرة عليها؟"
+      },
+      {
+        "who": "Tenant",
+        "en": "Certainly. Is the monthly rent inclusive of bills?",
+        "ar": "بالتأكيد. هل الإيجار الشهري يشمل الفواتير؟"
+      },
+      {
+        "who": "Agent",
+        "en": "Water is included, but electricity and internet are separate.",
+        "ar": "الماء مشمول، لكن الكهرباء والإنترنت منفصلان."
+      },
+      {
+        "who": "Tenant",
+        "en": "How much is the security deposit?",
+        "ar": "كم تبلغ وديعة الضمان؟"
+      },
+      {
+        "who": "Agent",
+        "en": "It is equal to one month’s rent, and it is returned at the end if there is no damage.",
+        "ar": "تعادل إيجار شهر واحد، وتُعاد في النهاية إذا لم يحدث ضرر."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Viewing an apartment",
+          "To discuss an unrelated problem",
+          "To tell a joke",
+          "To describe a holiday"
+        ],
+        "answer": 0,
+        "why": "يتناول الحوار الموقف الموضح في عنوانه."
+      },
+      {
+        "type": "mcq",
+        "q": "What do the speakers do?",
+        "options": [
+          "Exchange relevant information",
+          "Avoid answering",
+          "Change the subject repeatedly",
+          "Argue without listening"
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان معلومات مرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which communication skill is most useful here?",
+        "options": [
+          "Clear and polite communication",
+          "Speaking as quickly as possible",
+          "Ignoring details",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "يتطلب الموقف تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "p12-d-work-priority",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 121,
+    "title": "Agreeing on work priorities",
+    "titleAr": "الاتفاق على أولويات العمل",
+    "lines": [
+      {
+        "who": "Maya",
+        "en": "We have three tasks due this week. Which should we handle first?",
+        "ar": "لدينا ثلاث مهام هذا الأسبوع. أيها ينبغي أن ننجز أولاً؟"
+      },
+      {
+        "who": "Omar",
+        "en": "The client report is urgent because the meeting is on Thursday.",
+        "ar": "تقرير العميل عاجل لأن الاجتماع يوم الخميس."
+      },
+      {
+        "who": "Maya",
+        "en": "Agreed. I can prepare the data while you write the summary.",
+        "ar": "اتفقنا. يمكنني إعداد البيانات بينما تكتب أنت الملخص."
+      },
+      {
+        "who": "Omar",
+        "en": "That works. Let us review the final version tomorrow afternoon.",
+        "ar": "هذا مناسب. دعنا نراجع النسخة النهائية غداً بعد الظهر."
+      },
+      {
+        "who": "Maya",
+        "en": "I will send you the figures before lunch.",
+        "ar": "سأرسل إليك الأرقام قبل الغداء."
+      },
+      {
+        "who": "Omar",
+        "en": "Thanks. I will let the manager know about our plan.",
+        "ar": "شكراً. سأخبر المدير بخطتنا."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Agreeing on work priorities",
+          "To discuss an unrelated problem",
+          "To tell a joke",
+          "To describe a holiday"
+        ],
+        "answer": 0,
+        "why": "يتناول الحوار الموقف الموضح في عنوانه."
+      },
+      {
+        "type": "mcq",
+        "q": "What do the speakers do?",
+        "options": [
+          "Exchange relevant information",
+          "Avoid answering",
+          "Change the subject repeatedly",
+          "Argue without listening"
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان معلومات مرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which communication skill is most useful here?",
+        "options": [
+          "Clear and polite communication",
+          "Speaking as quickly as possible",
+          "Ignoring details",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "يتطلب الموقف تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "p12-d-return-product",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 122,
+    "title": "Returning a faulty product",
+    "titleAr": "إرجاع منتج معيب",
+    "lines": [
+      {
+        "who": "Customer",
+        "en": "I bought these headphones yesterday, but the left side does not work.",
+        "ar": "اشتريت هذه السماعات أمس، لكن الجانب الأيسر لا يعمل."
+      },
+      {
+        "who": "Assistant",
+        "en": "I am sorry about that. Do you have the receipt?",
+        "ar": "آسف لذلك. هل لديك الإيصال؟"
+      },
+      {
+        "who": "Customer",
+        "en": "Yes, here it is. I would prefer a replacement if possible.",
+        "ar": "نعم، تفضل. أفضل الاستبدال إن أمكن."
+      },
+      {
+        "who": "Assistant",
+        "en": "Of course. We can test them first and replace them if the fault is confirmed.",
+        "ar": "بالطبع. يمكننا اختبارها أولاً واستبدالها إذا تأكد العطل."
+      },
+      {
+        "who": "Customer",
+        "en": "That sounds fair. How long will the test take?",
+        "ar": "هذا يبدو منصفاً. كم سيستغرق الاختبار؟"
+      },
+      {
+        "who": "Assistant",
+        "en": "About ten minutes. Please wait near the service desk.",
+        "ar": "حوالي عشر دقائق. يرجى الانتظار قرب مكتب الخدمة."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Returning a faulty product",
+          "To discuss an unrelated problem",
+          "To tell a joke",
+          "To describe a holiday"
+        ],
+        "answer": 0,
+        "why": "يتناول الحوار الموقف الموضح في عنوانه."
+      },
+      {
+        "type": "mcq",
+        "q": "What do the speakers do?",
+        "options": [
+          "Exchange relevant information",
+          "Avoid answering",
+          "Change the subject repeatedly",
+          "Argue without listening"
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان معلومات مرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which communication skill is most useful here?",
+        "options": [
+          "Clear and polite communication",
+          "Speaking as quickly as possible",
+          "Ignoring details",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "يتطلب الموقف تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "p12-d-project-risk",
+    "kind": "dialogue",
+    "level": "B2",
+    "order": 123,
+    "title": "Discussing a project risk",
+    "titleAr": "مناقشة مخاطر مشروع",
+    "lines": [
+      {
+        "who": "Lina",
+        "en": "The supplier has warned us that delivery may be delayed.",
+        "ar": "حذرنا المورد من احتمال تأخر التسليم."
+      },
+      {
+        "who": "Samir",
+        "en": "How serious is the delay, and what does it affect?",
+        "ar": "ما مدى خطورة التأخير، وما الذي سيؤثر فيه؟"
+      },
+      {
+        "who": "Lina",
+        "en": "At least a week. It could affect the launch date.",
+        "ar": "أسبوع على الأقل. وقد يؤثر في موعد الإطلاق."
+      },
+      {
+        "who": "Samir",
+        "en": "We should contact the alternative supplier before making a decision.",
+        "ar": "ينبغي أن نتواصل مع المورد البديل قبل اتخاذ القرار."
+      },
+      {
+        "who": "Lina",
+        "en": "I agree, but we need to compare the extra cost as well.",
+        "ar": "أتفق، لكن علينا أيضاً مقارنة التكلفة الإضافية."
+      },
+      {
+        "who": "Samir",
+        "en": "I will prepare both options for the team meeting.",
+        "ar": "سأعد الخيارين لاجتماع الفريق."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Discussing a project risk",
+          "To discuss an unrelated problem",
+          "To tell a joke",
+          "To describe a holiday"
+        ],
+        "answer": 0,
+        "why": "يتناول الحوار الموقف الموضح في عنوانه."
+      },
+      {
+        "type": "mcq",
+        "q": "What do the speakers do?",
+        "options": [
+          "Exchange relevant information",
+          "Avoid answering",
+          "Change the subject repeatedly",
+          "Argue without listening"
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان معلومات مرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which communication skill is most useful here?",
+        "options": [
+          "Clear and polite communication",
+          "Speaking as quickly as possible",
+          "Ignoring details",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "يتطلب الموقف تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "p12-d-investment-risk",
+    "kind": "dialogue",
+    "level": "B2",
+    "order": 124,
+    "title": "Questioning an investment claim",
+    "titleAr": "مناقشة ادعاء استثماري",
+    "lines": [
+      {
+        "who": "Nadia",
+        "en": "The advertisement promises a guaranteed return of twenty percent.",
+        "ar": "يَعِد الإعلان بعائد مضمون قدره عشرون في المئة."
+      },
+      {
+        "who": "Youssef",
+        "en": "That claim deserves careful scrutiny. High returns usually involve risk.",
+        "ar": "هذا الادعاء يستحق التدقيق. فالعوائد المرتفعة تنطوي عادة على مخاطر."
+      },
+      {
+        "who": "Nadia",
+        "en": "They say the opportunity is available only today.",
+        "ar": "يقولون إن الفرصة متاحة اليوم فقط."
+      },
+      {
+        "who": "Youssef",
+        "en": "Pressure to act quickly is a warning sign. We should verify the company independently.",
+        "ar": "الضغط لاتخاذ قرار سريع علامة تحذير. ينبغي أن نتحقق من الشركة بشكل مستقل."
+      },
+      {
+        "who": "Nadia",
+        "en": "So we should not transfer any money before checking the details.",
+        "ar": "إذن لا ينبغي تحويل أي أموال قبل التحقق من التفاصيل."
+      },
+      {
+        "who": "Youssef",
+        "en": "Exactly. Never invest money you cannot afford to lose.",
+        "ar": "بالضبط. لا تستثمر أبداً أموالاً لا تستطيع تحمل خسارتها."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "Questioning an investment claim",
+          "To discuss an unrelated problem",
+          "To tell a joke",
+          "To describe a holiday"
+        ],
+        "answer": 0,
+        "why": "يتناول الحوار الموقف الموضح في عنوانه."
+      },
+      {
+        "type": "mcq",
+        "q": "What do the speakers do?",
+        "options": [
+          "Exchange relevant information",
+          "Avoid answering",
+          "Change the subject repeatedly",
+          "Argue without listening"
+        ],
+        "answer": 0,
+        "why": "يتبادل المتحدثان معلومات مرتبطة بالموقف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which communication skill is most useful here?",
+        "options": [
+          "Clear and polite communication",
+          "Speaking as quickly as possible",
+          "Ignoring details",
+          "Avoiding questions"
+        ],
+        "answer": 0,
+        "why": "يتطلب الموقف تواصلاً واضحاً ومهذباً."
+      }
+    ]
+  },
+  {
+    "id": "p13-d-return-item",
+    "kind": "dialogue",
+    "level": "A2",
+    "order": 125,
+    "title": "Returning a faulty product",
+    "titleAr": "إرجاع منتج معيب",
+    "lines": [
+      {
+        "who": "Customer",
+        "en": "Hello. I bought this kettle yesterday, but it does not work.",
+        "ar": "مرحباً. اشتريت هذه الغلاية أمس، لكنها لا تعمل."
+      },
+      {
+        "who": "Assistant",
+        "en": "I am sorry about that. Do you have the receipt?",
+        "ar": "آسف لذلك. هل لديك الإيصال؟"
+      },
+      {
+        "who": "Customer",
+        "en": "Yes, here it is. I would like a replacement, if possible.",
+        "ar": "نعم، تفضل. أود استبدالها إن أمكن."
+      },
+      {
+        "who": "Assistant",
+        "en": "Of course. We can replace it today, or refund your money.",
+        "ar": "بالتأكيد. يمكننا استبدالها اليوم أو إعادة أموالك."
+      },
+      {
+        "who": "Customer",
+        "en": "A replacement would be perfect. Thank you.",
+        "ar": "الاستبدال سيكون مناسباً تماماً. شكراً لك."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is wrong with the kettle?",
+        "options": [
+          "It is too small",
+          "It does not work",
+          "It is expensive"
+        ],
+        "answer": 1,
+        "why": "الزبون يقول إنها لا تعمل."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the assistant ask for?",
+        "options": [
+          "The receipt",
+          "An address",
+          "A phone number"
+        ],
+        "answer": 0,
+        "why": "طلب المساعد الإيصال."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the customer choose?",
+        "options": [
+          "A refund",
+          "A replacement",
+          "A different shop"
+        ],
+        "answer": 1,
+        "why": "اختار الزبون الاستبدال."
+      }
+    ]
+  },
+  {
+    "id": "p13-d-booking-change",
+    "kind": "dialogue",
+    "level": "B1",
+    "order": 126,
+    "title": "Changing a hotel reservation",
+    "titleAr": "تغيير حجز فندقي",
+    "lines": [
+      {
+        "who": "Guest",
+        "en": "Good afternoon. I have a reservation for two nights from the 14th.",
+        "ar": "مساء الخير. لدي حجز لليلتين ابتداءً من يوم 14."
+      },
+      {
+        "who": "Receptionist",
+        "en": "Certainly. Could you tell me the name on the booking?",
+        "ar": "بالتأكيد. هل تخبرني بالاسم المسجل في الحجز؟"
+      },
+      {
+        "who": "Guest",
+        "en": "It is Karim Haddad. I need to move the booking to the 15th.",
+        "ar": "الاسم كريم حداد. أحتاج إلى نقل الحجز إلى يوم 15."
+      },
+      {
+        "who": "Receptionist",
+        "en": "Let me check availability. We have a room for those dates, with a small price difference.",
+        "ar": "دعني أتحقق من التوفر. لدينا غرفة في تلك التواريخ مع فرق بسيط في السعر."
+      },
+      {
+        "who": "Guest",
+        "en": "That is fine. Please send me the updated confirmation by email.",
+        "ar": "لا بأس بذلك. يرجى إرسال تأكيد الحجز المعدل عبر البريد الإلكتروني."
+      },
+      {
+        "who": "Receptionist",
+        "en": "Certainly. You will receive it in a few minutes.",
+        "ar": "بكل تأكيد. ستتلقاه خلال بضع دقائق."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "How long is the original reservation?",
+        "options": [
+          "One night",
+          "Two nights",
+          "One week"
+        ],
+        "answer": 1,
+        "why": "الحجز الأصلي لليلتين."
+      },
+      {
+        "type": "mcq",
+        "q": "What change does Karim request?",
+        "options": [
+          "A different room type",
+          "A later starting date",
+          "A longer stay"
+        ],
+        "answer": 1,
+        "why": "يريد نقل بداية الحجز من 14 إلى 15."
+      },
+      {
+        "type": "mcq",
+        "q": "How should confirmation be sent?",
+        "options": [
+          "By email",
+          "By post",
+          "By text message"
+        ],
+        "answer": 0,
+        "why": "طلب إرساله بالبريد الإلكتروني."
+      }
+    ]
+  },
+  {
+    "id": "p13-d-project-deadline",
+    "kind": "dialogue",
+    "level": "B2",
+    "order": 127,
+    "title": "Negotiating a project deadline",
+    "titleAr": "التفاوض حول موعد تسليم مشروع",
+    "lines": [
+      {
+        "who": "Manager",
+        "en": "The client has asked whether we can deliver the report by Thursday.",
+        "ar": "سأل العميل إن كان بإمكاننا تسليم التقرير يوم الخميس."
+      },
+      {
+        "who": "Analyst",
+        "en": "We can meet that deadline if we reduce the scope slightly. The data review is taking longer than expected.",
+        "ar": "يمكننا الالتزام بذلك الموعد إذا قلصنا نطاق العمل قليلاً. فمراجعة البيانات تستغرق وقتاً أطول من المتوقع."
+      },
+      {
+        "who": "Manager",
+        "en": "Which section could be delivered separately?",
+        "ar": "أي قسم يمكن تسليمه بشكل منفصل؟"
+      },
+      {
+        "who": "Analyst",
+        "en": "We could send the main findings on Thursday and the detailed appendix on Monday.",
+        "ar": "يمكننا إرسال النتائج الرئيسية يوم الخميس والملحق التفصيلي يوم الاثنين."
+      },
+      {
+        "who": "Manager",
+        "en": "That sounds reasonable. Please explain the revised schedule to the client today.",
+        "ar": "يبدو ذلك معقولاً. يرجى شرح الجدول المعدل للعميل اليوم."
+      },
+      {
+        "who": "Analyst",
+        "en": "I will send a clear plan with the two delivery dates and the remaining tasks.",
+        "ar": "سأرسل خطة واضحة تتضمن موعدي التسليم والمهام المتبقية."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is delaying the report?",
+        "options": [
+          "The data review",
+          "A staff holiday",
+          "A software failure"
+        ],
+        "answer": 0,
+        "why": "مراجعة البيانات تستغرق أكثر من المتوقع."
+      },
+      {
+        "type": "mcq",
+        "q": "What can be delivered on Thursday?",
+        "options": [
+          "The full appendix",
+          "The main findings",
+          "The final invoice"
+        ],
+        "answer": 1,
+        "why": "النتائج الرئيسية ستسلم يوم الخميس."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the analyst asked to do today?",
+        "options": [
+          "Cancel the project",
+          "Explain the revised schedule",
+          "Hire another analyst"
+        ],
+        "answer": 1,
+        "why": "طُلب منه شرح الجدول المعدل للعميل."
+      }
+    ]
+  },
+  {
+    "id": "p13-d-disagree-politely",
+    "kind": "dialogue",
+    "level": "C1",
+    "order": 128,
+    "title": "Disagreeing in a professional discussion",
+    "titleAr": "الاختلاف بأدب في نقاش مهني",
+    "lines": [
+      {
+        "who": "Maya",
+        "en": "I understand the proposal to expand immediately, but I am concerned that we have not assessed the operational risks.",
+        "ar": "أتفهم مقترح التوسع الفوري، لكنني قلقة من أننا لم نقيّم المخاطر التشغيلية."
+      },
+      {
+        "who": "Omar",
+        "en": "That is a fair point. Which risks do you think deserve priority?",
+        "ar": "هذه ملاحظة وجيهة. ما المخاطر التي تعتقدين أنها تستحق الأولوية؟"
+      },
+      {
+        "who": "Maya",
+        "en": "Staff capacity and customer support are the main issues. A rapid launch could damage service quality.",
+        "ar": "قدرة الموظفين ودعم العملاء هما المشكلتان الرئيسيتان. فقد يضر الإطلاق السريع بجودة الخدمة."
+      },
+      {
+        "who": "Omar",
+        "en": "Would a limited pilot allow us to test demand without committing all our resources?",
+        "ar": "هل تتيح لنا تجربة محدودة اختبار الطلب دون تخصيص جميع مواردنا؟"
+      },
+      {
+        "who": "Maya",
+        "en": "Yes. I would support a pilot, provided that we define measurable criteria and a review date in advance.",
+        "ar": "نعم. سأؤيد تجربة محدودة بشرط أن نحدد مسبقاً معايير قابلة للقياس وموعداً للمراجعة."
+      },
+      {
+        "who": "Omar",
+        "en": "Agreed. Let us prepare the proposal with those safeguards.",
+        "ar": "متفقون. لنعد المقترح مع هذه الضمانات."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is Maya mainly concerned about?",
+        "options": [
+          "Operational risks",
+          "Office decoration",
+          "Advertising costs"
+        ],
+        "answer": 0,
+        "why": "تخشى عدم تقييم المخاطر التشغيلية."
+      },
+      {
+        "type": "mcq",
+        "q": "What alternative does Omar suggest?",
+        "options": [
+          "Immediate expansion",
+          "A limited pilot",
+          "Cancelling the plan"
+        ],
+        "answer": 1,
+        "why": "يقترح تجربة محدودة."
+      },
+      {
+        "type": "mcq",
+        "q": "What condition does Maya set?",
+        "options": [
+          "No review date",
+          "Measurable criteria and a review date",
+          "A larger budget"
+        ],
+        "answer": 1,
+        "why": "تشترط معايير قابلة للقياس وموعد مراجعة."
+      }
+    ]
+  }
+]
